@@ -1,0 +1,945 @@
+{
+ "about": "Each corrupted twin and the asset it replaces: the same cell, footprint, anchor and heights. See README.md beside this file.",
+ "twins": {
+  "rock-ledge-1x1-h1-corrupted": {
+   "twin_of": "rock-ledge-1x1-h1",
+   "group": "rocks"
+  },
+  "rock-ledge-1x2-h1-corrupted": {
+   "twin_of": "rock-ledge-1x2-h1",
+   "group": "rocks"
+  },
+  "rock-ledge-2x1-h1-corrupted": {
+   "twin_of": "rock-ledge-2x1-h1",
+   "group": "rocks"
+  },
+  "rock-ledge-2x2-h1-corrupted": {
+   "twin_of": "rock-ledge-2x2-h1",
+   "group": "rocks"
+  },
+  "rock-ledge-1x1-h2-corrupted": {
+   "twin_of": "rock-ledge-1x1-h2",
+   "group": "rocks"
+  },
+  "rock-ledge-1x2-h2-corrupted": {
+   "twin_of": "rock-ledge-1x2-h2",
+   "group": "rocks"
+  },
+  "rock-ledge-2x1-h2-corrupted": {
+   "twin_of": "rock-ledge-2x1-h2",
+   "group": "rocks"
+  },
+  "rock-ledge-2x2-h2-corrupted": {
+   "twin_of": "rock-ledge-2x2-h2",
+   "group": "rocks"
+  },
+  "rock-ledge-1x3-h1-corrupted": {
+   "twin_of": "rock-ledge-1x3-h1",
+   "group": "rocks"
+  },
+  "rock-ledge-3x1-h1-corrupted": {
+   "twin_of": "rock-ledge-3x1-h1",
+   "group": "rocks"
+  },
+  "rock-ledge-1x3-h2-corrupted": {
+   "twin_of": "rock-ledge-1x3-h2",
+   "group": "rocks"
+  },
+  "rock-ledge-3x1-h2-corrupted": {
+   "twin_of": "rock-ledge-3x1-h2",
+   "group": "rocks"
+  },
+  "rock-ledge-l-n-h1-corrupted": {
+   "twin_of": "rock-ledge-l-n-h1",
+   "group": "rocks"
+  },
+  "rock-ledge-l-e-h1-corrupted": {
+   "twin_of": "rock-ledge-l-e-h1",
+   "group": "rocks"
+  },
+  "rock-ledge-l-s-h1-corrupted": {
+   "twin_of": "rock-ledge-l-s-h1",
+   "group": "rocks"
+  },
+  "rock-ledge-l-w-h1-corrupted": {
+   "twin_of": "rock-ledge-l-w-h1",
+   "group": "rocks"
+  },
+  "rock-ledge-l-n-h2-corrupted": {
+   "twin_of": "rock-ledge-l-n-h2",
+   "group": "rocks"
+  },
+  "rock-ledge-l-e-h2-corrupted": {
+   "twin_of": "rock-ledge-l-e-h2",
+   "group": "rocks"
+  },
+  "rock-ledge-l-s-h2-corrupted": {
+   "twin_of": "rock-ledge-l-s-h2",
+   "group": "rocks"
+  },
+  "rock-ledge-l-w-h2-corrupted": {
+   "twin_of": "rock-ledge-l-w-h2",
+   "group": "rocks"
+  },
+  "rock-ledge-l4-0-h1-corrupted": {
+   "twin_of": "rock-ledge-l4-0-h1",
+   "group": "rocks"
+  },
+  "rock-ledge-l4-1-h1-corrupted": {
+   "twin_of": "rock-ledge-l4-1-h1",
+   "group": "rocks"
+  },
+  "rock-ledge-l4-2-h1-corrupted": {
+   "twin_of": "rock-ledge-l4-2-h1",
+   "group": "rocks"
+  },
+  "rock-ledge-l4-3-h1-corrupted": {
+   "twin_of": "rock-ledge-l4-3-h1",
+   "group": "rocks"
+  },
+  "rock-crag-1x1-a-corrupted": {
+   "twin_of": "rock-crag-1x1-a",
+   "group": "rocks"
+  },
+  "rock-crag-1x1-b-corrupted": {
+   "twin_of": "rock-crag-1x1-b",
+   "group": "rocks"
+  },
+  "rock-crag-1x1-c-corrupted": {
+   "twin_of": "rock-crag-1x1-c",
+   "group": "rocks"
+  },
+  "rock-crag-1x2-corrupted": {
+   "twin_of": "rock-crag-1x2",
+   "group": "rocks"
+  },
+  "rock-crag-2x1-corrupted": {
+   "twin_of": "rock-crag-2x1",
+   "group": "rocks"
+  },
+  "rock-crag-2x2-corrupted": {
+   "twin_of": "rock-crag-2x2",
+   "group": "rocks"
+  },
+  "rock-crag-1x3-corrupted": {
+   "twin_of": "rock-crag-1x3",
+   "group": "rocks"
+  },
+  "rock-crag-3x1-corrupted": {
+   "twin_of": "rock-crag-3x1",
+   "group": "rocks"
+  },
+  "rock-crag-l-n-corrupted": {
+   "twin_of": "rock-crag-l-n",
+   "group": "rocks"
+  },
+  "rock-crag-l-e-corrupted": {
+   "twin_of": "rock-crag-l-e",
+   "group": "rocks"
+  },
+  "rock-crag-l-s-corrupted": {
+   "twin_of": "rock-crag-l-s",
+   "group": "rocks"
+  },
+  "rock-crag-l-w-corrupted": {
+   "twin_of": "rock-crag-l-w",
+   "group": "rocks"
+  },
+  "rock-slab-1x1-h1-corrupted": {
+   "twin_of": "rock-slab-1x1-h1",
+   "group": "rocks"
+  },
+  "rock-slab-1x2-h1-corrupted": {
+   "twin_of": "rock-slab-1x2-h1",
+   "group": "rocks"
+  },
+  "rock-slab-2x1-h1-corrupted": {
+   "twin_of": "rock-slab-2x1-h1",
+   "group": "rocks"
+  },
+  "rock-slab-2x2-h1-corrupted": {
+   "twin_of": "rock-slab-2x2-h1",
+   "group": "rocks"
+  },
+  "rock-slab-1x1-h2-corrupted": {
+   "twin_of": "rock-slab-1x1-h2",
+   "group": "rocks"
+  },
+  "rock-slab-1x2-h2-corrupted": {
+   "twin_of": "rock-slab-1x2-h2",
+   "group": "rocks"
+  },
+  "rock-slab-2x1-h2-corrupted": {
+   "twin_of": "rock-slab-2x1-h2",
+   "group": "rocks"
+  },
+  "rock-slab-2x2-h2-corrupted": {
+   "twin_of": "rock-slab-2x2-h2",
+   "group": "rocks"
+  },
+  "rock-slab-1x3-h1-corrupted": {
+   "twin_of": "rock-slab-1x3-h1",
+   "group": "rocks"
+  },
+  "rock-slab-3x1-h1-corrupted": {
+   "twin_of": "rock-slab-3x1-h1",
+   "group": "rocks"
+  },
+  "rock-slab-l-n-h1-corrupted": {
+   "twin_of": "rock-slab-l-n-h1",
+   "group": "rocks"
+  },
+  "rock-slab-l-e-h1-corrupted": {
+   "twin_of": "rock-slab-l-e-h1",
+   "group": "rocks"
+  },
+  "rock-slab-l-s-h1-corrupted": {
+   "twin_of": "rock-slab-l-s-h1",
+   "group": "rocks"
+  },
+  "rock-slab-l-w-h1-corrupted": {
+   "twin_of": "rock-slab-l-w-h1",
+   "group": "rocks"
+  },
+  "rock-stone-boulder-corrupted": {
+   "twin_of": "rock-stone-boulder",
+   "group": "rocks"
+  },
+  "rock-stone-round-corrupted": {
+   "twin_of": "rock-stone-round",
+   "group": "rocks"
+  },
+  "rock-stone-standing-corrupted": {
+   "twin_of": "rock-stone-standing",
+   "group": "rocks"
+  },
+  "rock-stone-pair-1x2-corrupted": {
+   "twin_of": "rock-stone-pair-1x2",
+   "group": "rocks"
+  },
+  "rock-stone-pair-2x1-corrupted": {
+   "twin_of": "rock-stone-pair-2x1",
+   "group": "rocks"
+  },
+  "rock-stone-cluster-corrupted": {
+   "twin_of": "rock-stone-cluster",
+   "group": "rocks"
+  },
+  "rock-stone-outcrop-1x3-corrupted": {
+   "twin_of": "rock-stone-outcrop-1x3",
+   "group": "rocks"
+  },
+  "rock-stone-outcrop-3x1-corrupted": {
+   "twin_of": "rock-stone-outcrop-3x1",
+   "group": "rocks"
+  },
+  "rock-stone-scree-n-corrupted": {
+   "twin_of": "rock-stone-scree-n",
+   "group": "rocks"
+  },
+  "rock-stone-scree-e-corrupted": {
+   "twin_of": "rock-stone-scree-e",
+   "group": "rocks"
+  },
+  "rock-stone-scree-s-corrupted": {
+   "twin_of": "rock-stone-scree-s",
+   "group": "rocks"
+  },
+  "rock-stone-scree-w-corrupted": {
+   "twin_of": "rock-stone-scree-w",
+   "group": "rocks"
+  },
+  "stair-h1-se-corrupted": {
+   "twin_of": "stair-h1-se",
+   "group": "stairs"
+  },
+  "stair-h1-nw-corrupted": {
+   "twin_of": "stair-h1-nw",
+   "group": "stairs"
+  },
+  "stair-h1-sw-corrupted": {
+   "twin_of": "stair-h1-sw",
+   "group": "stairs"
+  },
+  "stair-h1-ne-corrupted": {
+   "twin_of": "stair-h1-ne",
+   "group": "stairs"
+  },
+  "stair-h2-se-corrupted": {
+   "twin_of": "stair-h2-se",
+   "group": "stairs"
+  },
+  "stair-h2-nw-corrupted": {
+   "twin_of": "stair-h2-nw",
+   "group": "stairs"
+  },
+  "stair-h2-sw-corrupted": {
+   "twin_of": "stair-h2-sw",
+   "group": "stairs"
+  },
+  "stair-h2-ne-corrupted": {
+   "twin_of": "stair-h2-ne",
+   "group": "stairs"
+  },
+  "stair-ramp-h1-se-corrupted": {
+   "twin_of": "stair-ramp-h1-se",
+   "group": "stairs"
+  },
+  "stair-ramp-h1-nw-corrupted": {
+   "twin_of": "stair-ramp-h1-nw",
+   "group": "stairs"
+  },
+  "stair-ramp-h1-sw-corrupted": {
+   "twin_of": "stair-ramp-h1-sw",
+   "group": "stairs"
+  },
+  "stair-ramp-h1-ne-corrupted": {
+   "twin_of": "stair-ramp-h1-ne",
+   "group": "stairs"
+  },
+  "stair-ramp-h2-se-corrupted": {
+   "twin_of": "stair-ramp-h2-se",
+   "group": "stairs"
+  },
+  "stair-ramp-h2-nw-corrupted": {
+   "twin_of": "stair-ramp-h2-nw",
+   "group": "stairs"
+  },
+  "stair-ramp-h2-sw-corrupted": {
+   "twin_of": "stair-ramp-h2-sw",
+   "group": "stairs"
+  },
+  "stair-ramp-h2-ne-corrupted": {
+   "twin_of": "stair-ramp-h2-ne",
+   "group": "stairs"
+  },
+  "stair-ledge-ramp-h1-se-corrupted": {
+   "twin_of": "stair-ledge-ramp-h1-se",
+   "group": "stairs"
+  },
+  "stair-ledge-ramp-h1-nw-corrupted": {
+   "twin_of": "stair-ledge-ramp-h1-nw",
+   "group": "stairs"
+  },
+  "stair-ledge-ramp-h1-sw-corrupted": {
+   "twin_of": "stair-ledge-ramp-h1-sw",
+   "group": "stairs"
+  },
+  "stair-ledge-ramp-h1-ne-corrupted": {
+   "twin_of": "stair-ledge-ramp-h1-ne",
+   "group": "stairs"
+  },
+  "stair-ledge-ramp-h2-se-corrupted": {
+   "twin_of": "stair-ledge-ramp-h2-se",
+   "group": "stairs"
+  },
+  "stair-ledge-ramp-h2-nw-corrupted": {
+   "twin_of": "stair-ledge-ramp-h2-nw",
+   "group": "stairs"
+  },
+  "stair-ledge-ramp-h2-sw-corrupted": {
+   "twin_of": "stair-ledge-ramp-h2-sw",
+   "group": "stairs"
+  },
+  "stair-ledge-ramp-h2-ne-corrupted": {
+   "twin_of": "stair-ledge-ramp-h2-ne",
+   "group": "stairs"
+  },
+  "scaffold-h1-se-corrupted": {
+   "twin_of": "scaffold-h1-se",
+   "group": "scaffold-stairs"
+  },
+  "scaffold-h1-nw-corrupted": {
+   "twin_of": "scaffold-h1-nw",
+   "group": "scaffold-stairs"
+  },
+  "scaffold-h1-sw-corrupted": {
+   "twin_of": "scaffold-h1-sw",
+   "group": "scaffold-stairs"
+  },
+  "scaffold-h1-ne-corrupted": {
+   "twin_of": "scaffold-h1-ne",
+   "group": "scaffold-stairs"
+  },
+  "scaffold-h2-se-corrupted": {
+   "twin_of": "scaffold-h2-se",
+   "group": "scaffold-stairs"
+  },
+  "scaffold-h2-nw-corrupted": {
+   "twin_of": "scaffold-h2-nw",
+   "group": "scaffold-stairs"
+  },
+  "scaffold-h2-sw-corrupted": {
+   "twin_of": "scaffold-h2-sw",
+   "group": "scaffold-stairs"
+  },
+  "scaffold-h2-ne-corrupted": {
+   "twin_of": "scaffold-h2-ne",
+   "group": "scaffold-stairs"
+  },
+  "scaffold-ramp-h1-se-corrupted": {
+   "twin_of": "scaffold-ramp-h1-se",
+   "group": "scaffold-stairs"
+  },
+  "scaffold-ramp-h1-nw-corrupted": {
+   "twin_of": "scaffold-ramp-h1-nw",
+   "group": "scaffold-stairs"
+  },
+  "scaffold-ramp-h1-sw-corrupted": {
+   "twin_of": "scaffold-ramp-h1-sw",
+   "group": "scaffold-stairs"
+  },
+  "scaffold-ramp-h1-ne-corrupted": {
+   "twin_of": "scaffold-ramp-h1-ne",
+   "group": "scaffold-stairs"
+  },
+  "scaffold-ramp-h2-se-corrupted": {
+   "twin_of": "scaffold-ramp-h2-se",
+   "group": "scaffold-stairs"
+  },
+  "scaffold-ramp-h2-nw-corrupted": {
+   "twin_of": "scaffold-ramp-h2-nw",
+   "group": "scaffold-stairs"
+  },
+  "scaffold-ramp-h2-sw-corrupted": {
+   "twin_of": "scaffold-ramp-h2-sw",
+   "group": "scaffold-stairs"
+  },
+  "scaffold-ramp-h2-ne-corrupted": {
+   "twin_of": "scaffold-ramp-h2-ne",
+   "group": "scaffold-stairs"
+  },
+  "scaffold-ledge-ramp-h1-se-corrupted": {
+   "twin_of": "scaffold-ledge-ramp-h1-se",
+   "group": "scaffold-stairs"
+  },
+  "scaffold-ledge-ramp-h1-nw-corrupted": {
+   "twin_of": "scaffold-ledge-ramp-h1-nw",
+   "group": "scaffold-stairs"
+  },
+  "scaffold-ledge-ramp-h1-sw-corrupted": {
+   "twin_of": "scaffold-ledge-ramp-h1-sw",
+   "group": "scaffold-stairs"
+  },
+  "scaffold-ledge-ramp-h1-ne-corrupted": {
+   "twin_of": "scaffold-ledge-ramp-h1-ne",
+   "group": "scaffold-stairs"
+  },
+  "scaffold-ledge-ramp-h2-se-corrupted": {
+   "twin_of": "scaffold-ledge-ramp-h2-se",
+   "group": "scaffold-stairs"
+  },
+  "scaffold-ledge-ramp-h2-nw-corrupted": {
+   "twin_of": "scaffold-ledge-ramp-h2-nw",
+   "group": "scaffold-stairs"
+  },
+  "scaffold-ledge-ramp-h2-sw-corrupted": {
+   "twin_of": "scaffold-ledge-ramp-h2-sw",
+   "group": "scaffold-stairs"
+  },
+  "scaffold-ledge-ramp-h2-ne-corrupted": {
+   "twin_of": "scaffold-ledge-ramp-h2-ne",
+   "group": "scaffold-stairs"
+  },
+  "ruin-wall-x-h05-corrupted": {
+   "twin_of": "ruin-wall-x-h05",
+   "group": "ruins"
+  },
+  "ruin-wall-y-h05-corrupted": {
+   "twin_of": "ruin-wall-y-h05",
+   "group": "ruins"
+  },
+  "ruin-wall-x-h1-corrupted": {
+   "twin_of": "ruin-wall-x-h1",
+   "group": "ruins"
+  },
+  "ruin-wall-y-h1-corrupted": {
+   "twin_of": "ruin-wall-y-h1",
+   "group": "ruins"
+  },
+  "ruin-wall-x-h2-corrupted": {
+   "twin_of": "ruin-wall-x-h2",
+   "group": "ruins"
+  },
+  "ruin-wall-y-h2-corrupted": {
+   "twin_of": "ruin-wall-y-h2",
+   "group": "ruins"
+  },
+  "ruin-wall-2x1-h1-corrupted": {
+   "twin_of": "ruin-wall-2x1-h1",
+   "group": "ruins"
+  },
+  "ruin-wall-1x2-h1-corrupted": {
+   "twin_of": "ruin-wall-1x2-h1",
+   "group": "ruins"
+  },
+  "ruin-wall-2x1-h2-corrupted": {
+   "twin_of": "ruin-wall-2x1-h2",
+   "group": "ruins"
+  },
+  "ruin-wall-1x2-h2-corrupted": {
+   "twin_of": "ruin-wall-1x2-h2",
+   "group": "ruins"
+  },
+  "ruin-corner-se-sw-h1-corrupted": {
+   "twin_of": "ruin-corner-se-sw-h1",
+   "group": "ruins"
+  },
+  "ruin-corner-se-ne-h1-corrupted": {
+   "twin_of": "ruin-corner-se-ne-h1",
+   "group": "ruins"
+  },
+  "ruin-corner-nw-sw-h1-corrupted": {
+   "twin_of": "ruin-corner-nw-sw-h1",
+   "group": "ruins"
+  },
+  "ruin-corner-nw-ne-h1-corrupted": {
+   "twin_of": "ruin-corner-nw-ne-h1",
+   "group": "ruins"
+  },
+  "ruin-corner-se-sw-h2-corrupted": {
+   "twin_of": "ruin-corner-se-sw-h2",
+   "group": "ruins"
+  },
+  "ruin-corner-se-ne-h2-corrupted": {
+   "twin_of": "ruin-corner-se-ne-h2",
+   "group": "ruins"
+  },
+  "ruin-corner-nw-sw-h2-corrupted": {
+   "twin_of": "ruin-corner-nw-sw-h2",
+   "group": "ruins"
+  },
+  "ruin-corner-nw-ne-h2-corrupted": {
+   "twin_of": "ruin-corner-nw-ne-h2",
+   "group": "ruins"
+  },
+  "ruin-tee-se-h1-corrupted": {
+   "twin_of": "ruin-tee-se-h1",
+   "group": "ruins"
+  },
+  "ruin-tee-sw-h1-corrupted": {
+   "twin_of": "ruin-tee-sw-h1",
+   "group": "ruins"
+  },
+  "ruin-tee-nw-h1-corrupted": {
+   "twin_of": "ruin-tee-nw-h1",
+   "group": "ruins"
+  },
+  "ruin-tee-ne-h1-corrupted": {
+   "twin_of": "ruin-tee-ne-h1",
+   "group": "ruins"
+  },
+  "ruin-arch-x-corrupted": {
+   "twin_of": "ruin-arch-x",
+   "group": "ruins"
+  },
+  "ruin-arch-y-corrupted": {
+   "twin_of": "ruin-arch-y",
+   "group": "ruins"
+  },
+  "ruin-heap-1x1-corrupted": {
+   "twin_of": "ruin-heap-1x1",
+   "group": "ruins"
+  },
+  "ruin-heap-1x2-corrupted": {
+   "twin_of": "ruin-heap-1x2",
+   "group": "ruins"
+  },
+  "ruin-heap-2x1-corrupted": {
+   "twin_of": "ruin-heap-2x1",
+   "group": "ruins"
+  },
+  "ruin-heap-2x2-corrupted": {
+   "twin_of": "ruin-heap-2x2",
+   "group": "ruins"
+  },
+  "ruin-heap-l-n-corrupted": {
+   "twin_of": "ruin-heap-l-n",
+   "group": "ruins"
+  },
+  "ruin-heap-l-e-corrupted": {
+   "twin_of": "ruin-heap-l-e",
+   "group": "ruins"
+  },
+  "ruin-heap-l-s-corrupted": {
+   "twin_of": "ruin-heap-l-s",
+   "group": "ruins"
+  },
+  "ruin-heap-l-w-corrupted": {
+   "twin_of": "ruin-heap-l-w",
+   "group": "ruins"
+  },
+  "ruin-floor-1x1-corrupted": {
+   "twin_of": "ruin-floor-1x1",
+   "group": "ruins"
+  },
+  "ruin-floor-1x2-corrupted": {
+   "twin_of": "ruin-floor-1x2",
+   "group": "ruins"
+  },
+  "ruin-floor-2x1-corrupted": {
+   "twin_of": "ruin-floor-2x1",
+   "group": "ruins"
+  },
+  "ruin-floor-2x2-corrupted": {
+   "twin_of": "ruin-floor-2x2",
+   "group": "ruins"
+  },
+  "ruin-floor-l-n-corrupted": {
+   "twin_of": "ruin-floor-l-n",
+   "group": "ruins"
+  },
+  "ruin-floor-l-e-corrupted": {
+   "twin_of": "ruin-floor-l-e",
+   "group": "ruins"
+  },
+  "ruin-floor-l-s-corrupted": {
+   "twin_of": "ruin-floor-l-s",
+   "group": "ruins"
+  },
+  "ruin-floor-l-w-corrupted": {
+   "twin_of": "ruin-floor-l-w",
+   "group": "ruins"
+  },
+  "low-hay-1x1-h1-corrupted": {
+   "twin_of": "low-hay-1x1-h1",
+   "group": "low-structures"
+  },
+  "low-hay-1x1-h2-corrupted": {
+   "twin_of": "low-hay-1x1-h2",
+   "group": "low-structures"
+  },
+  "low-hay-1x2-h1-corrupted": {
+   "twin_of": "low-hay-1x2-h1",
+   "group": "low-structures"
+  },
+  "low-hay-2x1-h1-corrupted": {
+   "twin_of": "low-hay-2x1-h1",
+   "group": "low-structures"
+  },
+  "low-hay-2x2-h1-corrupted": {
+   "twin_of": "low-hay-2x2-h1",
+   "group": "low-structures"
+  },
+  "low-hay-2x2-stepped-corrupted": {
+   "twin_of": "low-hay-2x2-stepped",
+   "group": "low-structures"
+  },
+  "low-hay-2x1-stepped-corrupted": {
+   "twin_of": "low-hay-2x1-stepped",
+   "group": "low-structures"
+  },
+  "low-hay-1x2-stepped-corrupted": {
+   "twin_of": "low-hay-1x2-stepped",
+   "group": "low-structures"
+  },
+  "low-hay-3x1-stepped-corrupted": {
+   "twin_of": "low-hay-3x1-stepped",
+   "group": "low-structures"
+  },
+  "low-crates-1x1-h1-corrupted": {
+   "twin_of": "low-crates-1x1-h1",
+   "group": "low-structures"
+  },
+  "low-crates-1x1-h2-corrupted": {
+   "twin_of": "low-crates-1x1-h2",
+   "group": "low-structures"
+  },
+  "low-crates-2x1-stepped-corrupted": {
+   "twin_of": "low-crates-2x1-stepped",
+   "group": "low-structures"
+  },
+  "low-crates-1x2-stepped-corrupted": {
+   "twin_of": "low-crates-1x2-stepped",
+   "group": "low-structures"
+  },
+  "low-crates-2x2-stepped-corrupted": {
+   "twin_of": "low-crates-2x2-stepped",
+   "group": "low-structures"
+  },
+  "low-crates-l-stepped-corrupted": {
+   "twin_of": "low-crates-l-stepped",
+   "group": "low-structures"
+  },
+  "low-stall-1x1-corrupted": {
+   "twin_of": "low-stall-1x1",
+   "group": "low-structures"
+  },
+  "low-stall-1x1-cool-corrupted": {
+   "twin_of": "low-stall-1x1-cool",
+   "group": "low-structures"
+  },
+  "low-stall-2x1-corrupted": {
+   "twin_of": "low-stall-2x1",
+   "group": "low-structures"
+  },
+  "low-stall-1x2-corrupted": {
+   "twin_of": "low-stall-1x2",
+   "group": "low-structures"
+  },
+  "low-stall-slope-1x1-corrupted": {
+   "twin_of": "low-stall-slope-1x1",
+   "group": "low-structures"
+  },
+  "low-stall-slope-2x1-corrupted": {
+   "twin_of": "low-stall-slope-2x1",
+   "group": "low-structures"
+  },
+  "low-shed-1x1-h1-se-corrupted": {
+   "twin_of": "low-shed-1x1-h1-se",
+   "group": "low-structures"
+  },
+  "low-shed-1x1-h1-sw-corrupted": {
+   "twin_of": "low-shed-1x1-h1-sw",
+   "group": "low-structures"
+  },
+  "low-shed-1x1-h2-se-corrupted": {
+   "twin_of": "low-shed-1x1-h2-se",
+   "group": "low-structures"
+  },
+  "low-shed-1x1-h2-sw-corrupted": {
+   "twin_of": "low-shed-1x1-h2-sw",
+   "group": "low-structures"
+  },
+  "low-shed-2x1-h1-sw-corrupted": {
+   "twin_of": "low-shed-2x1-h1-sw",
+   "group": "low-structures"
+  },
+  "low-shed-1x2-h1-se-corrupted": {
+   "twin_of": "low-shed-1x2-h1-se",
+   "group": "low-structures"
+  },
+  "low-cart-hay-corrupted": {
+   "twin_of": "low-cart-hay",
+   "group": "low-structures"
+  },
+  "low-cart-crates-corrupted": {
+   "twin_of": "low-cart-crates",
+   "group": "low-structures"
+  },
+  "low-wagon-2x1-hay-corrupted": {
+   "twin_of": "low-wagon-2x1-hay",
+   "group": "low-structures"
+  },
+  "low-wagon-2x1-crates-corrupted": {
+   "twin_of": "low-wagon-2x1-crates",
+   "group": "low-structures"
+  },
+  "low-wagon-1x2-hay-corrupted": {
+   "twin_of": "low-wagon-1x2-hay",
+   "group": "low-structures"
+  },
+  "gravestone-round-corrupted": {
+   "twin_of": "gravestone-round",
+   "group": "graveyard"
+  },
+  "gravestone-cross-corrupted": {
+   "twin_of": "gravestone-cross",
+   "group": "graveyard"
+  },
+  "gravestone-leaning-corrupted": {
+   "twin_of": "gravestone-leaning",
+   "group": "graveyard"
+  },
+  "gravestone-broken-corrupted": {
+   "twin_of": "gravestone-broken",
+   "group": "graveyard"
+  },
+  "cairn-tall-corrupted": {
+   "twin_of": "cairn-tall",
+   "group": "graveyard"
+  },
+  "cairn-small-corrupted": {
+   "twin_of": "cairn-small",
+   "group": "graveyard"
+  },
+  "bones-skull-corrupted": {
+   "twin_of": "bones-skull",
+   "group": "graveyard"
+  },
+  "bones-ribs-corrupted": {
+   "twin_of": "bones-ribs",
+   "group": "graveyard"
+  },
+  "bones-scatter-corrupted": {
+   "twin_of": "bones-scatter",
+   "group": "graveyard"
+  },
+  "obelisk-corrupted": {
+   "twin_of": "obelisk",
+   "group": "graveyard"
+  },
+  "rune-plinth-corrupted": {
+   "twin_of": "rune-plinth",
+   "group": "graveyard"
+  },
+  "rune-altar-2x1-corrupted": {
+   "twin_of": "rune-altar-2x1",
+   "group": "graveyard"
+  },
+  "rune-altar-1x2-corrupted": {
+   "twin_of": "rune-altar-1x2",
+   "group": "graveyard"
+  },
+  "spirit-lantern-post-corrupted": {
+   "twin_of": "spirit-lantern-post",
+   "group": "graveyard"
+  },
+  "spirit-lantern-stone-corrupted": {
+   "twin_of": "spirit-lantern-stone",
+   "group": "graveyard"
+  },
+  "iron-fence-x-corrupted": {
+   "twin_of": "iron-fence-x",
+   "group": "graveyard"
+  },
+  "graveyard-gate-x-corrupted": {
+   "twin_of": "graveyard-gate-x",
+   "group": "graveyard"
+  },
+  "iron-fence-y-corrupted": {
+   "twin_of": "iron-fence-y",
+   "group": "graveyard"
+  },
+  "graveyard-gate-y-corrupted": {
+   "twin_of": "graveyard-gate-y",
+   "group": "graveyard"
+  },
+  "ritual-circle-2-corrupted": {
+   "twin_of": "ritual-circle-2",
+   "group": "graveyard"
+  },
+  "ritual-circle-3-corrupted": {
+   "twin_of": "ritual-circle-3",
+   "group": "graveyard"
+  },
+  "ritual-circle-4-corrupted": {
+   "twin_of": "ritual-circle-4",
+   "group": "graveyard"
+  },
+  "bridge-broken-5x1-corrupted": {
+   "twin_of": "bridge-broken-5x1",
+   "group": "bridges"
+  },
+  "bridge-broken-1x5-corrupted": {
+   "twin_of": "bridge-broken-1x5",
+   "group": "bridges"
+  },
+  "bridge-plank-3x1-corrupted": {
+   "twin_of": "bridge-plank-3x1",
+   "group": "bridges"
+  },
+  "bridge-plank-1x3-corrupted": {
+   "twin_of": "bridge-plank-1x3",
+   "group": "bridges"
+  },
+  "bridge-plank-5x1-corrupted": {
+   "twin_of": "bridge-plank-5x1",
+   "group": "bridges"
+  },
+  "bridge-plank-1x5-corrupted": {
+   "twin_of": "bridge-plank-1x5",
+   "group": "bridges"
+  },
+  "rowboat-2x1-corrupted": {
+   "twin_of": "rowboat-2x1",
+   "group": "water-props"
+  },
+  "rowboat-1x2-corrupted": {
+   "twin_of": "rowboat-1x2",
+   "group": "water-props"
+  },
+  "stepping-1x1-corrupted": {
+   "twin_of": "stepping-1x1",
+   "group": "water-props"
+  },
+  "stepping-2x1-corrupted": {
+   "twin_of": "stepping-2x1",
+   "group": "water-props"
+  },
+  "stepping-1x2-corrupted": {
+   "twin_of": "stepping-1x2",
+   "group": "water-props"
+  },
+  "stepping-1x3-corrupted": {
+   "twin_of": "stepping-1x3",
+   "group": "water-props"
+  },
+  "stepping-3x1-corrupted": {
+   "twin_of": "stepping-3x1",
+   "group": "water-props"
+  },
+  "tree-dead-tree-corrupted": {
+   "twin_of": "tree-dead-tree",
+   "group": "trees"
+  },
+  "bld-stone-wall-corrupted": {
+   "twin_of": "bld-stone-wall",
+   "group": "buildings"
+  },
+  "bld-timber-wall-corrupted": {
+   "twin_of": "bld-timber-wall",
+   "group": "buildings"
+  },
+  "bld-roof-terracotta-corrupted": {
+   "twin_of": "bld-roof-terracotta",
+   "group": "buildings"
+  },
+  "bld-roof-slate-corrupted": {
+   "twin_of": "bld-roof-slate",
+   "group": "buildings"
+  },
+  "bld-roof-teal-corrupted": {
+   "twin_of": "bld-roof-teal",
+   "group": "buildings"
+  },
+  "bld-extras-corrupted": {
+   "twin_of": "bld-extras",
+   "group": "buildings"
+  },
+  "bld-spires-corrupted": {
+   "twin_of": "bld-spires",
+   "group": "buildings"
+  },
+  "bld-flat-roof-stone-corrupted": {
+   "twin_of": "bld-flat-roof-stone",
+   "group": "buildings"
+  },
+  "bld-flat-roof-timber-corrupted": {
+   "twin_of": "bld-flat-roof-timber",
+   "group": "buildings"
+  },
+  "bld-flat-roof-tile-corrupted": {
+   "twin_of": "bld-flat-roof-tile",
+   "group": "buildings"
+  },
+  "bld-flat-roof-slate-corrupted": {
+   "twin_of": "bld-flat-roof-slate",
+   "group": "buildings"
+  },
+  "bld-flat-roof-teal-corrupted": {
+   "twin_of": "bld-flat-roof-teal",
+   "group": "buildings"
+  },
+  "bld-flat-roof-plank-corrupted": {
+   "twin_of": "bld-flat-roof-plank",
+   "group": "buildings"
+  },
+  "bld-balcony-stone-corrupted": {
+   "twin_of": "bld-balcony-stone",
+   "group": "buildings"
+  },
+  "bld-balcony-timber-corrupted": {
+   "twin_of": "bld-balcony-timber",
+   "group": "buildings"
+  },
+  "bld-balcony-plank-corrupted": {
+   "twin_of": "bld-balcony-plank",
+   "group": "buildings"
+  },
+  "bld-supports-corrupted": {
+   "twin_of": "bld-supports",
+   "group": "buildings"
+  }
+ }
+}

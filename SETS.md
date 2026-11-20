@@ -178,20 +178,74 @@ Every piece in a set fits its ground, and pieces that share a style stay cohesiv
 | `chests` Chests | decor | any | timber | 12 | - |  |
 | `buildings` Buildings | structure | any | blocky | 12 | market-town, fallen-town | The kit of walls and roofs; `-aged` pieces are the weathered versions that sit in a ruined or corrupted town. |
 | `building-decks` Flat roofs and balconies | structure | any | blocky | 10 | market-town, fallen-town | For the buildings kit: walkable flat roofs (half a level thick, with a parapet) and balconies in stone, timber-house and plank, with supports. Place a balcony at a storey floor, on the wall that faces out. |
+| `rocks-ledge-corrupted` Blocky ledges (corrupted) | platform | corrupted | fungal | 24 | - | The corrupted twin of `rocks-ledge`: each piece is `<id>-corrupted`, same footprint, heights and anchor. |
+| `rocks-slab-corrupted` Natural slabs (corrupted) | platform | corrupted | fungal | 14 | - | The corrupted twin of `rocks-slab`: each piece is `<id>-corrupted`, same footprint, heights and anchor. |
+| `rocks-crag-corrupted` Blocky crags (corrupted) | blocker | corrupted | fungal | 12 | - | The corrupted twin of `rocks-crag`: each piece is `<id>-corrupted`, same footprint, heights and anchor. |
+| `rocks-stone-corrupted` Natural stones (corrupted) | blocker | corrupted | fungal | 12 | - | The corrupted twin of `rocks-stone`: each piece is `<id>-corrupted`, same footprint, heights and anchor. |
+| `stairs-new-corrupted` Stairs and ramps (corrupted) | connector | corrupted | fungal | 24 | - | The corrupted twin of `stairs-new`: each piece is `<id>-corrupted`, same footprint, heights and anchor. |
+| `stairs-scaffold-corrupted` Scaffold stairs and ramps (corrupted) | connector | corrupted | fungal | 24 | - | The corrupted twin of `stairs-scaffold`: each piece is `<id>-corrupted`, same footprint, heights and anchor. |
+| `ruins-walls-corrupted` Ruined walls (corrupted) | cover | corrupted | fungal | 20 | - | The corrupted twin of `ruins-walls`: each piece is `<id>-corrupted`, same footprint, heights and anchor. |
+| `ruins-walls-long-corrupted` Long ruined walls (corrupted) | blocker | corrupted | fungal | 4 | - | The corrupted twin of `ruins-walls-long`: each piece is `<id>-corrupted`, same footprint, heights and anchor. |
+| `ruins-heaps-corrupted` Rubble heaps (corrupted) | blocker | corrupted | fungal | 8 | - | The corrupted twin of `ruins-heaps`: each piece is `<id>-corrupted`, same footprint, heights and anchor. |
+| `ruins-floors-corrupted` Foundation floors (corrupted) | platform | corrupted | fungal | 8 | - | The corrupted twin of `ruins-floors`: each piece is `<id>-corrupted`, same footprint, heights and anchor. |
+| `low-hay-corrupted` Haybales and crate piles (corrupted) | platform | corrupted | fungal | 15 | - | The corrupted twin of `low-hay`: each piece is `<id>-corrupted`, same footprint, heights and anchor. |
+| `low-stalls-corrupted` Stalls and sheds (corrupted) | platform | corrupted | fungal | 12 | - | The corrupted twin of `low-stalls`: each piece is `<id>-corrupted`, same footprint, heights and anchor. |
+| `low-carts-corrupted` Carts and wagons (corrupted) | platform | corrupted | fungal | 5 | - | The corrupted twin of `low-carts`: each piece is `<id>-corrupted`, same footprint, heights and anchor. |
+| `gravestones-corrupted` Gravestones (corrupted) | scatter | corrupted | fungal | 4 | - | The corrupted twin of `gravestones`: each piece is `<id>-corrupted`, same footprint, heights and anchor. |
+| `cairns-bones-corrupted` Cairns and bones (corrupted) | scatter | corrupted | fungal | 5 | - | The corrupted twin of `cairns-bones`: each piece is `<id>-corrupted`, same footprint, heights and anchor. |
+| `monuments-corrupted` Obelisk and plinth (corrupted) | scatter | corrupted | fungal | 2 | - | The corrupted twin of `monuments`: each piece is `<id>-corrupted`, same footprint, heights and anchor. |
+| `rune-altar-corrupted` Rune altar (corrupted) | platform | corrupted | fungal | 2 | - | The corrupted twin of `rune-altar`: each piece is `<id>-corrupted`, same footprint, heights and anchor. |
+| `spirit-lanterns-corrupted` Spirit lanterns (corrupted) | decor | corrupted | fungal | 2 | - | The corrupted twin of `spirit-lanterns`: each piece is `<id>-corrupted`, same footprint, heights and anchor. |
+| `iron-fences-corrupted` Iron fences and gates (corrupted) | cover | corrupted | fungal | 4 | - | The corrupted twin of `iron-fences`: each piece is `<id>-corrupted`, same footprint, heights and anchor. |
+| `ritual-circles-corrupted` Ritual circles (corrupted) | decor | corrupted | fungal | 3 | - | The corrupted twin of `ritual-circles`: each piece is `<id>-corrupted`, same footprint, heights and anchor. |
+| `bridges-plank-corrupted` Plank bridges (corrupted) | crossing | corrupted | fungal | 4 | - | The corrupted twin of `bridges-plank`: each piece is `<id>-corrupted`, same footprint, heights and anchor. |
+| `bridges-broken-corrupted` Broken bridges (corrupted) | crossing | corrupted | fungal | 2 | - | The corrupted twin of `bridges-broken`: each piece is `<id>-corrupted`, same footprint, heights and anchor. |
+| `rowboats-corrupted` Rowboats (corrupted) | blocker | corrupted | fungal | 2 | - | The corrupted twin of `rowboats`: each piece is `<id>-corrupted`, same footprint, heights and anchor. |
+| `stepping-stones-corrupted` Stepping stones (corrupted) | platform | corrupted | fungal | 5 | - | The corrupted twin of `stepping-stones`: each piece is `<id>-corrupted`, same footprint, heights and anchor. |
+| `trees-dead-corrupted` Dead tree (corrupted) | scatter | corrupted | fungal | 1 | - | The corrupted twin of `trees-dead`: each piece is `<id>-corrupted`, same footprint, heights and anchor. |
+| `buildings-corrupted` Buildings (corrupted) | structure | corrupted | fungal | 7 | - | The corrupted twin of `buildings`: each piece is `<id>-corrupted`, same footprint, heights and anchor. |
+| `building-decks-corrupted` Flat roofs and balconies (corrupted) | structure | corrupted | fungal | 10 | - | The corrupted twin of `building-decks`: each piece is `<id>-corrupted`, same footprint, heights and anchor. |
 
 ## What swaps for what
 
 **Twins** are two looks of the same job with the same footprints: swap one for the other in any map and every rule still holds.
 
 - `trees-temperate` (natural) and `mushroom-trees` (fungal): scatter; fits plain and corrupted.
+- `trees-dead` (natural) and `trees-dead-corrupted` (fungal): scatter; fits any and corrupted.
 - `ground-props-plain` (natural) and `ground-props-corrupted` (fungal): scatter; fits plain and corrupted.
 - `rocks-ledge` (blocky) and `rocks-slab` (natural): platform; fits any and any.
 - `rocks-crag` (blocky) and `rocks-stone` (natural): blocker; fits any and any.
+- `bridges-plank` (timber) and `bridges-plank-corrupted` (fungal): crossing; fits any and corrupted.
+- `bridges-broken` (blocky) and `bridges-broken-corrupted` (fungal): crossing; fits any and corrupted.
 - `stairs-new` (blocky) and `stairs-scaffold` (timber): connector; fits any and any.
+- `ruins-walls` (blocky) and `ruins-walls-corrupted` (fungal): cover; fits any and corrupted.
+- `ruins-walls-long` (blocky) and `ruins-walls-long-corrupted` (fungal): blocker; fits any and corrupted.
+- `ruins-heaps` (blocky) and `ruins-heaps-corrupted` (fungal): blocker; fits any and corrupted.
+- `ruins-floors` (blocky) and `ruins-floors-corrupted` (fungal): platform; fits any and corrupted.
+- `low-hay` (timber) and `low-hay-corrupted` (fungal): platform; fits any and corrupted.
+- `low-stalls` (timber) and `low-stalls-corrupted` (fungal): platform; fits any and corrupted.
+- `low-carts` (timber) and `low-carts-corrupted` (fungal): platform; fits any and corrupted.
+- `gravestones` (bone) and `gravestones-corrupted` (fungal): scatter; fits any and corrupted.
+- `cairns-bones` (bone) and `cairns-bones-corrupted` (fungal): scatter; fits any and corrupted.
+- `monuments` (bone) and `monuments-corrupted` (fungal): scatter; fits any and corrupted.
+- `rune-altar` (bone) and `rune-altar-corrupted` (fungal): platform; fits any and corrupted.
+- `spirit-lanterns` (bone) and `spirit-lanterns-corrupted` (fungal): decor; fits any and corrupted.
+- `iron-fences` (iron) and `iron-fences-corrupted` (fungal): cover; fits any and corrupted.
+- `ritual-circles` (bone) and `ritual-circles-corrupted` (fungal): decor; fits any and corrupted.
+- `rowboats` (timber) and `rowboats-corrupted` (fungal): blocker; fits any and corrupted.
+- `stepping-stones` (natural) and `stepping-stones-corrupted` (fungal): platform; fits any and corrupted.
+- `buildings` (blocky) and `buildings-corrupted` (fungal): structure; fits any and corrupted.
+- `building-decks` (blocky) and `building-decks-corrupted` (fungal): structure; fits any and corrupted.
+- `rocks-ledge-corrupted` (fungal) and `rocks-ledge` (blocky): platform; fits corrupted and any.
+- `rocks-slab-corrupted` (fungal) and `rocks-slab` (natural): platform; fits corrupted and any.
+- `rocks-crag-corrupted` (fungal) and `rocks-crag` (blocky): blocker; fits corrupted and any.
+- `rocks-stone-corrupted` (fungal) and `rocks-stone` (natural): blocker; fits corrupted and any.
+- `stairs-new-corrupted` (fungal) and `stairs-new` (blocky): connector; fits corrupted and any.
+- `stairs-scaffold-corrupted` (fungal) and `stairs-scaffold` (timber): connector; fits corrupted and any.
 
 **Fits `any`** means the piece is drawn on either ground without a variant: `trees-dead`, `logs`, `fences`, `crates`, `rocks-ledge`, `rocks-slab`, `rocks-crag`, `rocks-stone`, `bridges-stone`, `bridges-plank`, `bridges-broken`, `stairs`, `stairs-new`, `stairs-scaffold`, `ruins-walls`, `ruins-walls-grown`, `ruins-walls-long`, `ruins-heaps`, `ruins-heaps-grown`, `ruins-floors`, `ruins-floors-grown`, `low-hay`, `low-stalls`, `low-carts`, `gravestones`, `cairns-bones`, `monuments`, `rune-altar`, `spirit-lanterns`, `iron-fences`, `ritual-circles`, `rowboats`, `stepping-stones`, `destructibles-small`, `destructibles-long`, `weather-rain`, `weather-fog`, `weather-embers`, `weather-ripples`, `traps`, `chests`, `buildings`, `building-decks`.
 
-**Fits one ground only:** `trees-temperate` (plain), `bushes` (plain), `mushroom-trees` (corrupted), `ground-props-plain` (plain), `ground-props-corrupted` (corrupted), `bridge-plank` (plain), `bridges-corrupt` (corrupted), `mycelium` (corrupted), `shelf-fungus` (corrupted), `spore-vents` (corrupted), `thorn-walls` (corrupted), `docks` (plain), `docks-corrupted` (corrupted), `waterfalls` (plain), `waterfalls-corrupted` (corrupted), `lily-pads` (plain), `mushroom-pads` (corrupted), `reeds` (plain), `reeds-corrupted` (corrupted), `weather-haze` (corrupted), `weather-petals` (plain). Do not put these in a set on the other ground.
+**Fits one ground only:** `trees-temperate` (plain), `bushes` (plain), `mushroom-trees` (corrupted), `ground-props-plain` (plain), `ground-props-corrupted` (corrupted), `bridge-plank` (plain), `bridges-corrupt` (corrupted), `mycelium` (corrupted), `shelf-fungus` (corrupted), `spore-vents` (corrupted), `thorn-walls` (corrupted), `docks` (plain), `docks-corrupted` (corrupted), `waterfalls` (plain), `waterfalls-corrupted` (corrupted), `lily-pads` (plain), `mushroom-pads` (corrupted), `reeds` (plain), `reeds-corrupted` (corrupted), `weather-haze` (corrupted), `weather-petals` (plain), `rocks-ledge-corrupted` (corrupted), `rocks-slab-corrupted` (corrupted), `rocks-crag-corrupted` (corrupted), `rocks-stone-corrupted` (corrupted), `stairs-new-corrupted` (corrupted), `stairs-scaffold-corrupted` (corrupted), `ruins-walls-corrupted` (corrupted), `ruins-walls-long-corrupted` (corrupted), `ruins-heaps-corrupted` (corrupted), `ruins-floors-corrupted` (corrupted), `low-hay-corrupted` (corrupted), `low-stalls-corrupted` (corrupted), `low-carts-corrupted` (corrupted), `gravestones-corrupted` (corrupted), `cairns-bones-corrupted` (corrupted), `monuments-corrupted` (corrupted), `rune-altar-corrupted` (corrupted), `spirit-lanterns-corrupted` (corrupted), `iron-fences-corrupted` (corrupted), `ritual-circles-corrupted` (corrupted), `bridges-plank-corrupted` (corrupted), `bridges-broken-corrupted` (corrupted), `rowboats-corrupted` (corrupted), `stepping-stones-corrupted` (corrupted), `trees-dead-corrupted` (corrupted), `buildings-corrupted` (corrupted), `building-decks-corrupted` (corrupted). Do not put these in a set on the other ground.
 
 ## Making a new set
 
