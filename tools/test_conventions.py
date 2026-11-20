@@ -306,3 +306,19 @@ class EveryPersonHasTheBow(unittest.TestCase):
         self.assertEqual(cv.check_bow('undead', {}), [])
         self.assertEqual(cv.check_bow('knight', {}), [])
         self.assertEqual(cv.check_bow('rat', {}), [])
+
+
+class TheBlightShepherd(unittest.TestCase):
+    """The Blight Shepherd is a registered person: a kneeler, with a generator that makes the whole set inside the conventions."""
+
+    def test_it_is_registered_as_a_kneeling_person(self):
+        self.assertIn('blight-shepherd', cv.CREATORS)
+        self.assertIn('blight-shepherd', cv.KNEELERS)
+        self.assertEqual(cv.kind_of('blight-shepherd'), 'humanoid')
+
+    def test_its_ramps_and_eyes_are_valid_and_its_crook_is_part_of_the_body(self):
+        creature = cv.creator_of('blight-shepherd')
+        self.assertEqual(cv.check_ramps(creature.ramps, 'blight-shepherd'), [])
+        self.assertEqual(cv.check_eyes(creature, 'blight-shepherd'), [])
+        self.assertEqual(len(creature.poses['walkingNE']), 8)
+        self.assertEqual(len(creature.poses['attackSE']), 4)

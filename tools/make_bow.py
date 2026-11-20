@@ -138,7 +138,10 @@ def with_bow(creature):
     """The same person (clothes, hair, build, grid) with the bow poses added, and nothing in the hands."""
     import copy
     person = copy.copy(creature)
-    person.poses = dict(creature.poses, bow=frames())
+    drawn = frames()
+    for i, changes in getattr(creature, 'bow_changes', {}).items():      # a build whose head or crown needs the draw lowered a little to stay in the cell
+        drawn[i].update(changes)
+    person.poses = dict(creature.poses, bow=drawn)
     return person
 
 
