@@ -232,6 +232,18 @@ SETS = {
 TWINS = [('stairs-new', 'stairs-scaffold'), ('rocks-ledge', 'rocks-slab'), ('rocks-crag', 'rocks-stone'), ('trees-temperate', 'mushroom-trees'), ('ground-props-plain', 'ground-props-corrupted')]
 
 
+# The corrupted twin of a group (tools/make_corrupted_twins.py): the same pieces under `<id>-corrupted`, the same footprints, heights and anchors, so a tile's scenery can be swapped for its twin.
+TWINNED = ['rocks-ledge', 'rocks-slab', 'rocks-crag', 'rocks-stone', 'stairs-new', 'stairs-scaffold', 'ruins-walls', 'ruins-walls-long', 'ruins-heaps', 'ruins-floors',
+           'low-hay', 'low-stalls', 'low-carts', 'gravestones', 'cairns-bones', 'monuments', 'rune-altar', 'spirit-lanterns', 'iron-fences', 'ritual-circles',
+           'bridges-plank', 'bridges-broken', 'rowboats', 'stepping-stones', 'trees-dead', 'buildings', 'building-decks']
+for _g in TWINNED:
+    GROUPS[_g + '-corrupted'] = dict(GROUPS[_g], label=GROUPS[_g]['label'] + ' (corrupted)', fits='corrupted', style='fungal', twin_group=_g,
+                                     note='The corrupted twin of `%s`: each piece is `<id>-corrupted`, same footprint, heights and anchor.' % _g)
+    for _k in ('ids', 'prefix', 'regex'):
+        GROUPS[_g + '-corrupted'].pop(_k, None)
+    TWINS.append((_g, _g + '-corrupted'))
+
+
 def fits(group, ground):
     return GROUPS[group]['fits'] in ('any', ground)
 
@@ -240,6 +252,9 @@ def resolve(group, data):
     """The asset ids of a group, from assets/data.js (a dict {id: asset}). Exact ids that do not exist are dropped, a prefix finds every one."""
     g = GROUPS[group]
     import re
+    if g.get('twin_group'):
+        return [i + '-corrupted' for i in resolve(g['twin_group'], data) if i + '-corrupted' in data]
+    data = {i: a for i, a in data.items() if not a.get('twin_of')}          # a corrupted twin belongs to its twin group only
     found = [i for i in g.get('ids', []) if i in data]
     if g.get('prefix'):
         found += sorted(i for i in data if i.startswith(g['prefix']) and i not in found)

@@ -52,7 +52,7 @@
    "ids": [
     "tree-dead-tree"
    ],
-   "twin": null
+   "twin": "trees-dead-corrupted"
   },
   "bushes": {
    "label": "Bushes and hedges",
@@ -301,7 +301,7 @@
     "bridge-plank-3x1",
     "bridge-plank-5x1"
    ],
-   "twin": null
+   "twin": "bridges-plank-corrupted"
   },
   "bridges-corrupt": {
    "label": "Corrupted bridges",
@@ -327,7 +327,7 @@
     "bridge-broken-1x5",
     "bridge-broken-5x1"
    ],
-   "twin": null
+   "twin": "bridges-broken-corrupted"
   },
   "stairs": {
    "label": "Ground stairs",
@@ -437,7 +437,7 @@
     "ruin-wall-y-h1",
     "ruin-wall-y-h2"
    ],
-   "twin": null
+   "twin": "ruins-walls-corrupted"
   },
   "ruins-walls-grown": {
    "label": "Overgrown ruined walls",
@@ -475,7 +475,7 @@
     "ruin-wall-2x1-h2",
     "ruin-wall-2x1-h2-grown"
    ],
-   "twin": null
+   "twin": "ruins-walls-long-corrupted"
   },
   "ruins-heaps": {
    "label": "Rubble heaps",
@@ -493,7 +493,7 @@
     "ruin-heap-l-s",
     "ruin-heap-l-w"
    ],
-   "twin": null
+   "twin": "ruins-heaps-corrupted"
   },
   "ruins-heaps-grown": {
    "label": "Overgrown rubble",
@@ -524,7 +524,7 @@
     "ruin-floor-l-s",
     "ruin-floor-l-w"
    ],
-   "twin": null
+   "twin": "ruins-floors-corrupted"
   },
   "ruins-floors-grown": {
    "label": "Overgrown floors",
@@ -563,7 +563,7 @@
     "low-hay-2x2-stepped",
     "low-hay-3x1-stepped"
    ],
-   "twin": null
+   "twin": "low-hay-corrupted"
   },
   "low-stalls": {
    "label": "Stalls and sheds",
@@ -585,7 +585,7 @@
     "low-stall-slope-1x1",
     "low-stall-slope-2x1"
    ],
-   "twin": null
+   "twin": "low-stalls-corrupted"
   },
   "low-carts": {
    "label": "Carts and wagons",
@@ -600,7 +600,7 @@
     "low-wagon-2x1-crates",
     "low-wagon-2x1-hay"
    ],
-   "twin": null
+   "twin": "low-carts-corrupted"
   },
   "mycelium": {
    "label": "Mycelium veins",
@@ -682,7 +682,7 @@
     "gravestone-leaning",
     "gravestone-round"
    ],
-   "twin": null
+   "twin": "gravestones-corrupted"
   },
   "cairns-bones": {
    "label": "Cairns and bones",
@@ -697,7 +697,7 @@
     "cairn-small",
     "cairn-tall"
    ],
-   "twin": null
+   "twin": "cairns-bones-corrupted"
   },
   "monuments": {
    "label": "Obelisk and plinth",
@@ -709,7 +709,7 @@
     "obelisk",
     "rune-plinth"
    ],
-   "twin": null
+   "twin": "monuments-corrupted"
   },
   "rune-altar": {
    "label": "Rune altar",
@@ -721,7 +721,7 @@
     "rune-altar-1x2",
     "rune-altar-2x1"
    ],
-   "twin": null
+   "twin": "rune-altar-corrupted"
   },
   "spirit-lanterns": {
    "label": "Spirit lanterns",
@@ -733,7 +733,7 @@
     "spirit-lantern-post",
     "spirit-lantern-stone"
    ],
-   "twin": null
+   "twin": "spirit-lanterns-corrupted"
   },
   "iron-fences": {
    "label": "Iron fences and gates",
@@ -747,7 +747,7 @@
     "iron-fence-x",
     "iron-fence-y"
    ],
-   "twin": null
+   "twin": "iron-fences-corrupted"
   },
   "ritual-circles": {
    "label": "Ritual circles",
@@ -761,7 +761,7 @@
     "ritual-circle-4"
    ],
    "flat": true,
-   "twin": null
+   "twin": "ritual-circles-corrupted"
   },
   "docks": {
    "label": "Docks",
@@ -802,7 +802,7 @@
     "rowboat-2x1"
    ],
    "on": "water",
-   "twin": null
+   "twin": "rowboats-corrupted"
   },
   "stepping-stones": {
    "label": "Stepping stones",
@@ -818,7 +818,7 @@
     "stepping-3x1"
    ],
    "on": "water",
-   "twin": null
+   "twin": "stepping-stones-corrupted"
   },
   "waterfalls": {
    "label": "Waterfalls",
@@ -1058,7 +1058,7 @@
     "bld-timber-wall",
     "bld-timber-wall-aged"
    ],
-   "twin": null
+   "twin": "buildings-corrupted"
   },
   "building-decks": {
    "label": "Flat roofs and balconies",
@@ -1078,7 +1078,515 @@
     "bld-flat-roof-timber",
     "bld-supports"
    ],
-   "twin": null
+   "twin": "building-decks-corrupted"
+  },
+  "rocks-ledge-corrupted": {
+   "label": "Blocky ledges (corrupted)",
+   "role": "platform",
+   "fits": "corrupted",
+   "style": "fungal",
+   "note": "The corrupted twin of `rocks-ledge`: each piece is `<id>-corrupted`, same footprint, heights and anchor.",
+   "ids": [
+    "rock-ledge-1x1-h1-corrupted",
+    "rock-ledge-1x1-h2-corrupted",
+    "rock-ledge-1x2-h1-corrupted",
+    "rock-ledge-1x2-h2-corrupted",
+    "rock-ledge-1x3-h1-corrupted",
+    "rock-ledge-1x3-h2-corrupted",
+    "rock-ledge-2x1-h1-corrupted",
+    "rock-ledge-2x1-h2-corrupted",
+    "rock-ledge-2x2-h1-corrupted",
+    "rock-ledge-2x2-h2-corrupted",
+    "rock-ledge-3x1-h1-corrupted",
+    "rock-ledge-3x1-h2-corrupted",
+    "rock-ledge-l-e-h1-corrupted",
+    "rock-ledge-l-e-h2-corrupted",
+    "rock-ledge-l-n-h1-corrupted",
+    "rock-ledge-l-n-h2-corrupted",
+    "rock-ledge-l-s-h1-corrupted",
+    "rock-ledge-l-s-h2-corrupted",
+    "rock-ledge-l-w-h1-corrupted",
+    "rock-ledge-l-w-h2-corrupted",
+    "rock-ledge-l4-0-h1-corrupted",
+    "rock-ledge-l4-1-h1-corrupted",
+    "rock-ledge-l4-2-h1-corrupted",
+    "rock-ledge-l4-3-h1-corrupted"
+   ],
+   "twin": "rocks-ledge"
+  },
+  "rocks-slab-corrupted": {
+   "label": "Natural slabs (corrupted)",
+   "role": "platform",
+   "fits": "corrupted",
+   "style": "fungal",
+   "note": "The corrupted twin of `rocks-slab`: each piece is `<id>-corrupted`, same footprint, heights and anchor.",
+   "ids": [
+    "rock-slab-1x1-h1-corrupted",
+    "rock-slab-1x1-h2-corrupted",
+    "rock-slab-1x2-h1-corrupted",
+    "rock-slab-1x2-h2-corrupted",
+    "rock-slab-1x3-h1-corrupted",
+    "rock-slab-2x1-h1-corrupted",
+    "rock-slab-2x1-h2-corrupted",
+    "rock-slab-2x2-h1-corrupted",
+    "rock-slab-2x2-h2-corrupted",
+    "rock-slab-3x1-h1-corrupted",
+    "rock-slab-l-e-h1-corrupted",
+    "rock-slab-l-n-h1-corrupted",
+    "rock-slab-l-s-h1-corrupted",
+    "rock-slab-l-w-h1-corrupted"
+   ],
+   "twin": "rocks-slab"
+  },
+  "rocks-crag-corrupted": {
+   "label": "Blocky crags (corrupted)",
+   "role": "blocker",
+   "fits": "corrupted",
+   "style": "fungal",
+   "note": "The corrupted twin of `rocks-crag`: each piece is `<id>-corrupted`, same footprint, heights and anchor.",
+   "ids": [
+    "rock-crag-1x1-a-corrupted",
+    "rock-crag-1x1-b-corrupted",
+    "rock-crag-1x1-c-corrupted",
+    "rock-crag-1x2-corrupted",
+    "rock-crag-1x3-corrupted",
+    "rock-crag-2x1-corrupted",
+    "rock-crag-2x2-corrupted",
+    "rock-crag-3x1-corrupted",
+    "rock-crag-l-e-corrupted",
+    "rock-crag-l-n-corrupted",
+    "rock-crag-l-s-corrupted",
+    "rock-crag-l-w-corrupted"
+   ],
+   "twin": "rocks-crag"
+  },
+  "rocks-stone-corrupted": {
+   "label": "Natural stones (corrupted)",
+   "role": "blocker",
+   "fits": "corrupted",
+   "style": "fungal",
+   "note": "The corrupted twin of `rocks-stone`: each piece is `<id>-corrupted`, same footprint, heights and anchor.",
+   "ids": [
+    "rock-stone-boulder-corrupted",
+    "rock-stone-cluster-corrupted",
+    "rock-stone-outcrop-1x3-corrupted",
+    "rock-stone-outcrop-3x1-corrupted",
+    "rock-stone-pair-1x2-corrupted",
+    "rock-stone-pair-2x1-corrupted",
+    "rock-stone-round-corrupted",
+    "rock-stone-scree-e-corrupted",
+    "rock-stone-scree-n-corrupted",
+    "rock-stone-scree-s-corrupted",
+    "rock-stone-scree-w-corrupted",
+    "rock-stone-standing-corrupted"
+   ],
+   "twin": "rocks-stone"
+  },
+  "stairs-new-corrupted": {
+   "label": "Stairs and ramps (corrupted)",
+   "role": "connector",
+   "fits": "corrupted",
+   "style": "fungal",
+   "note": "The corrupted twin of `stairs-new`: each piece is `<id>-corrupted`, same footprint, heights and anchor.",
+   "ids": [
+    "stair-h1-ne-corrupted",
+    "stair-h1-nw-corrupted",
+    "stair-h1-se-corrupted",
+    "stair-h1-sw-corrupted",
+    "stair-h2-ne-corrupted",
+    "stair-h2-nw-corrupted",
+    "stair-h2-se-corrupted",
+    "stair-h2-sw-corrupted",
+    "stair-ledge-ramp-h1-ne-corrupted",
+    "stair-ledge-ramp-h1-nw-corrupted",
+    "stair-ledge-ramp-h1-se-corrupted",
+    "stair-ledge-ramp-h1-sw-corrupted",
+    "stair-ledge-ramp-h2-ne-corrupted",
+    "stair-ledge-ramp-h2-nw-corrupted",
+    "stair-ledge-ramp-h2-se-corrupted",
+    "stair-ledge-ramp-h2-sw-corrupted",
+    "stair-ramp-h1-ne-corrupted",
+    "stair-ramp-h1-nw-corrupted",
+    "stair-ramp-h1-se-corrupted",
+    "stair-ramp-h1-sw-corrupted",
+    "stair-ramp-h2-ne-corrupted",
+    "stair-ramp-h2-nw-corrupted",
+    "stair-ramp-h2-se-corrupted",
+    "stair-ramp-h2-sw-corrupted"
+   ],
+   "twin": "stairs-new"
+  },
+  "stairs-scaffold-corrupted": {
+   "label": "Scaffold stairs and ramps (corrupted)",
+   "role": "connector",
+   "fits": "corrupted",
+   "style": "fungal",
+   "note": "The corrupted twin of `stairs-scaffold`: each piece is `<id>-corrupted`, same footprint, heights and anchor.",
+   "ids": [
+    "scaffold-h1-ne-corrupted",
+    "scaffold-h1-nw-corrupted",
+    "scaffold-h1-se-corrupted",
+    "scaffold-h1-sw-corrupted",
+    "scaffold-h2-ne-corrupted",
+    "scaffold-h2-nw-corrupted",
+    "scaffold-h2-se-corrupted",
+    "scaffold-h2-sw-corrupted",
+    "scaffold-ledge-ramp-h1-ne-corrupted",
+    "scaffold-ledge-ramp-h1-nw-corrupted",
+    "scaffold-ledge-ramp-h1-se-corrupted",
+    "scaffold-ledge-ramp-h1-sw-corrupted",
+    "scaffold-ledge-ramp-h2-ne-corrupted",
+    "scaffold-ledge-ramp-h2-nw-corrupted",
+    "scaffold-ledge-ramp-h2-se-corrupted",
+    "scaffold-ledge-ramp-h2-sw-corrupted",
+    "scaffold-ramp-h1-ne-corrupted",
+    "scaffold-ramp-h1-nw-corrupted",
+    "scaffold-ramp-h1-se-corrupted",
+    "scaffold-ramp-h1-sw-corrupted",
+    "scaffold-ramp-h2-ne-corrupted",
+    "scaffold-ramp-h2-nw-corrupted",
+    "scaffold-ramp-h2-se-corrupted",
+    "scaffold-ramp-h2-sw-corrupted"
+   ],
+   "twin": "stairs-scaffold"
+  },
+  "ruins-walls-corrupted": {
+   "label": "Ruined walls (corrupted)",
+   "role": "cover",
+   "fits": "corrupted",
+   "style": "fungal",
+   "note": "The corrupted twin of `ruins-walls`: each piece is `<id>-corrupted`, same footprint, heights and anchor.",
+   "ids": [
+    "ruin-arch-x-corrupted",
+    "ruin-arch-y-corrupted",
+    "ruin-corner-nw-ne-h1-corrupted",
+    "ruin-corner-nw-ne-h2-corrupted",
+    "ruin-corner-nw-sw-h1-corrupted",
+    "ruin-corner-nw-sw-h2-corrupted",
+    "ruin-corner-se-ne-h1-corrupted",
+    "ruin-corner-se-ne-h2-corrupted",
+    "ruin-corner-se-sw-h1-corrupted",
+    "ruin-corner-se-sw-h2-corrupted",
+    "ruin-tee-ne-h1-corrupted",
+    "ruin-tee-nw-h1-corrupted",
+    "ruin-tee-se-h1-corrupted",
+    "ruin-tee-sw-h1-corrupted",
+    "ruin-wall-x-h05-corrupted",
+    "ruin-wall-x-h1-corrupted",
+    "ruin-wall-x-h2-corrupted",
+    "ruin-wall-y-h05-corrupted",
+    "ruin-wall-y-h1-corrupted",
+    "ruin-wall-y-h2-corrupted"
+   ],
+   "twin": "ruins-walls"
+  },
+  "ruins-walls-long-corrupted": {
+   "label": "Long ruined walls (corrupted)",
+   "role": "blocker",
+   "fits": "corrupted",
+   "style": "fungal",
+   "note": "The corrupted twin of `ruins-walls-long`: each piece is `<id>-corrupted`, same footprint, heights and anchor.",
+   "ids": [
+    "ruin-wall-1x2-h1-corrupted",
+    "ruin-wall-1x2-h2-corrupted",
+    "ruin-wall-2x1-h1-corrupted",
+    "ruin-wall-2x1-h2-corrupted"
+   ],
+   "twin": "ruins-walls-long"
+  },
+  "ruins-heaps-corrupted": {
+   "label": "Rubble heaps (corrupted)",
+   "role": "blocker",
+   "fits": "corrupted",
+   "style": "fungal",
+   "note": "The corrupted twin of `ruins-heaps`: each piece is `<id>-corrupted`, same footprint, heights and anchor.",
+   "ids": [
+    "ruin-heap-1x1-corrupted",
+    "ruin-heap-1x2-corrupted",
+    "ruin-heap-2x1-corrupted",
+    "ruin-heap-2x2-corrupted",
+    "ruin-heap-l-e-corrupted",
+    "ruin-heap-l-n-corrupted",
+    "ruin-heap-l-s-corrupted",
+    "ruin-heap-l-w-corrupted"
+   ],
+   "twin": "ruins-heaps"
+  },
+  "ruins-floors-corrupted": {
+   "label": "Foundation floors (corrupted)",
+   "role": "platform",
+   "fits": "corrupted",
+   "style": "fungal",
+   "note": "The corrupted twin of `ruins-floors`: each piece is `<id>-corrupted`, same footprint, heights and anchor.",
+   "ids": [
+    "ruin-floor-1x1-corrupted",
+    "ruin-floor-1x2-corrupted",
+    "ruin-floor-2x1-corrupted",
+    "ruin-floor-2x2-corrupted",
+    "ruin-floor-l-e-corrupted",
+    "ruin-floor-l-n-corrupted",
+    "ruin-floor-l-s-corrupted",
+    "ruin-floor-l-w-corrupted"
+   ],
+   "twin": "ruins-floors"
+  },
+  "low-hay-corrupted": {
+   "label": "Haybales and crate piles (corrupted)",
+   "role": "platform",
+   "fits": "corrupted",
+   "style": "fungal",
+   "note": "The corrupted twin of `low-hay`: each piece is `<id>-corrupted`, same footprint, heights and anchor.",
+   "ids": [
+    "low-crates-1x1-h1-corrupted",
+    "low-crates-1x1-h2-corrupted",
+    "low-crates-1x2-stepped-corrupted",
+    "low-crates-2x1-stepped-corrupted",
+    "low-crates-2x2-stepped-corrupted",
+    "low-crates-l-stepped-corrupted",
+    "low-hay-1x1-h1-corrupted",
+    "low-hay-1x1-h2-corrupted",
+    "low-hay-1x2-h1-corrupted",
+    "low-hay-1x2-stepped-corrupted",
+    "low-hay-2x1-h1-corrupted",
+    "low-hay-2x1-stepped-corrupted",
+    "low-hay-2x2-h1-corrupted",
+    "low-hay-2x2-stepped-corrupted",
+    "low-hay-3x1-stepped-corrupted"
+   ],
+   "twin": "low-hay"
+  },
+  "low-stalls-corrupted": {
+   "label": "Stalls and sheds (corrupted)",
+   "role": "platform",
+   "fits": "corrupted",
+   "style": "fungal",
+   "note": "The corrupted twin of `low-stalls`: each piece is `<id>-corrupted`, same footprint, heights and anchor.",
+   "ids": [
+    "low-shed-1x1-h1-se-corrupted",
+    "low-shed-1x1-h1-sw-corrupted",
+    "low-shed-1x1-h2-se-corrupted",
+    "low-shed-1x1-h2-sw-corrupted",
+    "low-shed-1x2-h1-se-corrupted",
+    "low-shed-2x1-h1-sw-corrupted",
+    "low-stall-1x1-corrupted",
+    "low-stall-1x1-cool-corrupted",
+    "low-stall-1x2-corrupted",
+    "low-stall-2x1-corrupted",
+    "low-stall-slope-1x1-corrupted",
+    "low-stall-slope-2x1-corrupted"
+   ],
+   "twin": "low-stalls"
+  },
+  "low-carts-corrupted": {
+   "label": "Carts and wagons (corrupted)",
+   "role": "platform",
+   "fits": "corrupted",
+   "style": "fungal",
+   "note": "The corrupted twin of `low-carts`: each piece is `<id>-corrupted`, same footprint, heights and anchor.",
+   "ids": [
+    "low-cart-crates-corrupted",
+    "low-cart-hay-corrupted",
+    "low-wagon-1x2-hay-corrupted",
+    "low-wagon-2x1-crates-corrupted",
+    "low-wagon-2x1-hay-corrupted"
+   ],
+   "twin": "low-carts"
+  },
+  "gravestones-corrupted": {
+   "label": "Gravestones (corrupted)",
+   "role": "scatter",
+   "fits": "corrupted",
+   "style": "fungal",
+   "note": "The corrupted twin of `gravestones`: each piece is `<id>-corrupted`, same footprint, heights and anchor.",
+   "ids": [
+    "gravestone-broken-corrupted",
+    "gravestone-cross-corrupted",
+    "gravestone-leaning-corrupted",
+    "gravestone-round-corrupted"
+   ],
+   "twin": "gravestones"
+  },
+  "cairns-bones-corrupted": {
+   "label": "Cairns and bones (corrupted)",
+   "role": "scatter",
+   "fits": "corrupted",
+   "style": "fungal",
+   "note": "The corrupted twin of `cairns-bones`: each piece is `<id>-corrupted`, same footprint, heights and anchor.",
+   "ids": [
+    "bones-ribs-corrupted",
+    "bones-scatter-corrupted",
+    "bones-skull-corrupted",
+    "cairn-small-corrupted",
+    "cairn-tall-corrupted"
+   ],
+   "twin": "cairns-bones"
+  },
+  "monuments-corrupted": {
+   "label": "Obelisk and plinth (corrupted)",
+   "role": "scatter",
+   "fits": "corrupted",
+   "style": "fungal",
+   "note": "The corrupted twin of `monuments`: each piece is `<id>-corrupted`, same footprint, heights and anchor.",
+   "ids": [
+    "obelisk-corrupted",
+    "rune-plinth-corrupted"
+   ],
+   "twin": "monuments"
+  },
+  "rune-altar-corrupted": {
+   "label": "Rune altar (corrupted)",
+   "role": "platform",
+   "fits": "corrupted",
+   "style": "fungal",
+   "note": "The corrupted twin of `rune-altar`: each piece is `<id>-corrupted`, same footprint, heights and anchor.",
+   "ids": [
+    "rune-altar-1x2-corrupted",
+    "rune-altar-2x1-corrupted"
+   ],
+   "twin": "rune-altar"
+  },
+  "spirit-lanterns-corrupted": {
+   "label": "Spirit lanterns (corrupted)",
+   "role": "decor",
+   "fits": "corrupted",
+   "style": "fungal",
+   "note": "The corrupted twin of `spirit-lanterns`: each piece is `<id>-corrupted`, same footprint, heights and anchor.",
+   "ids": [
+    "spirit-lantern-post-corrupted",
+    "spirit-lantern-stone-corrupted"
+   ],
+   "twin": "spirit-lanterns"
+  },
+  "iron-fences-corrupted": {
+   "label": "Iron fences and gates (corrupted)",
+   "role": "cover",
+   "fits": "corrupted",
+   "style": "fungal",
+   "note": "The corrupted twin of `iron-fences`: each piece is `<id>-corrupted`, same footprint, heights and anchor.",
+   "ids": [
+    "graveyard-gate-x-corrupted",
+    "graveyard-gate-y-corrupted",
+    "iron-fence-x-corrupted",
+    "iron-fence-y-corrupted"
+   ],
+   "twin": "iron-fences"
+  },
+  "ritual-circles-corrupted": {
+   "label": "Ritual circles (corrupted)",
+   "role": "decor",
+   "fits": "corrupted",
+   "style": "fungal",
+   "note": "The corrupted twin of `ritual-circles`: each piece is `<id>-corrupted`, same footprint, heights and anchor.",
+   "ids": [
+    "ritual-circle-2-corrupted",
+    "ritual-circle-3-corrupted",
+    "ritual-circle-4-corrupted"
+   ],
+   "flat": true,
+   "twin": "ritual-circles"
+  },
+  "bridges-plank-corrupted": {
+   "label": "Plank bridges (corrupted)",
+   "role": "crossing",
+   "fits": "corrupted",
+   "style": "fungal",
+   "note": "The corrupted twin of `bridges-plank`: each piece is `<id>-corrupted`, same footprint, heights and anchor.",
+   "ids": [
+    "bridge-plank-1x3-corrupted",
+    "bridge-plank-1x5-corrupted",
+    "bridge-plank-3x1-corrupted",
+    "bridge-plank-5x1-corrupted"
+   ],
+   "twin": "bridges-plank"
+  },
+  "bridges-broken-corrupted": {
+   "label": "Broken bridges (corrupted)",
+   "role": "crossing",
+   "fits": "corrupted",
+   "style": "fungal",
+   "note": "The corrupted twin of `bridges-broken`: each piece is `<id>-corrupted`, same footprint, heights and anchor.",
+   "ids": [
+    "bridge-broken-1x5-corrupted",
+    "bridge-broken-5x1-corrupted"
+   ],
+   "twin": "bridges-broken"
+  },
+  "rowboats-corrupted": {
+   "label": "Rowboats (corrupted)",
+   "role": "blocker",
+   "fits": "corrupted",
+   "style": "fungal",
+   "note": "The corrupted twin of `rowboats`: each piece is `<id>-corrupted`, same footprint, heights and anchor.",
+   "ids": [
+    "rowboat-1x2-corrupted",
+    "rowboat-2x1-corrupted"
+   ],
+   "on": "water",
+   "twin": "rowboats"
+  },
+  "stepping-stones-corrupted": {
+   "label": "Stepping stones (corrupted)",
+   "role": "platform",
+   "fits": "corrupted",
+   "style": "fungal",
+   "note": "The corrupted twin of `stepping-stones`: each piece is `<id>-corrupted`, same footprint, heights and anchor.",
+   "ids": [
+    "stepping-1x1-corrupted",
+    "stepping-1x2-corrupted",
+    "stepping-1x3-corrupted",
+    "stepping-2x1-corrupted",
+    "stepping-3x1-corrupted"
+   ],
+   "on": "water",
+   "twin": "stepping-stones"
+  },
+  "trees-dead-corrupted": {
+   "label": "Dead tree (corrupted)",
+   "role": "scatter",
+   "fits": "corrupted",
+   "style": "fungal",
+   "note": "The corrupted twin of `trees-dead`: each piece is `<id>-corrupted`, same footprint, heights and anchor.",
+   "ids": [
+    "tree-dead-tree-corrupted"
+   ],
+   "twin": "trees-dead"
+  },
+  "buildings-corrupted": {
+   "label": "Buildings (corrupted)",
+   "role": "structure",
+   "fits": "corrupted",
+   "style": "fungal",
+   "note": "The corrupted twin of `buildings`: each piece is `<id>-corrupted`, same footprint, heights and anchor.",
+   "ids": [
+    "bld-extras-corrupted",
+    "bld-roof-slate-corrupted",
+    "bld-roof-teal-corrupted",
+    "bld-roof-terracotta-corrupted",
+    "bld-spires-corrupted",
+    "bld-stone-wall-corrupted",
+    "bld-timber-wall-corrupted"
+   ],
+   "twin": "buildings"
+  },
+  "building-decks-corrupted": {
+   "label": "Flat roofs and balconies (corrupted)",
+   "role": "structure",
+   "fits": "corrupted",
+   "style": "fungal",
+   "note": "The corrupted twin of `building-decks`: each piece is `<id>-corrupted`, same footprint, heights and anchor.",
+   "ids": [
+    "bld-balcony-plank-corrupted",
+    "bld-balcony-stone-corrupted",
+    "bld-balcony-timber-corrupted",
+    "bld-flat-roof-plank-corrupted",
+    "bld-flat-roof-slate-corrupted",
+    "bld-flat-roof-stone-corrupted",
+    "bld-flat-roof-teal-corrupted",
+    "bld-flat-roof-tile-corrupted",
+    "bld-flat-roof-timber-corrupted",
+    "bld-supports-corrupted"
+   ],
+   "twin": "building-decks"
   }
  },
  "sets": {

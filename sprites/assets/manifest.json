@@ -12666,6 +12666,4427 @@
    "frames": 1
   },
   {
+   "id": "rock-ledge-1x1-h1-corrupted",
+   "label": "Rock ledge 1 x 1, 1 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 38,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 28
+   },
+   "file": "corrupted-twins/rock-ledge-1x1-h1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-ledge-1x2-h1-corrupted",
+   "label": "Rock ledge 1 x 2, 1 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 46,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 32
+   },
+   "file": "corrupted-twins/rock-ledge-1x2-h1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-ledge-2x1-h1-corrupted",
+   "label": "Rock ledge 2 x 1, 1 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 46,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 32
+   },
+   "file": "corrupted-twins/rock-ledge-2x1-h1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-ledge-2x2-h1-corrupted",
+   "label": "Rock ledge 2 x 2, 1 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 54,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 36
+   },
+   "file": "corrupted-twins/rock-ledge-2x2-h1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-ledge-1x1-h2-corrupted",
+   "label": "Rock ledge 1 x 1, 2 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 54,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 44
+   },
+   "file": "corrupted-twins/rock-ledge-1x1-h2-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-ledge-1x2-h2-corrupted",
+   "label": "Rock ledge 1 x 2, 2 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 62,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 48
+   },
+   "file": "corrupted-twins/rock-ledge-1x2-h2-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-ledge-2x1-h2-corrupted",
+   "label": "Rock ledge 2 x 1, 2 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 62,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 48
+   },
+   "file": "corrupted-twins/rock-ledge-2x1-h2-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-ledge-2x2-h2-corrupted",
+   "label": "Rock ledge 2 x 2, 2 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 70,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 52
+   },
+   "file": "corrupted-twins/rock-ledge-2x2-h2-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-ledge-1x3-h1-corrupted",
+   "label": "Rock ledge 1 x 3, 1 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 54,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 36
+   },
+   "file": "corrupted-twins/rock-ledge-1x3-h1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-ledge-3x1-h1-corrupted",
+   "label": "Rock ledge 3 x 1, 1 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 54,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 36
+   },
+   "file": "corrupted-twins/rock-ledge-3x1-h1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-ledge-1x3-h2-corrupted",
+   "label": "Rock ledge 1 x 3, 2 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 70,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 52
+   },
+   "file": "corrupted-twins/rock-ledge-1x3-h2-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-ledge-3x1-h2-corrupted",
+   "label": "Rock ledge 3 x 1, 2 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 70,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 52
+   },
+   "file": "corrupted-twins/rock-ledge-3x1-h2-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-ledge-l-n-h1-corrupted",
+   "label": "Rock ledge, L (empty n), 1 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 54,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 36
+   },
+   "file": "corrupted-twins/rock-ledge-l-n-h1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-ledge-l-e-h1-corrupted",
+   "label": "Rock ledge, L (empty e), 1 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 54,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 36
+   },
+   "file": "corrupted-twins/rock-ledge-l-e-h1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-ledge-l-s-h1-corrupted",
+   "label": "Rock ledge, L (empty s), 1 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 54,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 36
+   },
+   "file": "corrupted-twins/rock-ledge-l-s-h1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-ledge-l-w-h1-corrupted",
+   "label": "Rock ledge, L (empty w), 1 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 54,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 36
+   },
+   "file": "corrupted-twins/rock-ledge-l-w-h1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-ledge-l-n-h2-corrupted",
+   "label": "Rock ledge, L (empty n), 2 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 70,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 52
+   },
+   "file": "corrupted-twins/rock-ledge-l-n-h2-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-ledge-l-e-h2-corrupted",
+   "label": "Rock ledge, L (empty e), 2 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 70,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 52
+   },
+   "file": "corrupted-twins/rock-ledge-l-e-h2-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-ledge-l-s-h2-corrupted",
+   "label": "Rock ledge, L (empty s), 2 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 70,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 52
+   },
+   "file": "corrupted-twins/rock-ledge-l-s-h2-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-ledge-l-w-h2-corrupted",
+   "label": "Rock ledge, L (empty w), 2 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 70,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 52
+   },
+   "file": "corrupted-twins/rock-ledge-l-w-h2-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-ledge-l4-0-h1-corrupted",
+   "label": "Rock ledge, long L (turn 0), 1 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 92,
+   "h": 62,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 46,
+    "y": 40
+   },
+   "file": "corrupted-twins/rock-ledge-l4-0-h1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-ledge-l4-1-h1-corrupted",
+   "label": "Rock ledge, long L (turn 1), 1 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 92,
+   "h": 62,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 46,
+    "y": 40
+   },
+   "file": "corrupted-twins/rock-ledge-l4-1-h1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-ledge-l4-2-h1-corrupted",
+   "label": "Rock ledge, long L (turn 2), 1 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 92,
+   "h": 62,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 46,
+    "y": 40
+   },
+   "file": "corrupted-twins/rock-ledge-l4-2-h1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-ledge-l4-3-h1-corrupted",
+   "label": "Rock ledge, long L (turn 3), 1 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 92,
+   "h": 62,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 46,
+    "y": 40
+   },
+   "file": "corrupted-twins/rock-ledge-l4-3-h1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-crag-1x1-a-corrupted",
+   "label": "Boulder, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 33,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 23
+   },
+   "file": "corrupted-twins/rock-crag-1x1-a-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-crag-1x1-b-corrupted",
+   "label": "Crag, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 45,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 35
+   },
+   "file": "corrupted-twins/rock-crag-1x1-b-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-crag-1x1-c-corrupted",
+   "label": "Tall crag, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 63,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 53
+   },
+   "file": "corrupted-twins/rock-crag-1x1-c-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-crag-1x2-corrupted",
+   "label": "Crag ridge 1 x 2, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 64,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 50
+   },
+   "file": "corrupted-twins/rock-crag-1x2-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-crag-2x1-corrupted",
+   "label": "Crag ridge 2 x 1, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 60,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 46
+   },
+   "file": "corrupted-twins/rock-crag-2x1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-crag-2x2-corrupted",
+   "label": "Massif 2 x 2, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 89,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 71
+   },
+   "file": "corrupted-twins/rock-crag-2x2-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-crag-1x3-corrupted",
+   "label": "Long ridge 1 x 3, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 66,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 48
+   },
+   "file": "corrupted-twins/rock-crag-1x3-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-crag-3x1-corrupted",
+   "label": "Long ridge 3 x 1, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 68,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 50
+   },
+   "file": "corrupted-twins/rock-crag-3x1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-crag-l-n-corrupted",
+   "label": "Scree, L (empty n), corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 60,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 42
+   },
+   "file": "corrupted-twins/rock-crag-l-n-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-crag-l-e-corrupted",
+   "label": "Scree, L (empty e), corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 62,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 44
+   },
+   "file": "corrupted-twins/rock-crag-l-e-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-crag-l-s-corrupted",
+   "label": "Scree, L (empty s), corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 61,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 43
+   },
+   "file": "corrupted-twins/rock-crag-l-s-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-crag-l-w-corrupted",
+   "label": "Scree, L (empty w), corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 62,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 44
+   },
+   "file": "corrupted-twins/rock-crag-l-w-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-slab-1x1-h1-corrupted",
+   "label": "Worn slab 1 x 1, 1 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 38,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 28
+   },
+   "file": "corrupted-twins/rock-slab-1x1-h1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-slab-1x2-h1-corrupted",
+   "label": "Worn slab 1 x 2, 1 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 46,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 32
+   },
+   "file": "corrupted-twins/rock-slab-1x2-h1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-slab-2x1-h1-corrupted",
+   "label": "Worn slab 2 x 1, 1 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 46,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 32
+   },
+   "file": "corrupted-twins/rock-slab-2x1-h1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-slab-2x2-h1-corrupted",
+   "label": "Worn slab 2 x 2, 1 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 54,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 36
+   },
+   "file": "corrupted-twins/rock-slab-2x2-h1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-slab-1x1-h2-corrupted",
+   "label": "Worn slab 1 x 1, 2 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 54,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 44
+   },
+   "file": "corrupted-twins/rock-slab-1x1-h2-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-slab-1x2-h2-corrupted",
+   "label": "Worn slab 1 x 2, 2 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 62,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 48
+   },
+   "file": "corrupted-twins/rock-slab-1x2-h2-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-slab-2x1-h2-corrupted",
+   "label": "Worn slab 2 x 1, 2 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 62,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 48
+   },
+   "file": "corrupted-twins/rock-slab-2x1-h2-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-slab-2x2-h2-corrupted",
+   "label": "Worn slab 2 x 2, 2 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 70,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 52
+   },
+   "file": "corrupted-twins/rock-slab-2x2-h2-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-slab-1x3-h1-corrupted",
+   "label": "Worn slab 1 x 3, 1 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 54,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 36
+   },
+   "file": "corrupted-twins/rock-slab-1x3-h1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-slab-3x1-h1-corrupted",
+   "label": "Worn slab 3 x 1, 1 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 54,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 36
+   },
+   "file": "corrupted-twins/rock-slab-3x1-h1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-slab-l-n-h1-corrupted",
+   "label": "Worn slab, L (empty n), 1 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 54,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 36
+   },
+   "file": "corrupted-twins/rock-slab-l-n-h1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-slab-l-e-h1-corrupted",
+   "label": "Worn slab, L (empty e), 1 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 54,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 36
+   },
+   "file": "corrupted-twins/rock-slab-l-e-h1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-slab-l-s-h1-corrupted",
+   "label": "Worn slab, L (empty s), 1 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 54,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 36
+   },
+   "file": "corrupted-twins/rock-slab-l-s-h1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-slab-l-w-h1-corrupted",
+   "label": "Worn slab, L (empty w), 1 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 54,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 36
+   },
+   "file": "corrupted-twins/rock-slab-l-w-h1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-stone-boulder-corrupted",
+   "label": "Boulder, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 33,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 23
+   },
+   "file": "corrupted-twins/rock-stone-boulder-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-stone-round-corrupted",
+   "label": "Round stone, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 43,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 33
+   },
+   "file": "corrupted-twins/rock-stone-round-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-stone-standing-corrupted",
+   "label": "Standing stone, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 62,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 52
+   },
+   "file": "corrupted-twins/rock-stone-standing-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-stone-pair-1x2-corrupted",
+   "label": "Stone pair 1 x 2, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 49,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 35
+   },
+   "file": "corrupted-twins/rock-stone-pair-1x2-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-stone-pair-2x1-corrupted",
+   "label": "Stone pair 2 x 1, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 47,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 33
+   },
+   "file": "corrupted-twins/rock-stone-pair-2x1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-stone-cluster-corrupted",
+   "label": "Stone cluster 2 x 2, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 70,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 52
+   },
+   "file": "corrupted-twins/rock-stone-cluster-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-stone-outcrop-1x3-corrupted",
+   "label": "Outcrop 1 x 3, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 60,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 42
+   },
+   "file": "corrupted-twins/rock-stone-outcrop-1x3-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-stone-outcrop-3x1-corrupted",
+   "label": "Outcrop 3 x 1, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 64,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 46
+   },
+   "file": "corrupted-twins/rock-stone-outcrop-3x1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-stone-scree-n-corrupted",
+   "label": "Scree, L (empty n), corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 55,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 37
+   },
+   "file": "corrupted-twins/rock-stone-scree-n-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-stone-scree-e-corrupted",
+   "label": "Scree, L (empty e), corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 56,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 38
+   },
+   "file": "corrupted-twins/rock-stone-scree-e-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-stone-scree-s-corrupted",
+   "label": "Scree, L (empty s), corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 57,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 39
+   },
+   "file": "corrupted-twins/rock-stone-scree-s-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rock-stone-scree-w-corrupted",
+   "label": "Scree, L (empty w), corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 55,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 37
+   },
+   "file": "corrupted-twins/rock-stone-scree-w-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "stair-h1-se-corrupted",
+   "label": "Stone stairs, 1 up, rising toward SE, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 46,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 32
+   },
+   "file": "corrupted-twins/stair-h1-se-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "stair-h1-nw-corrupted",
+   "label": "Stone stairs, 1 up, rising toward NW, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 46,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 32
+   },
+   "file": "corrupted-twins/stair-h1-nw-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "stair-h1-sw-corrupted",
+   "label": "Stone stairs, 1 up, rising toward SW, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 46,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 32
+   },
+   "file": "corrupted-twins/stair-h1-sw-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "stair-h1-ne-corrupted",
+   "label": "Stone stairs, 1 up, rising toward NE, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 46,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 32
+   },
+   "file": "corrupted-twins/stair-h1-ne-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "stair-h2-se-corrupted",
+   "label": "Stone stairs, 2 up, rising toward SE, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 70,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 52
+   },
+   "file": "corrupted-twins/stair-h2-se-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "stair-h2-nw-corrupted",
+   "label": "Stone stairs, 2 up, rising toward NW, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 70,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 52
+   },
+   "file": "corrupted-twins/stair-h2-nw-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "stair-h2-sw-corrupted",
+   "label": "Stone stairs, 2 up, rising toward SW, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 70,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 52
+   },
+   "file": "corrupted-twins/stair-h2-sw-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "stair-h2-ne-corrupted",
+   "label": "Stone stairs, 2 up, rising toward NE, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 70,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 52
+   },
+   "file": "corrupted-twins/stair-h2-ne-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "stair-ramp-h1-se-corrupted",
+   "label": "Stone ramp, 1 up, rising toward SE, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 46,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 32
+   },
+   "file": "corrupted-twins/stair-ramp-h1-se-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "stair-ramp-h1-nw-corrupted",
+   "label": "Stone ramp, 1 up, rising toward NW, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 46,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 32
+   },
+   "file": "corrupted-twins/stair-ramp-h1-nw-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "stair-ramp-h1-sw-corrupted",
+   "label": "Stone ramp, 1 up, rising toward SW, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 46,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 32
+   },
+   "file": "corrupted-twins/stair-ramp-h1-sw-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "stair-ramp-h1-ne-corrupted",
+   "label": "Stone ramp, 1 up, rising toward NE, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 46,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 32
+   },
+   "file": "corrupted-twins/stair-ramp-h1-ne-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "stair-ramp-h2-se-corrupted",
+   "label": "Stone ramp, 2 up, rising toward SE, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 70,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 52
+   },
+   "file": "corrupted-twins/stair-ramp-h2-se-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "stair-ramp-h2-nw-corrupted",
+   "label": "Stone ramp, 2 up, rising toward NW, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 70,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 52
+   },
+   "file": "corrupted-twins/stair-ramp-h2-nw-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "stair-ramp-h2-sw-corrupted",
+   "label": "Stone ramp, 2 up, rising toward SW, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 70,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 52
+   },
+   "file": "corrupted-twins/stair-ramp-h2-sw-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "stair-ramp-h2-ne-corrupted",
+   "label": "Stone ramp, 2 up, rising toward NE, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 70,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 52
+   },
+   "file": "corrupted-twins/stair-ramp-h2-ne-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "stair-ledge-ramp-h1-se-corrupted",
+   "label": "Ledge with a ramp, 1 up, rising toward SE, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 46,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 32
+   },
+   "file": "corrupted-twins/stair-ledge-ramp-h1-se-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "stair-ledge-ramp-h1-nw-corrupted",
+   "label": "Ledge with a ramp, 1 up, rising toward NW, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 46,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 32
+   },
+   "file": "corrupted-twins/stair-ledge-ramp-h1-nw-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "stair-ledge-ramp-h1-sw-corrupted",
+   "label": "Ledge with a ramp, 1 up, rising toward SW, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 46,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 32
+   },
+   "file": "corrupted-twins/stair-ledge-ramp-h1-sw-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "stair-ledge-ramp-h1-ne-corrupted",
+   "label": "Ledge with a ramp, 1 up, rising toward NE, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 46,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 32
+   },
+   "file": "corrupted-twins/stair-ledge-ramp-h1-ne-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "stair-ledge-ramp-h2-se-corrupted",
+   "label": "Ledge with a ramp, 2 up, rising toward SE, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 70,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 52
+   },
+   "file": "corrupted-twins/stair-ledge-ramp-h2-se-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "stair-ledge-ramp-h2-nw-corrupted",
+   "label": "Ledge with a ramp, 2 up, rising toward NW, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 70,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 52
+   },
+   "file": "corrupted-twins/stair-ledge-ramp-h2-nw-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "stair-ledge-ramp-h2-sw-corrupted",
+   "label": "Ledge with a ramp, 2 up, rising toward SW, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 70,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 52
+   },
+   "file": "corrupted-twins/stair-ledge-ramp-h2-sw-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "stair-ledge-ramp-h2-ne-corrupted",
+   "label": "Ledge with a ramp, 2 up, rising toward NE, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 70,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 52
+   },
+   "file": "corrupted-twins/stair-ledge-ramp-h2-ne-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "scaffold-h1-se-corrupted",
+   "label": "Scaffold stairs, 1 up, rising toward SE, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 46,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 32
+   },
+   "file": "corrupted-twins/scaffold-h1-se-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "scaffold-h1-nw-corrupted",
+   "label": "Scaffold stairs, 1 up, rising toward NW, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 46,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 32
+   },
+   "file": "corrupted-twins/scaffold-h1-nw-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "scaffold-h1-sw-corrupted",
+   "label": "Scaffold stairs, 1 up, rising toward SW, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 46,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 32
+   },
+   "file": "corrupted-twins/scaffold-h1-sw-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "scaffold-h1-ne-corrupted",
+   "label": "Scaffold stairs, 1 up, rising toward NE, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 46,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 32
+   },
+   "file": "corrupted-twins/scaffold-h1-ne-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "scaffold-h2-se-corrupted",
+   "label": "Scaffold stairs, 2 up, rising toward SE, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 70,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 52
+   },
+   "file": "corrupted-twins/scaffold-h2-se-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "scaffold-h2-nw-corrupted",
+   "label": "Scaffold stairs, 2 up, rising toward NW, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 70,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 52
+   },
+   "file": "corrupted-twins/scaffold-h2-nw-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "scaffold-h2-sw-corrupted",
+   "label": "Scaffold stairs, 2 up, rising toward SW, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 70,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 52
+   },
+   "file": "corrupted-twins/scaffold-h2-sw-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "scaffold-h2-ne-corrupted",
+   "label": "Scaffold stairs, 2 up, rising toward NE, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 70,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 52
+   },
+   "file": "corrupted-twins/scaffold-h2-ne-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "scaffold-ramp-h1-se-corrupted",
+   "label": "Scaffold ramp, 1 up, rising toward SE, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 54,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 40
+   },
+   "file": "corrupted-twins/scaffold-ramp-h1-se-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "scaffold-ramp-h1-nw-corrupted",
+   "label": "Scaffold ramp, 1 up, rising toward NW, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 54,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 40
+   },
+   "file": "corrupted-twins/scaffold-ramp-h1-nw-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "scaffold-ramp-h1-sw-corrupted",
+   "label": "Scaffold ramp, 1 up, rising toward SW, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 54,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 40
+   },
+   "file": "corrupted-twins/scaffold-ramp-h1-sw-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "scaffold-ramp-h1-ne-corrupted",
+   "label": "Scaffold ramp, 1 up, rising toward NE, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 54,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 40
+   },
+   "file": "corrupted-twins/scaffold-ramp-h1-ne-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "scaffold-ramp-h2-se-corrupted",
+   "label": "Scaffold ramp, 2 up, rising toward SE, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 78,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 60
+   },
+   "file": "corrupted-twins/scaffold-ramp-h2-se-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "scaffold-ramp-h2-nw-corrupted",
+   "label": "Scaffold ramp, 2 up, rising toward NW, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 78,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 60
+   },
+   "file": "corrupted-twins/scaffold-ramp-h2-nw-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "scaffold-ramp-h2-sw-corrupted",
+   "label": "Scaffold ramp, 2 up, rising toward SW, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 78,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 60
+   },
+   "file": "corrupted-twins/scaffold-ramp-h2-sw-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "scaffold-ramp-h2-ne-corrupted",
+   "label": "Scaffold ramp, 2 up, rising toward NE, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 78,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 60
+   },
+   "file": "corrupted-twins/scaffold-ramp-h2-ne-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "scaffold-ledge-ramp-h1-se-corrupted",
+   "label": "Scaffold ledge with a ramp, 1 up, rising toward SE, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 55,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 41
+   },
+   "file": "corrupted-twins/scaffold-ledge-ramp-h1-se-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "scaffold-ledge-ramp-h1-nw-corrupted",
+   "label": "Scaffold ledge with a ramp, 1 up, rising toward NW, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 55,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 41
+   },
+   "file": "corrupted-twins/scaffold-ledge-ramp-h1-nw-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "scaffold-ledge-ramp-h1-sw-corrupted",
+   "label": "Scaffold ledge with a ramp, 1 up, rising toward SW, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 55,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 41
+   },
+   "file": "corrupted-twins/scaffold-ledge-ramp-h1-sw-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "scaffold-ledge-ramp-h1-ne-corrupted",
+   "label": "Scaffold ledge with a ramp, 1 up, rising toward NE, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 55,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 41
+   },
+   "file": "corrupted-twins/scaffold-ledge-ramp-h1-ne-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "scaffold-ledge-ramp-h2-se-corrupted",
+   "label": "Scaffold ledge with a ramp, 2 up, rising toward SE, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 79,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 61
+   },
+   "file": "corrupted-twins/scaffold-ledge-ramp-h2-se-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "scaffold-ledge-ramp-h2-nw-corrupted",
+   "label": "Scaffold ledge with a ramp, 2 up, rising toward NW, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 79,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 61
+   },
+   "file": "corrupted-twins/scaffold-ledge-ramp-h2-nw-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "scaffold-ledge-ramp-h2-sw-corrupted",
+   "label": "Scaffold ledge with a ramp, 2 up, rising toward SW, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 79,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 61
+   },
+   "file": "corrupted-twins/scaffold-ledge-ramp-h2-sw-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "scaffold-ledge-ramp-h2-ne-corrupted",
+   "label": "Scaffold ledge with a ramp, 2 up, rising toward NE, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 79,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 61
+   },
+   "file": "corrupted-twins/scaffold-ledge-ramp-h2-ne-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "ruin-wall-x-h05-corrupted",
+   "label": "Broken wall along x, 0.5 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 30,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 20
+   },
+   "file": "corrupted-twins/ruin-wall-x-h05-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "ruin-wall-y-h05-corrupted",
+   "label": "Broken wall along y, 0.5 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 30,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 20
+   },
+   "file": "corrupted-twins/ruin-wall-y-h05-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "ruin-wall-x-h1-corrupted",
+   "label": "Broken wall along x, 1 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 38,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 28
+   },
+   "file": "corrupted-twins/ruin-wall-x-h1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "ruin-wall-y-h1-corrupted",
+   "label": "Broken wall along y, 1 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 38,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 28
+   },
+   "file": "corrupted-twins/ruin-wall-y-h1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "ruin-wall-x-h2-corrupted",
+   "label": "Broken wall along x, 2 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 54,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 44
+   },
+   "file": "corrupted-twins/ruin-wall-x-h2-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "ruin-wall-y-h2-corrupted",
+   "label": "Broken wall along y, 2 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 54,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 44
+   },
+   "file": "corrupted-twins/ruin-wall-y-h2-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "ruin-wall-2x1-h1-corrupted",
+   "label": "Long broken wall 2 x 1, 1 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 46,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 32
+   },
+   "file": "corrupted-twins/ruin-wall-2x1-h1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "ruin-wall-1x2-h1-corrupted",
+   "label": "Long broken wall 1 x 2, 1 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 46,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 32
+   },
+   "file": "corrupted-twins/ruin-wall-1x2-h1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "ruin-wall-2x1-h2-corrupted",
+   "label": "Long broken wall 2 x 1, 2 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 62,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 48
+   },
+   "file": "corrupted-twins/ruin-wall-2x1-h2-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "ruin-wall-1x2-h2-corrupted",
+   "label": "Long broken wall 1 x 2, 2 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 62,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 48
+   },
+   "file": "corrupted-twins/ruin-wall-1x2-h2-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "ruin-corner-se-sw-h1-corrupted",
+   "label": "Broken corner (se-sw), 1 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 38,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 28
+   },
+   "file": "corrupted-twins/ruin-corner-se-sw-h1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "ruin-corner-se-ne-h1-corrupted",
+   "label": "Broken corner (se-ne), 1 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 38,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 28
+   },
+   "file": "corrupted-twins/ruin-corner-se-ne-h1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "ruin-corner-nw-sw-h1-corrupted",
+   "label": "Broken corner (nw-sw), 1 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 38,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 28
+   },
+   "file": "corrupted-twins/ruin-corner-nw-sw-h1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "ruin-corner-nw-ne-h1-corrupted",
+   "label": "Broken corner (nw-ne), 1 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 38,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 28
+   },
+   "file": "corrupted-twins/ruin-corner-nw-ne-h1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "ruin-corner-se-sw-h2-corrupted",
+   "label": "Broken corner (se-sw), 2 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 54,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 44
+   },
+   "file": "corrupted-twins/ruin-corner-se-sw-h2-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "ruin-corner-se-ne-h2-corrupted",
+   "label": "Broken corner (se-ne), 2 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 54,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 44
+   },
+   "file": "corrupted-twins/ruin-corner-se-ne-h2-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "ruin-corner-nw-sw-h2-corrupted",
+   "label": "Broken corner (nw-sw), 2 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 54,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 44
+   },
+   "file": "corrupted-twins/ruin-corner-nw-sw-h2-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "ruin-corner-nw-ne-h2-corrupted",
+   "label": "Broken corner (nw-ne), 2 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 54,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 44
+   },
+   "file": "corrupted-twins/ruin-corner-nw-ne-h2-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "ruin-tee-se-h1-corrupted",
+   "label": "Broken tee, stub se, 1 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 38,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 28
+   },
+   "file": "corrupted-twins/ruin-tee-se-h1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "ruin-tee-sw-h1-corrupted",
+   "label": "Broken tee, stub sw, 1 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 38,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 28
+   },
+   "file": "corrupted-twins/ruin-tee-sw-h1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "ruin-tee-nw-h1-corrupted",
+   "label": "Broken tee, stub nw, 1 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 38,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 28
+   },
+   "file": "corrupted-twins/ruin-tee-nw-h1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "ruin-tee-ne-h1-corrupted",
+   "label": "Broken tee, stub ne, 1 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 38,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 28
+   },
+   "file": "corrupted-twins/ruin-tee-ne-h1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "ruin-arch-x-corrupted",
+   "label": "Broken arch, wall along x, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 50,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 40
+   },
+   "file": "corrupted-twins/ruin-arch-x-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "ruin-arch-y-corrupted",
+   "label": "Broken arch, wall along y, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 50,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 40
+   },
+   "file": "corrupted-twins/ruin-arch-y-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "ruin-heap-1x1-corrupted",
+   "label": "Heap of fallen stone 1x1, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 31,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 21
+   },
+   "file": "corrupted-twins/ruin-heap-1x1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "ruin-heap-1x2-corrupted",
+   "label": "Heap of fallen stone 1x2, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 40,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 26
+   },
+   "file": "corrupted-twins/ruin-heap-1x2-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "ruin-heap-2x1-corrupted",
+   "label": "Heap of fallen stone 2x1, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 39,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 25
+   },
+   "file": "corrupted-twins/ruin-heap-2x1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "ruin-heap-2x2-corrupted",
+   "label": "Heap of fallen stone 2x2, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 50,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 32
+   },
+   "file": "corrupted-twins/ruin-heap-2x2-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "ruin-heap-l-n-corrupted",
+   "label": "Heap of fallen stone l-n, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 49,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 31
+   },
+   "file": "corrupted-twins/ruin-heap-l-n-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "ruin-heap-l-e-corrupted",
+   "label": "Heap of fallen stone l-e, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 48,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 30
+   },
+   "file": "corrupted-twins/ruin-heap-l-e-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "ruin-heap-l-s-corrupted",
+   "label": "Heap of fallen stone l-s, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 47,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 29
+   },
+   "file": "corrupted-twins/ruin-heap-l-s-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "ruin-heap-l-w-corrupted",
+   "label": "Heap of fallen stone l-w, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 48,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 30
+   },
+   "file": "corrupted-twins/ruin-heap-l-w-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "ruin-floor-1x1-corrupted",
+   "label": "Foundation floor 1x1, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 30,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 20
+   },
+   "file": "corrupted-twins/ruin-floor-1x1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "ruin-floor-1x2-corrupted",
+   "label": "Foundation floor 1x2, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 42,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 28
+   },
+   "file": "corrupted-twins/ruin-floor-1x2-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "ruin-floor-2x1-corrupted",
+   "label": "Foundation floor 2x1, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 42,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 28
+   },
+   "file": "corrupted-twins/ruin-floor-2x1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "ruin-floor-2x2-corrupted",
+   "label": "Foundation floor 2x2, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 50,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 32
+   },
+   "file": "corrupted-twins/ruin-floor-2x2-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "ruin-floor-l-n-corrupted",
+   "label": "Foundation floor l-n, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 46,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 28
+   },
+   "file": "corrupted-twins/ruin-floor-l-n-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "ruin-floor-l-e-corrupted",
+   "label": "Foundation floor l-e, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 50,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 32
+   },
+   "file": "corrupted-twins/ruin-floor-l-e-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "ruin-floor-l-s-corrupted",
+   "label": "Foundation floor l-s, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 50,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 32
+   },
+   "file": "corrupted-twins/ruin-floor-l-s-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "ruin-floor-l-w-corrupted",
+   "label": "Foundation floor l-w, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 50,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 32
+   },
+   "file": "corrupted-twins/ruin-floor-l-w-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "low-hay-1x1-h1-corrupted",
+   "label": "Haybale stack 1 x 1, 1 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 38,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 28
+   },
+   "file": "corrupted-twins/low-hay-1x1-h1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "low-hay-1x1-h2-corrupted",
+   "label": "Haybale stack 1 x 1, 2 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 54,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 44
+   },
+   "file": "corrupted-twins/low-hay-1x1-h2-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "low-hay-1x2-h1-corrupted",
+   "label": "Haybale stack 1 x 2, 1 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 46,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 32
+   },
+   "file": "corrupted-twins/low-hay-1x2-h1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "low-hay-2x1-h1-corrupted",
+   "label": "Haybale stack 2 x 1, 1 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 46,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 32
+   },
+   "file": "corrupted-twins/low-hay-2x1-h1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "low-hay-2x2-h1-corrupted",
+   "label": "Haybale stack 2 x 2, 1 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 54,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 36
+   },
+   "file": "corrupted-twins/low-hay-2x2-h1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "low-hay-2x2-stepped-corrupted",
+   "label": "Haybale stack 2 x 2, stepped, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 70,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 52
+   },
+   "file": "corrupted-twins/low-hay-2x2-stepped-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "low-hay-2x1-stepped-corrupted",
+   "label": "Haybale stack 2 x 1, stepped, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 62,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 48
+   },
+   "file": "corrupted-twins/low-hay-2x1-stepped-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "low-hay-1x2-stepped-corrupted",
+   "label": "Haybale stack 1 x 2, stepped, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 62,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 48
+   },
+   "file": "corrupted-twins/low-hay-1x2-stepped-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "low-hay-3x1-stepped-corrupted",
+   "label": "Haybale stack 3 x 1, stepped, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 70,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 52
+   },
+   "file": "corrupted-twins/low-hay-3x1-stepped-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "low-crates-1x1-h1-corrupted",
+   "label": "Crate pile 1 x 1, 1 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 38,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 28
+   },
+   "file": "corrupted-twins/low-crates-1x1-h1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "low-crates-1x1-h2-corrupted",
+   "label": "Crate pile 1 x 1, 2 high, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 54,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 44
+   },
+   "file": "corrupted-twins/low-crates-1x1-h2-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "low-crates-2x1-stepped-corrupted",
+   "label": "Crate pile 2 x 1, stepped, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 62,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 48
+   },
+   "file": "corrupted-twins/low-crates-2x1-stepped-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "low-crates-1x2-stepped-corrupted",
+   "label": "Crate pile 1 x 2, stepped, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 62,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 48
+   },
+   "file": "corrupted-twins/low-crates-1x2-stepped-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "low-crates-2x2-stepped-corrupted",
+   "label": "Crate pile 2 x 2, stepped, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 70,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 52
+   },
+   "file": "corrupted-twins/low-crates-2x2-stepped-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "low-crates-l-stepped-corrupted",
+   "label": "Crate pile, L, stepped, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 70,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 52
+   },
+   "file": "corrupted-twins/low-crates-l-stepped-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "low-stall-1x1-corrupted",
+   "label": "Market stall 1 x 1, canvas roof (walkable), corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 38,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 28
+   },
+   "file": "corrupted-twins/low-stall-1x1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "low-stall-1x1-cool-corrupted",
+   "label": "Market stall 1 x 1, teal canvas roof (walkable), corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 38,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 28
+   },
+   "file": "corrupted-twins/low-stall-1x1-cool-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "low-stall-2x1-corrupted",
+   "label": "Market stall 2 x 1, canvas roof (walkable), corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 46,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 32
+   },
+   "file": "corrupted-twins/low-stall-2x1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "low-stall-1x2-corrupted",
+   "label": "Market stall 1 x 2, canvas roof (walkable), corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 46,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 32
+   },
+   "file": "corrupted-twins/low-stall-1x2-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "low-stall-slope-1x1-corrupted",
+   "label": "Market stall 1 x 1, sloping awning, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 38,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 28
+   },
+   "file": "corrupted-twins/low-stall-slope-1x1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "low-stall-slope-2x1-corrupted",
+   "label": "Market stall 2 x 1, sloping awning, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 46,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 32
+   },
+   "file": "corrupted-twins/low-stall-slope-2x1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "low-shed-1x1-h1-se-corrupted",
+   "label": "Shed 1 x 1, 1 high, open to the SE, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 38,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 28
+   },
+   "file": "corrupted-twins/low-shed-1x1-h1-se-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "low-shed-1x1-h1-sw-corrupted",
+   "label": "Shed 1 x 1, 1 high, open to the SW, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 38,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 28
+   },
+   "file": "corrupted-twins/low-shed-1x1-h1-sw-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "low-shed-1x1-h2-se-corrupted",
+   "label": "Shed 1 x 1, 2 high, open to the SE, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 54,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 44
+   },
+   "file": "corrupted-twins/low-shed-1x1-h2-se-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "low-shed-1x1-h2-sw-corrupted",
+   "label": "Shed 1 x 1, 2 high, open to the SW, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 54,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 44
+   },
+   "file": "corrupted-twins/low-shed-1x1-h2-sw-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "low-shed-2x1-h1-sw-corrupted",
+   "label": "Shed 2 x 1, 1 high, open to the SW, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 46,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 32
+   },
+   "file": "corrupted-twins/low-shed-2x1-h1-sw-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "low-shed-1x2-h1-se-corrupted",
+   "label": "Shed 1 x 2, 1 high, open to the SE, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 46,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 32
+   },
+   "file": "corrupted-twins/low-shed-1x2-h1-se-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "low-cart-hay-corrupted",
+   "label": "Hay cart (along SE), corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 38,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 28
+   },
+   "file": "corrupted-twins/low-cart-hay-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "low-cart-crates-corrupted",
+   "label": "Crate cart (along SW), corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 38,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 28
+   },
+   "file": "corrupted-twins/low-cart-crates-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "low-wagon-2x1-hay-corrupted",
+   "label": "Hay wagon 2 x 1, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 46,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 32
+   },
+   "file": "corrupted-twins/low-wagon-2x1-hay-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "low-wagon-2x1-crates-corrupted",
+   "label": "Crate wagon 2 x 1, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 46,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 32
+   },
+   "file": "corrupted-twins/low-wagon-2x1-crates-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "low-wagon-1x2-hay-corrupted",
+   "label": "Hay wagon 1 x 2, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 60,
+   "h": 46,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 30,
+    "y": 32
+   },
+   "file": "corrupted-twins/low-wagon-1x2-hay-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "gravestone-round-corrupted",
+   "label": "Gravestone, round-topped, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 52,
+   "h": 38,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 26,
+    "y": 30
+   },
+   "file": "corrupted-twins/gravestone-round-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "gravestone-cross-corrupted",
+   "label": "Gravestone, a stone cross, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 52,
+   "h": 40,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 26,
+    "y": 32
+   },
+   "file": "corrupted-twins/gravestone-cross-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "gravestone-leaning-corrupted",
+   "label": "Gravestone, leaning, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 52,
+   "h": 39,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 26,
+    "y": 31
+   },
+   "file": "corrupted-twins/gravestone-leaning-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "gravestone-broken-corrupted",
+   "label": "Gravestone, broken, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 52,
+   "h": 36,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 26,
+    "y": 28
+   },
+   "file": "corrupted-twins/gravestone-broken-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "cairn-tall-corrupted",
+   "label": "Cairn, tall, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 52,
+   "h": 40,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 26,
+    "y": 32
+   },
+   "file": "corrupted-twins/cairn-tall-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "cairn-small-corrupted",
+   "label": "Cairn, small, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 52,
+   "h": 31,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 26,
+    "y": 23
+   },
+   "file": "corrupted-twins/cairn-small-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "bones-skull-corrupted",
+   "label": "Bones, a skull among them, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 52,
+   "h": 30,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 26,
+    "y": 22
+   },
+   "file": "corrupted-twins/bones-skull-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "bones-ribs-corrupted",
+   "label": "Bones, a rib cage, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 52,
+   "h": 32,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 26,
+    "y": 24
+   },
+   "file": "corrupted-twins/bones-ribs-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "bones-scatter-corrupted",
+   "label": "Bones, scattered, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 52,
+   "h": 27,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 26,
+    "y": 19
+   },
+   "file": "corrupted-twins/bones-scatter-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "obelisk-corrupted",
+   "label": "Obelisk, with runes, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 52,
+   "h": 68,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 26,
+    "y": 60
+   },
+   "file": "corrupted-twins/obelisk-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rune-plinth-corrupted",
+   "label": "Rune plinth with a crystal, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 52,
+   "h": 47,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 26,
+    "y": 39
+   },
+   "file": "corrupted-twins/rune-plinth-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rune-altar-2x1-corrupted",
+   "label": "Rune altar 2 x 1, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 68,
+   "h": 42,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 34,
+    "y": 34
+   },
+   "file": "corrupted-twins/rune-altar-2x1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rune-altar-1x2-corrupted",
+   "label": "Rune altar 1 x 2, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 68,
+   "h": 42,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 34,
+    "y": 34
+   },
+   "file": "corrupted-twins/rune-altar-1x2-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "spirit-lantern-post-corrupted",
+   "label": "Spirit lantern post (animation), corrupted",
+   "category": "Corrupted Twins",
+   "kind": "animation",
+   "place": "ground",
+   "w": 60,
+   "h": 57,
+   "cols": 4,
+   "rows": 1,
+   "fps": 6,
+   "anchor": {
+    "x": 30,
+    "y": 49
+   },
+   "file": "corrupted-twins/spirit-lantern-post-corrupted.png",
+   "frames": 4
+  },
+  {
+   "id": "spirit-lantern-stone-corrupted",
+   "label": "Spirit lantern, stone (animation), corrupted",
+   "category": "Corrupted Twins",
+   "kind": "animation",
+   "place": "ground",
+   "w": 60,
+   "h": 41,
+   "cols": 4,
+   "rows": 1,
+   "fps": 6,
+   "anchor": {
+    "x": 30,
+    "y": 33
+   },
+   "file": "corrupted-twins/spirit-lantern-stone-corrupted.png",
+   "frames": 4
+  },
+  {
+   "id": "iron-fence-x-corrupted",
+   "label": "Iron fence, along x, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 48,
+   "h": 38,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 24,
+    "y": 30
+   },
+   "file": "corrupted-twins/iron-fence-x-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "graveyard-gate-x-corrupted",
+   "label": "Graveyard gate, along x, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 48,
+   "h": 46,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 24,
+    "y": 38
+   },
+   "file": "corrupted-twins/graveyard-gate-x-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "iron-fence-y-corrupted",
+   "label": "Iron fence, along y, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 48,
+   "h": 38,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 24,
+    "y": 30
+   },
+   "file": "corrupted-twins/iron-fence-y-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "graveyard-gate-y-corrupted",
+   "label": "Graveyard gate, along y, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 48,
+   "h": 46,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 24,
+    "y": 38
+   },
+   "file": "corrupted-twins/graveyard-gate-y-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "ritual-circle-2-corrupted",
+   "label": "Ritual circle, 2 x 2, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 64,
+   "h": 32,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 32,
+    "y": 16
+   },
+   "file": "corrupted-twins/ritual-circle-2-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "ritual-circle-3-corrupted",
+   "label": "Ritual circle, 3 x 3, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 96,
+   "h": 48,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 48,
+    "y": 24
+   },
+   "file": "corrupted-twins/ritual-circle-3-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "ritual-circle-4-corrupted",
+   "label": "Ritual circle, 4 x 4, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 128,
+   "h": 64,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 64,
+    "y": 32
+   },
+   "file": "corrupted-twins/ritual-circle-4-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "bridge-broken-5x1-corrupted",
+   "label": "Broken stone bridge, 5 cells, along x (SE), corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 108,
+   "h": 79,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 54,
+    "y": 53
+   },
+   "file": "corrupted-twins/bridge-broken-5x1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "bridge-broken-1x5-corrupted",
+   "label": "Broken stone bridge, 5 cells, along y (SW), corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 108,
+   "h": 79,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 54,
+    "y": 53
+   },
+   "file": "corrupted-twins/bridge-broken-1x5-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "bridge-plank-3x1-corrupted",
+   "label": "Rotted plank bridge, 3 cells, along x (SE), corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 63,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 45
+   },
+   "file": "corrupted-twins/bridge-plank-3x1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "bridge-plank-1x3-corrupted",
+   "label": "Rotted plank bridge, 3 cells, along y (SW), corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 63,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 45
+   },
+   "file": "corrupted-twins/bridge-plank-1x3-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "bridge-plank-5x1-corrupted",
+   "label": "Rotted plank bridge, 5 cells, along x (SE), corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 108,
+   "h": 79,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 54,
+    "y": 53
+   },
+   "file": "corrupted-twins/bridge-plank-5x1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "bridge-plank-1x5-corrupted",
+   "label": "Rotted plank bridge, 5 cells, along y (SW), corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 108,
+   "h": 79,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 54,
+    "y": 53
+   },
+   "file": "corrupted-twins/bridge-plank-1x5-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rowboat-2x1-corrupted",
+   "label": "Rowboat 2 x 1, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 64,
+   "h": 45,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 32,
+    "y": 31
+   },
+   "file": "corrupted-twins/rowboat-2x1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "rowboat-1x2-corrupted",
+   "label": "Rowboat 1 x 2, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 64,
+   "h": 45,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 32,
+    "y": 31
+   },
+   "file": "corrupted-twins/rowboat-1x2-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "stepping-1x1-corrupted",
+   "label": "Stepping stone 1 x 1, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "variants",
+   "place": "ground",
+   "w": 50,
+   "h": 30,
+   "cols": 3,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 25,
+    "y": 20
+   },
+   "file": "corrupted-twins/stepping-1x1-corrupted.png",
+   "frames": 3,
+   "names": [
+    "A",
+    "B",
+    "C"
+   ]
+  },
+  {
+   "id": "stepping-2x1-corrupted",
+   "label": "Stepping stones 2 x 1, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 66,
+   "h": 38,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 33,
+    "y": 24
+   },
+   "file": "corrupted-twins/stepping-2x1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "stepping-1x2-corrupted",
+   "label": "Stepping stones 1 x 2, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 66,
+   "h": 38,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 33,
+    "y": 24
+   },
+   "file": "corrupted-twins/stepping-1x2-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "stepping-1x3-corrupted",
+   "label": "Stepping stones 1 x 3, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 82,
+   "h": 46,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 41,
+    "y": 28
+   },
+   "file": "corrupted-twins/stepping-1x3-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "stepping-3x1-corrupted",
+   "label": "Stepping stones 3 x 1, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 82,
+   "h": 46,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 41,
+    "y": 28
+   },
+   "file": "corrupted-twins/stepping-3x1-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "tree-dead-tree-corrupted",
+   "label": "Dead tree, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "still",
+   "place": "ground",
+   "w": 64,
+   "h": 88,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 32,
+    "y": 76
+   },
+   "file": "corrupted-twins/tree-dead-tree-corrupted.png",
+   "frames": 1
+  },
+  {
+   "id": "bld-stone-wall-corrupted",
+   "label": "Buildings - Stone walls, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "variants",
+   "place": "ground",
+   "w": 32,
+   "h": 32,
+   "cols": 8,
+   "rows": 3,
+   "fps": 0,
+   "anchor": {
+    "x": 16,
+    "y": 24
+   },
+   "file": "corrupted-twins/bld-stone-wall-corrupted.png",
+   "frames": 22,
+   "names": [
+    "plain block (NE)",
+    "plain block (SE)",
+    "window (NE)",
+    "window (SE)",
+    "window on both walls (a corner) (NE)",
+    "window on both walls (a corner) (SE)",
+    "door, lower half (NE)",
+    "door, lower half (SE)",
+    "door, upper half (arched) (NE)",
+    "door, upper half (arched) (SE)",
+    "arrow slit (NE)",
+    "arrow slit (SE)",
+    "arrow slit on both walls (NE)",
+    "arrow slit on both walls (SE)",
+    "belfry arch (NE)",
+    "belfry arch (SE)",
+    "belfry arch on both walls (NE)",
+    "belfry arch on both walls (SE)",
+    "gate arch (NE)",
+    "gate arch (SE)",
+    "battlement (NE)",
+    "battlement (SE)"
+   ]
+  },
+  {
+   "id": "bld-timber-wall-corrupted",
+   "label": "Buildings - Timber-framed walls, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "variants",
+   "place": "ground",
+   "w": 32,
+   "h": 32,
+   "cols": 8,
+   "rows": 2,
+   "fps": 0,
+   "anchor": {
+    "x": 16,
+    "y": 24
+   },
+   "file": "corrupted-twins/bld-timber-wall-corrupted.png",
+   "frames": 12,
+   "names": [
+    "plain block (NE)",
+    "plain block (SE)",
+    "braced block (NE)",
+    "braced block (SE)",
+    "window (NE)",
+    "window (SE)",
+    "window on both walls (a corner) (NE)",
+    "window on both walls (a corner) (SE)",
+    "door, lower half (NE)",
+    "door, lower half (SE)",
+    "door, upper half (arched) (NE)",
+    "door, upper half (arched) (SE)"
+   ]
+  },
+  {
+   "id": "bld-roof-terracotta-corrupted",
+   "label": "Buildings - Terracotta roof, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "variants",
+   "place": "ground",
+   "w": 32,
+   "h": 32,
+   "cols": 8,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 16,
+    "y": 24
+   },
+   "file": "corrupted-twins/bld-roof-terracotta-corrupted.png",
+   "frames": 8,
+   "names": [
+    "front slope (NE)",
+    "front slope (SE)",
+    "back slope (its end shows) (NE)",
+    "back slope (its end shows) (SE)",
+    "hip slope (NE)",
+    "hip slope (SE)",
+    "hip corner (NE)",
+    "hip corner (SE)"
+   ]
+  },
+  {
+   "id": "bld-roof-slate-corrupted",
+   "label": "Buildings - Slate roof, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "variants",
+   "place": "ground",
+   "w": 32,
+   "h": 32,
+   "cols": 8,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 16,
+    "y": 24
+   },
+   "file": "corrupted-twins/bld-roof-slate-corrupted.png",
+   "frames": 8,
+   "names": [
+    "front slope (NE)",
+    "front slope (SE)",
+    "back slope (its end shows) (NE)",
+    "back slope (its end shows) (SE)",
+    "hip slope (NE)",
+    "hip slope (SE)",
+    "hip corner (NE)",
+    "hip corner (SE)"
+   ]
+  },
+  {
+   "id": "bld-roof-teal-corrupted",
+   "label": "Buildings - Teal roof, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "variants",
+   "place": "ground",
+   "w": 32,
+   "h": 32,
+   "cols": 8,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 16,
+    "y": 24
+   },
+   "file": "corrupted-twins/bld-roof-teal-corrupted.png",
+   "frames": 8,
+   "names": [
+    "front slope (NE)",
+    "front slope (SE)",
+    "back slope (its end shows) (NE)",
+    "back slope (its end shows) (SE)",
+    "hip slope (NE)",
+    "hip slope (SE)",
+    "hip corner (NE)",
+    "hip corner (SE)"
+   ]
+  },
+  {
+   "id": "bld-extras-corrupted",
+   "label": "Buildings - Extras: chimney, pinnacle, rubble, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "variants",
+   "place": "ground",
+   "w": 32,
+   "h": 32,
+   "cols": 8,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 16,
+    "y": 24
+   },
+   "file": "corrupted-twins/bld-extras-corrupted.png",
+   "frames": 6,
+   "names": [
+    "rubble (NE)",
+    "rubble (SE)",
+    "chimney (NE)",
+    "chimney (SE)",
+    "pinnacle (NE)",
+    "pinnacle (SE)"
+   ]
+  },
+  {
+   "id": "bld-spires-corrupted",
+   "label": "Buildings - Spires (two levels tall), corrupted",
+   "category": "Corrupted Twins",
+   "kind": "variants",
+   "place": "ground",
+   "w": 32,
+   "h": 48,
+   "cols": 8,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 16,
+    "y": 40
+   },
+   "file": "corrupted-twins/bld-spires-corrupted.png",
+   "frames": 4,
+   "names": [
+    "spire, dark (2 levels) (NE)",
+    "spire, dark (2 levels) (SE)",
+    "spire, teal (2 levels) (NE)",
+    "spire, teal (2 levels) (SE)"
+   ]
+  },
+  {
+   "id": "bld-flat-roof-stone-corrupted",
+   "label": "Buildings - Flat roof, stone, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "variants",
+   "place": "ground",
+   "w": 32,
+   "h": 32,
+   "cols": 8,
+   "rows": 2,
+   "fps": 0,
+   "anchor": {
+    "x": 16,
+    "y": 24
+   },
+   "file": "corrupted-twins/bld-flat-roof-stone-corrupted.png",
+   "frames": 10,
+   "names": [
+    "deck",
+    "edge px",
+    "edge nx",
+    "edge py",
+    "edge ny",
+    "corner px py",
+    "corner nx ny",
+    "corner px ny",
+    "corner nx py",
+    "hatch"
+   ]
+  },
+  {
+   "id": "bld-flat-roof-timber-corrupted",
+   "label": "Buildings - Flat roof, timber house, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "variants",
+   "place": "ground",
+   "w": 32,
+   "h": 32,
+   "cols": 8,
+   "rows": 2,
+   "fps": 0,
+   "anchor": {
+    "x": 16,
+    "y": 24
+   },
+   "file": "corrupted-twins/bld-flat-roof-timber-corrupted.png",
+   "frames": 10,
+   "names": [
+    "deck",
+    "edge px",
+    "edge nx",
+    "edge py",
+    "edge ny",
+    "corner px py",
+    "corner nx ny",
+    "corner px ny",
+    "corner nx py",
+    "hatch"
+   ]
+  },
+  {
+   "id": "bld-flat-roof-tile-corrupted",
+   "label": "Buildings - Flat roof, terracotta tile, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "variants",
+   "place": "ground",
+   "w": 32,
+   "h": 32,
+   "cols": 8,
+   "rows": 2,
+   "fps": 0,
+   "anchor": {
+    "x": 16,
+    "y": 24
+   },
+   "file": "corrupted-twins/bld-flat-roof-tile-corrupted.png",
+   "frames": 10,
+   "names": [
+    "deck",
+    "edge px",
+    "edge nx",
+    "edge py",
+    "edge ny",
+    "corner px py",
+    "corner nx ny",
+    "corner px ny",
+    "corner nx py",
+    "hatch"
+   ]
+  },
+  {
+   "id": "bld-flat-roof-slate-corrupted",
+   "label": "Buildings - Flat roof, slate, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "variants",
+   "place": "ground",
+   "w": 32,
+   "h": 32,
+   "cols": 8,
+   "rows": 2,
+   "fps": 0,
+   "anchor": {
+    "x": 16,
+    "y": 24
+   },
+   "file": "corrupted-twins/bld-flat-roof-slate-corrupted.png",
+   "frames": 10,
+   "names": [
+    "deck",
+    "edge px",
+    "edge nx",
+    "edge py",
+    "edge ny",
+    "corner px py",
+    "corner nx ny",
+    "corner px ny",
+    "corner nx py",
+    "hatch"
+   ]
+  },
+  {
+   "id": "bld-flat-roof-teal-corrupted",
+   "label": "Buildings - Flat roof, teal, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "variants",
+   "place": "ground",
+   "w": 32,
+   "h": 32,
+   "cols": 8,
+   "rows": 2,
+   "fps": 0,
+   "anchor": {
+    "x": 16,
+    "y": 24
+   },
+   "file": "corrupted-twins/bld-flat-roof-teal-corrupted.png",
+   "frames": 10,
+   "names": [
+    "deck",
+    "edge px",
+    "edge nx",
+    "edge py",
+    "edge ny",
+    "corner px py",
+    "corner nx ny",
+    "corner px ny",
+    "corner nx py",
+    "hatch"
+   ]
+  },
+  {
+   "id": "bld-flat-roof-plank-corrupted",
+   "label": "Buildings - Flat roof, plank, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "variants",
+   "place": "ground",
+   "w": 32,
+   "h": 32,
+   "cols": 8,
+   "rows": 2,
+   "fps": 0,
+   "anchor": {
+    "x": 16,
+    "y": 24
+   },
+   "file": "corrupted-twins/bld-flat-roof-plank-corrupted.png",
+   "frames": 10,
+   "names": [
+    "deck",
+    "edge px",
+    "edge nx",
+    "edge py",
+    "edge ny",
+    "corner px py",
+    "corner nx ny",
+    "corner px ny",
+    "corner nx py",
+    "hatch"
+   ]
+  },
+  {
+   "id": "bld-balcony-stone-corrupted",
+   "label": "Buildings - Balcony, stone, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "variants",
+   "place": "ground",
+   "w": 32,
+   "h": 32,
+   "cols": 8,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 16,
+    "y": 24
+   },
+   "file": "corrupted-twins/bld-balcony-stone-corrupted.png",
+   "frames": 7,
+   "names": [
+    "alcove x",
+    "alcove y",
+    "run x",
+    "run y",
+    "run start x",
+    "run start y",
+    "corner"
+   ]
+  },
+  {
+   "id": "bld-balcony-timber-corrupted",
+   "label": "Buildings - Balcony, timber house, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "variants",
+   "place": "ground",
+   "w": 32,
+   "h": 32,
+   "cols": 8,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 16,
+    "y": 24
+   },
+   "file": "corrupted-twins/bld-balcony-timber-corrupted.png",
+   "frames": 7,
+   "names": [
+    "alcove x",
+    "alcove y",
+    "run x",
+    "run y",
+    "run start x",
+    "run start y",
+    "corner"
+   ]
+  },
+  {
+   "id": "bld-balcony-plank-corrupted",
+   "label": "Buildings - Balcony, plank, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "variants",
+   "place": "ground",
+   "w": 32,
+   "h": 32,
+   "cols": 8,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 16,
+    "y": 24
+   },
+   "file": "corrupted-twins/bld-balcony-plank-corrupted.png",
+   "frames": 7,
+   "names": [
+    "alcove x",
+    "alcove y",
+    "run x",
+    "run y",
+    "run start x",
+    "run start y",
+    "corner"
+   ]
+  },
+  {
+   "id": "bld-supports-corrupted",
+   "label": "Buildings - Balcony supports, corrupted",
+   "category": "Corrupted Twins",
+   "kind": "variants",
+   "place": "ground",
+   "w": 32,
+   "h": 32,
+   "cols": 8,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 16,
+    "y": 24
+   },
+   "file": "corrupted-twins/bld-supports-corrupted.png",
+   "frames": 3,
+   "names": [
+    "plank post",
+    "plum timber post",
+    "stone pillar"
+   ]
+  },
+  {
    "id": "slot-weapon",
    "label": "Weapon slot",
    "category": "UI",
