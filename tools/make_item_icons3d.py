@@ -42,6 +42,9 @@ EXTRA = {
     'red_hot': ('d', 'a', 'e', 'h'),          # iron glowing from the fire
     'red': ('E', 'F', 'G', 'O'),              # the palette's true red: a war-wrap, a thorn's tip
     'thorn': ('z', 'A', 'B', 's'),            # living thorns
+    'honed': ('r', 'r', 'q', 'p'),            # a freshly sharpened blade: cream edge, bright mint, steel
+    'oxblood': ('F', 'G', 'G', 'x'),          # dark red leather
+    'frost': ('p', 'p', 'l', 'k'),            # a cold grey-blue cloth (a wolf's cloak)
 }
 RAMPS.update(EXTRA)
 
@@ -916,6 +919,49 @@ def bulwark_plate():
     return finish(g)
 
 
+def whetted_dagger():
+    """A plain dagger, freshly sharpened: a bright honed blade with a glint and a few pale scratches from the stone."""
+    parts = []
+    blade(parts, (-3, -3), (10, 10), 1.45, 'blade', 'honed', thin=0.8)
+    parts += [Bx(-4, -4, 0.4, 3.0, 0.9, 1.3, 'iron', 'guard', 135), rod((-4.5, -4.5), (-9.5, -9.5), 1.2, 'leather', 'grip'), S(-10.4, -10.4, 0, 1.5, 'iron', 'pommel')]
+    g = render(parts)
+                                 # a few fine scratches from the stone, across the flat
+    px_paint(g, [(13, 18), (16, 17)], 'p')
+    px_paint(g, [(20, 9), (22, 7), (18, 11), (16, 13), (14, 15)], 't')                                                   # the bright edge near the point
+    px_paint(g, [(24, 4), (24, 6), (23, 5), (25, 5)], 't', only_inside=False)              # a four-point glint off the tip
+    px_paint(g, [(24, 5)], 'o', only_inside=False)
+    return finish(g)
+
+
+def berserkers_band():
+    """A band of dark red leather riveted with iron studs and slashed across by a jagged crimson scar: angry, not magical."""
+    parts = ring(0, 0, 10.8, 8.4, 2.6, 34, 'oxblood', 'band', 0) + [Bx(0, 8.4, 2.6, 6.6, 3.0, 1.0, 'seam', 'plate')] + [S(u, 8.4, 3.6, 0.9, 'iron', f'stud{u}') for u in (-4, 0, 4)]
+    parts += [S(u, v, 2.8, 0.8, 'iron', f'rivet{u}') for u, v in ((-10.0, -1), (10.0, -1), (-7.0, -6.4), (7.0, -6.4))]
+    g = render(parts)
+    px_paint(g, [(5, 14), (6, 15), (5, 16), (6, 17), (5, 18), (6, 19), (7, 20), (6, 21), (6, 16), (7, 17), (6, 18), (7, 19)], 'E')       # the scar: a jagged crimson slash through the left of the band
+    px_paint(g, [(6, 15), (6, 17), (7, 19)], 'c')
+    return finish(g)
+
+
+def lone_wolf_cloak():
+    """A hooded cloak of cold grey-blue with a pale fur ruff and a wolf's head for a clasp: the ranger's cloak, greyer and colder."""
+    parts = [E(0, -3.4, 0, 9.2, 10.4, 3.6, 'frost', 'cloak', 0), E(0, -12.0, 0.2, 10.6, 2.2, 3.6, 'frost', 'hem'),
+             E(0, 7.6, 0.8, 6.2, 6.2, 4.4, 'frost', 'hood'), E(0, 6.6, 3.6, 3.8, 4.2, 2.4, 'hole', 'face'),
+             ]
+    g = render(parts)
+    for u in (-5, 5):                                                                     # folds down the cloak
+        paint(g, [(u, v) for v in range(-3, -12, -1)], 'k')
+    wolf = ['##....##', '########', '#x####x#', '.######.', '..####..', '...xx...']          # the clasp: a wolf's head, ears up, dark eyes and nose
+    cells = {(12 + i, 17 + j): c for j, row in enumerate(wolf) for i, c in enumerate(row) if c != '.'}
+    for (x, y) in cells:
+        for nx, ny in ((x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1)):
+            if (nx, ny) not in cells:
+                px_paint(g, [(nx, ny)], 'k')
+    for (x, y), c in cells.items():
+        px_paint(g, [(x, y)], 'k' if c == 'x' else ('t' if y < 19 else 'C'), only_inside=False)
+    return finish(g)
+
+
 NEW_ITEMS = [
     ('hunting_bow', 'Hunting Bow', hunting_bow), ('snarebow', 'Snarebow', snarebow), ('marksmans_bow', "Marksman's Bow", marksmans_bow),
     ('warbow', 'Warbow', warbow), ('whisperwind_bow', 'Whisperwind Bow', whisperwind_bow),
@@ -941,6 +987,7 @@ ITEMS = [
     ('healing_draught', 'Healing Draught', healing_draught), ('greater_draught', 'Greater Draught', greater_draught), ('grand_elixir', 'Grand Elixir', grand_elixir),
     ('cleansing_salve', 'Cleansing Salve', cleansing_salve), ('revive_tonic', 'Revive Tonic', revive_tonic), ('fire_bomb', 'Fire Bomb', fire_bomb),
     ('blast_charge', 'Blast Charge', blast_charge), ('caltrop_pouch', 'Caltrop Pouch', caltrop_pouch),
+    ('whetted_dagger', 'Whetted Dagger', whetted_dagger), ('berserkers_band', "Berserker's Band", berserkers_band), ('lone_wolf_cloak', 'Lone Wolf Cloak', lone_wolf_cloak),
 ]
 
 

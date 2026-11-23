@@ -259,6 +259,21 @@
    "label": "Caltrop Pouch",
    "file": "item-caltrop_pouch.png",
    "game_file": "caltrop_pouch.png"
+  },
+  "whetted_dagger": {
+   "label": "Whetted Dagger",
+   "file": "item-whetted_dagger.png",
+   "game_file": "whetted_dagger.png"
+  },
+  "berserkers_band": {
+   "label": "Berserker's Band",
+   "file": "item-berserkers_band.png",
+   "game_file": "berserkers_band.png"
+  },
+  "lone_wolf_cloak": {
+   "label": "Lone Wolf Cloak",
+   "file": "item-lone_wolf_cloak.png",
+   "game_file": "lone_wolf_cloak.png"
   }
  }
 }

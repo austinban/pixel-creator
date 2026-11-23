@@ -18059,6 +18059,60 @@
    "frames": 1
   },
   {
+   "id": "item-whetted_dagger",
+   "label": "Whetted Dagger",
+   "category": "Item icons",
+   "kind": "still",
+   "place": "none",
+   "w": 32,
+   "h": 32,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 16,
+    "y": 16
+   },
+   "file": "item-icons/item-whetted_dagger.png",
+   "frames": 1
+  },
+  {
+   "id": "item-berserkers_band",
+   "label": "Berserker's Band",
+   "category": "Item icons",
+   "kind": "still",
+   "place": "none",
+   "w": 32,
+   "h": 32,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 16,
+    "y": 16
+   },
+   "file": "item-icons/item-berserkers_band.png",
+   "frames": 1
+  },
+  {
+   "id": "item-lone_wolf_cloak",
+   "label": "Lone Wolf Cloak",
+   "category": "Item icons",
+   "kind": "still",
+   "place": "none",
+   "w": 32,
+   "h": 32,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 16,
+    "y": 16
+   },
+   "file": "item-icons/item-lone_wolf_cloak.png",
+   "frames": 1
+  },
+  {
    "id": "icon-gold",
    "label": "Gold (a golden mushroom)",
    "category": "UI",

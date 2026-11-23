@@ -730,14 +730,15 @@ class HudIcons(unittest.TestCase):
 
 
 class ItemIcons(unittest.TestCase):
-    """The 51 item pictures: 32 x 32 stills, outlined, in palette roles, with the weapons on the same diagonal."""
+    """The 54 item pictures: 32 x 32 stills, outlined, in palette roles, with the weapons on the same diagonal."""
 
     IDS = ['recurve_bow', 'sling', 'worn_sword', 'worn_dagger', 'worn_bow', 'oak_staff', 'warding_staff', 'storm_staff', 'leather_jerkin', 'iron_mail', 'warden_plate', 'dragonscale_mail',
            'swift_boots', 'windrunner_boots', 'warding_charm', 'vigor_ring', 'strength_band', 'sage_amulet', 'giants_belt', 'hawkeye_pendant', 'guardian_sigil', 'sage_circlet',
            'summit_crown', 'phoenix_heart', 'stormcaller_band', 'stone_idol',
            'padded_gambeson', 'mystic_robe', 'rangers_cloak', 'scale_coat', 'brigandine', 'iron_band', 'climbing_hooks', 'trappers_kit', 'fleet_anklet', 'eagle_feather',
            'hunters_token', 'headsmans_brand', 'quickening_charm', 'cinder_charm', 'leech_fang', 'pike', 'heavy_sling',
-           'healing_draught', 'greater_draught', 'grand_elixir', 'cleansing_salve', 'revive_tonic', 'fire_bomb', 'blast_charge', 'caltrop_pouch']
+           'healing_draught', 'greater_draught', 'grand_elixir', 'cleansing_salve', 'revive_tonic', 'fire_bomb', 'blast_charge', 'caltrop_pouch',
+           'whetted_dagger', 'berserkers_band', 'lone_wolf_cloak']
 
     def assets(self):
         return {a['id']: a for a in assets_of('item-icons')}
@@ -777,6 +778,30 @@ class ItemIcons(unittest.TestCase):
     def test_it_is_the_same_every_time(self):
         import make_item_icons3d as m
         self.assertEqual([a['frames'] for a in m.build_assets()], [a['frames'] for a in m.build_assets()])
+
+
+class ProposedItemIcons(unittest.TestCase):
+    """The proposed item pictures (NEW_ITEMS, not yet in ITEMS): drawn well even before they are approved and wired in."""
+
+    def test_each_is_a_32_pixel_outlined_icon_in_palette_roles_and_the_same_every_time(self):
+        import make_item_icons3d as m
+        import extract_poses as ep
+        roles = {r[0] for r in ep.ROLES}
+        self.assertFalse({i for i, _, _ in m.NEW_ITEMS} & {i for i, _, _ in m.ITEMS}, 'a proposed icon is also in ITEMS')
+        for id, _, make in m.NEW_ITEMS:
+            rows = make()
+            self.assertEqual((len(rows), {len(r) for r in rows}), (32, {32}), id)
+            self.assertTrue(set(''.join(rows)) <= roles | {'.'}, id)
+            self.assertGreater(sum(c != '.' for r in rows for c in r), 120, id)
+            self.assertEqual(rows, make(), id)
+            for y in range(32):
+                for x in range(32):
+                    if rows[y][x] in '.O':
+                        continue
+                    for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+                        nx, ny = x + dx, y + dy
+                        if 0 <= nx < 32 and 0 <= ny < 32:
+                            self.assertNotEqual(rows[ny][nx], '.', f'{id}: a bare edge at {x},{y}')
 
 
 class AllTree(unittest.TestCase):
