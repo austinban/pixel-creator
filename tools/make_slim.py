@@ -16,6 +16,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import pixelpolish  # noqa: E402
 from humanoid import Humanoid, run  # noqa: E402
 
 CREATURE = Humanoid(
@@ -27,6 +28,8 @@ CREATURE = Humanoid(
     },
     body={'bulk': 1.0, 'shoulder_z': 3.2, 'hip_z': 1.4},
 )
+
+CREATURE.polish = pixelpolish.standard(protect='w', nubs=False)      # clear lone shading flecks (see pixelpolish.py); no nub trim: a pixel off the crown would take it under a person's height. The eyes are left as drawn
 
 if __name__ == '__main__':
     run(CREATURE)

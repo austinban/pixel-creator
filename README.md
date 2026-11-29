@@ -441,7 +441,7 @@ proportions or add accessories (a hat that follows the head, a staff that follow
 `tools/make_slim.py` is a second build of the same person with a lighter body: one script, with its
 own tuned numbers, and it passes the same checks (with a declared allowance for less weight).
 `tools/make_ninja.py` is the Slim restyled: the same body, so it borrows the Slim's tuned numbers,
-with a dark gi, red sash, hood, face mask and headband added through the builder's accessories hook.
+dressed as a Mire Stalker (a bog hunter: a moss-dyed hood with moss on its crown, muddy linen over the mouth under the eye slit, weed trailing behind and a leather belt of pouches) through the builder's accessories hook; the set keeps the name `ninja`.
 It is a model for dressing up any build without redrawing poses.
 
 ```bash

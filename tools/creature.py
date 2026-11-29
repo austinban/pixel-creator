@@ -408,7 +408,10 @@ def run(creature):
             parts, decals = creature.place(pose)
             draw = render_centred if cols * rows == 1 else render_frame
             lines = draw(parts, decals, facing, origins[facing], creature.ramps, creature.scale)
-            frames.append(ground(lines, action, (action, i) in airborne))
+            lines = ground(lines, action, (action, i) in airborne)
+            if getattr(creature, 'polish', None):                    # a pixel-level cleanup pass, for a creature that opts in (see pixelpolish.py)
+                lines = creature.polish(lines, action, facing, i)
+            frames.append(lines)
         if len(frames) != cols * rows:
             sys.exit(f'{action}{facing}: made {len(frames)} frames, the pose needs {cols * rows}')
         built[(action, facing, cols, rows)] = frames

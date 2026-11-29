@@ -15,6 +15,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import pixelpolish  # noqa: E402
 import make_slim  # noqa: E402
 
 from creature import mm, part, rx, ry, rz  # noqa: E402
@@ -87,6 +88,8 @@ CREATURE = Humanoid(
     calibrate_like=make_slim.CREATURE,
     accessories=gear,
 )
+
+CREATURE.polish = pixelpolish.standard(protect='w')      # trim the nubs and clear lone shading flecks (see pixelpolish.py); the eyes are left as drawn
 
 if __name__ == '__main__':
     run(CREATURE)

@@ -18,6 +18,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import pixelpolish  # noqa: E402
 from creature import add, bone, deg, mm, mv, part, run, rx, ry, rz, sub, two_bone  # noqa: E402
 
 # Colour ramps by role: lit, base, shade, deep. Fur is warm and rose; the muzzle and paws
@@ -200,6 +201,8 @@ class Dog:
 
 
 CREATURE = Dog()
+
+CREATURE.polish = pixelpolish.standard(protect='w')      # trim the nubs and clear lone shading flecks (see pixelpolish.py); the eyes are left as drawn
 
 if __name__ == '__main__':
     run(CREATURE)

@@ -14,6 +14,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import pixelpolish  # noqa: E402
 import make_slim  # noqa: E402
 
 from creature import mm, part, rz  # noqa: E402
@@ -133,6 +134,8 @@ for i in range(8):                               # and the brim's front tips the
 CREATURE.poses['walkingSE'][2]['sway'] = 0.0       # the stride where the crown swings forward most
 CREATURE.eye_colour = 'E'
 CREATURE.eye_reach = 1.4
+
+CREATURE.polish = pixelpolish.standard(protect='Ca', head_only='E', nubs=False)      # clear lone shading flecks (see pixelpolish.py); the gold glints (sand, orange) are left as drawn, and scarlet only in the head: it is his eyes there, flecks on the robe below. No nub trim: trimming the robe's hem moves where the walk check finds his feet
 
 if __name__ == '__main__':
     run(CREATURE)

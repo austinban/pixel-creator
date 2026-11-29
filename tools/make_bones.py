@@ -15,6 +15,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import pixelpolish  # noqa: E402
 import make_slim  # noqa: E402
 
 import math  # noqa: E402
@@ -132,6 +133,8 @@ CREATURE = Humanoid(
 )
 
 CREATURE.pile = pile
+
+CREATURE.polish = pixelpolish.standard(protect='wkxp')      # trim the nubs and clear lone shading flecks (see pixelpolish.py); the eyes and the dark gaps between the bones (indigo, eggplant, steel) are left as drawn
 
 if __name__ == '__main__':
     run(CREATURE)
