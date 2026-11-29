@@ -48,7 +48,7 @@ A node is one of **idle** (default; loops), **hover** (loops), **click** (plays 
 | click | 6 | 12 | **plays once**: squash, spring up, a ring of light and sparks bursts out |
 | used | 1 | - | faded to ash: the node is done |
 
-Each flower stands in a dark clearing ringed in its own colour, so it stands out from the moss. Cells are 40 x 40 with the anchor at (20, 30), except the **boss** (the summit), 56 x 56 at (28, 46).
+Each flower stands in a dark clearing ringed in its own colour, so it stands out from the moss. Cells are 48 x 48 with the anchor at (24, 34), except the **boss** (the summit), 64 x 64 at (32, 50).
 
 A **route** has three states, and the app decides which applies. A way you have taken is **used**, the ways open from where you are are **default**, and the rest are **off**:
 

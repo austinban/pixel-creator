@@ -209,12 +209,12 @@
   "battle": {
    "label": "Battle - a leaf bud",
    "size": [
-    40,
-    40
+    48,
+    48
    ],
    "anchor": [
-    20,
-    30
+    24,
+    34
    ],
    "accent": "z",
    "states": {
@@ -251,12 +251,12 @@
   "event": {
    "label": "Event - a blue flame flower",
    "size": [
-    40,
-    40
+    48,
+    48
    ],
    "anchor": [
-    20,
-    30
+    24,
+    34
    ],
    "accent": "o",
    "states": {
@@ -293,12 +293,12 @@
   "elite": {
    "label": "Elite - an eye flower",
    "size": [
-    40,
-    40
+    48,
+    48
    ],
    "anchor": [
-    20,
-    30
+    24,
+    34
    ],
    "accent": "E",
    "states": {
@@ -335,12 +335,12 @@
   "shop": {
    "label": "Shop - a marigold with a coin",
    "size": [
-    40,
-    40
+    48,
+    48
    ],
    "anchor": [
-    20,
-    30
+    24,
+    34
    ],
    "accent": "d",
    "states": {
@@ -377,12 +377,12 @@
   "rest": {
    "label": "Rest - a lotus with an ember",
    "size": [
-    40,
-    40
+    48,
+    48
    ],
    "anchor": [
-    20,
-    30
+    24,
+    34
    ],
    "accent": "t",
    "states": {
@@ -419,12 +419,12 @@
   "treasure": {
    "label": "Treasure - a gem bulb",
    "size": [
-    40,
-    40
+    48,
+    48
    ],
    "anchor": [
-    20,
-    30
+    24,
+    34
    ],
    "accent": "v",
    "states": {
@@ -461,12 +461,12 @@
   "mystery": {
    "label": "Mystery - an orchid",
    "size": [
-    40,
-    40
+    48,
+    48
    ],
    "anchor": [
-    20,
-    30
+    24,
+    34
    ],
    "accent": "j",
    "states": {
@@ -503,12 +503,12 @@
   "boss": {
    "label": "Summit - the fire lotus",
    "size": [
-    56,
-    56
+    64,
+    64
    ],
    "anchor": [
-    28,
-    46
+    32,
+    50
    ],
    "accent": "a",
    "states": {
