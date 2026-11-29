@@ -211,6 +211,11 @@
    "from": "sprites/assets/ui-kit",
    "pattern": "*.png",
    "to": "assets/sprites/ui/kit"
+  },
+  {
+   "from": "sprites/assets/menu-buttons",
+   "pattern": "ui-menu-*.png",
+   "to": "assets/sprites/ui/menu"
   }
  ],
  "raw_files": [
@@ -261,6 +266,10 @@
   {
    "from": "sprites/assets/ui-kit/ui-kit.json",
    "to": "assets/sprites/ui/kit/ui-kit.json"
+  },
+  {
+   "from": "sprites/assets/menu-buttons/menu-buttons.json",
+   "to": "assets/sprites/ui/menu/menu-buttons.json"
   },
   {
    "from": "sprites/assets/buildings/buildings.json",

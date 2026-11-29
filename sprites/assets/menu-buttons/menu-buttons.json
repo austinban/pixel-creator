@@ -1,0 +1,39 @@
+{
+ "about": "The round icon menu buttons in this folder. See README.md beside this file.",
+ "cell": [
+  48,
+  48
+ ],
+ "states": [
+  "default",
+  "hovered",
+  "active"
+ ],
+ "icon": {
+  "size": [
+   24,
+   24
+  ],
+  "at": [
+   12,
+   12
+  ],
+  "active_offset": [
+   0,
+   1
+  ]
+ },
+ "buttons": {
+  "party": "ui-menu-party.png",
+  "map": "ui-menu-map.png"
+ },
+ "alert": {
+  "file": "ui-menu-party-alert.png",
+  "frames": 8,
+  "fps": 8,
+  "loop": true,
+  "for": "party",
+  "about": "level ups pending: play instead of the default cell, and fall back to the hovered or active cell of ui-menu-party while the pointer is on it"
+ },
+ "files": "ui-menu-NAME.png, three cells side by side: default, hovered, active"
+}

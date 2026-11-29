@@ -60,6 +60,7 @@ EXPORT = {
         {'from': 'sprites/assets/hud-icons', 'pattern': 'icon-*.png', 'to': 'assets/sprites/ui/icons'},
         {'from': 'sprites/assets/ui-controls', 'pattern': 'ui-*.png', 'to': 'assets/sprites/ui/controls'},
         {'from': 'sprites/assets/ui-kit', 'pattern': '*.png', 'to': 'assets/sprites/ui/kit'},
+        {'from': 'sprites/assets/menu-buttons', 'pattern': 'ui-menu-*.png', 'to': 'assets/sprites/ui/menu'},
     ],
     'raw_files': [
         {'from': 'sprites/assets/all-tree/all-tree-wide.png', 'to': 'assets/sprites/victory/all-tree-wide.png'},
@@ -74,6 +75,7 @@ EXPORT = {
         {'from': 'sprites/assets/buttons/buttons.json', 'to': 'assets/sprites/ui/buttons/buttons.json'},
         {'from': 'sprites/assets/panel/panel.json', 'to': 'assets/sprites/ui/panel/panel.json'},
         {'from': 'sprites/assets/ui-kit/ui-kit.json', 'to': 'assets/sprites/ui/kit/ui-kit.json'},
+        {'from': 'sprites/assets/menu-buttons/menu-buttons.json', 'to': 'assets/sprites/ui/menu/menu-buttons.json'},
         {'from': 'sprites/assets/buildings/buildings.json', 'to': 'assets/sprites/buildings/buildings.json'},
         {'from': 'sprites/assets/building-decks/building-decks.json', 'to': 'assets/sprites/buildings/building-decks.json'},
         {'from': 'sprites/assets/traps/traps.json', 'to': 'assets/sprites/traps/traps.json'},

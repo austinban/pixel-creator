@@ -18977,6 +18977,70 @@
    "frames": 1
   },
   {
+   "id": "ui-menu-party",
+   "label": "Menu button: Party",
+   "category": "UI",
+   "kind": "variants",
+   "place": "none",
+   "w": 48,
+   "h": 48,
+   "cols": 3,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 0,
+    "y": 0
+   },
+   "file": "menu-buttons/ui-menu-party.png",
+   "frames": 3,
+   "names": [
+    "Default",
+    "Hovered",
+    "Active"
+   ]
+  },
+  {
+   "id": "ui-menu-map",
+   "label": "Menu button: Map",
+   "category": "UI",
+   "kind": "variants",
+   "place": "none",
+   "w": 48,
+   "h": 48,
+   "cols": 3,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 0,
+    "y": 0
+   },
+   "file": "menu-buttons/ui-menu-map.png",
+   "frames": 3,
+   "names": [
+    "Default",
+    "Hovered",
+    "Active"
+   ]
+  },
+  {
+   "id": "ui-menu-party-alert",
+   "label": "Menu button: Party, level ups pending",
+   "category": "UI",
+   "kind": "animation",
+   "place": "none",
+   "w": 48,
+   "h": 48,
+   "cols": 8,
+   "rows": 1,
+   "fps": 8,
+   "anchor": {
+    "x": 0,
+    "y": 0
+   },
+   "file": "menu-buttons/ui-menu-party-alert.png",
+   "frames": 8
+  },
+  {
    "id": "blood-pool",
    "label": "Blood pool",
    "category": "Decals",

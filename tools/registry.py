@@ -74,6 +74,7 @@ UNITS = [
     Unit('hud-icons', 'make_hud_icons'),
     Unit('ui-controls', 'make_ui_controls'),
     Unit('ui-kit', 'make_ui_kit'),
+    Unit('menu-buttons', 'make_menu_buttons'),
     Unit('blood-pool', 'make_blood_pool'),
     Unit('body-explosion', 'make_body_explosion'),
     Unit('all-tree', 'make_all_tree'),
