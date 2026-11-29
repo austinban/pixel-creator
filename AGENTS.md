@@ -9,7 +9,7 @@ Look at [CONVENTIONS.md](CONVENTIONS.md) for the rules the art follows and [READ
 - **Bases never change in the editor.** A base (a character base, an asset) is read-only; the first edit makes a saved copy.
 - **A new look is previewed and approved before it is wired in.** Build the generator with a `--preview`, show it, and only add it to the registry, the tests and the docs once it is approved.
 - **Follow CONVENTIONS.md.** `python3 tools/check_conventions.py` and the tests enforce it; a rule with no test protects nothing.
-- Commit and push only when asked. On `main`, branch first (GitHub rejects pushes to `main`). Commit messages say what and why, and end with the `Co-Authored-By` line the earlier commits use.
+- Commit and push only when asked. `main` is not protected: a push to it goes straight in, so branch first when the working tree holds other work, and push to `main` only when asked to. Commit messages say what and why, and end with the `Co-Authored-By` line the earlier commits use.
 - Generated files are generated: change the generator in `tools/`, rebuild, and commit the result. Do not edit `assets/data.js`, `sprites/assets/*.png` or `poses/base.js` by hand.
 
 ## How the art is made
