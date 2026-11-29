@@ -1,0 +1,2011 @@
+{
+ "about": "The Town for the game: one level of ground (rows[y][x]: 1 = a ground cell at height 1, . = none), its surface (surfaces[y][x]: s = cobbles, g = grass), the buildings (buildings: the game's own definitions, x and z its cells, for BuildingPieces; kit_pieces: the same buildings as kit pieces [x, y, level, id] (buildings.json), chimneys included), the pieces (low structures, destructibles and the town-* pieces in this folder; cell = the footprint's back corner), trees (trees.json), chimney tops for town-smoke ([x, y, level]: anchor the smoke on the middle of that cell, level * 16 pixels up), and the people: a base, the facing its standing sprite uses, and a route of cells to walk there and back along. See README.md.",
+ "size": [
+  17,
+  16
+ ],
+ "rows": [
+  ".................",
+  "............1111.",
+  "...........111111",
+  "..........1111111",
+  ".........11111111",
+  "........111111111",
+  ".......111111111.",
+  "......1111111111.",
+  ".....1111111111..",
+  "....1111111111...",
+  "....1111111111...",
+  "...1111111111....",
+  "..1111111111.....",
+  "..111111111......",
+  "..1111111........",
+  "..11111.........."
+ ],
+ "surfaces": [
+  ".................",
+  "............gggg.",
+  "...........ggggss",
+  "..........ggggssg",
+  ".........ggggssgg",
+  "........ggggssggg",
+  ".......ggggssggg.",
+  "......gggggsgggg.",
+  ".....gggggssggg..",
+  "....gggggsssgg...",
+  "....ggggsssggg...",
+  "...gggssssggg....",
+  "..ggggsggggg.....",
+  "..ggsssgggg......",
+  "..gssgggg........",
+  "..ssggg.........."
+ ],
+ "buildings": [
+  {
+   "kind": "house",
+   "x": 6,
+   "z": 8,
+   "w": 3,
+   "d": 2,
+   "storeys": 2,
+   "material": "stone",
+   "roof": "slate",
+   "ridge": "x",
+   "door": "+z",
+   "door_at": 1,
+   "brace": false,
+   "seed": 1,
+   "weather": 0.3
+  },
+  {
+   "kind": "tower",
+   "x": 9,
+   "z": 8,
+   "w": 1,
+   "d": 1,
+   "levels": 6,
+   "material": "stone",
+   "belfry": 2,
+   "seed": 2,
+   "weather": 0.3
+  },
+  {
+   "kind": "house",
+   "x": 4,
+   "z": 11,
+   "w": 2,
+   "d": 2,
+   "storeys": 2,
+   "material": "timber",
+   "roof": "slate",
+   "ridge": "x",
+   "door": "+z",
+   "door_at": 0,
+   "brace": true,
+   "seed": 3,
+   "weather": 0.3
+  },
+  {
+   "kind": "house",
+   "x": 2,
+   "z": 12,
+   "w": 2,
+   "d": 2,
+   "storeys": 2,
+   "material": "timber",
+   "roof": "tile",
+   "ridge": "x",
+   "door": "+z",
+   "door_at": 0,
+   "brace": true,
+   "seed": 4,
+   "weather": 0.3
+  },
+  {
+   "kind": "house",
+   "x": 9,
+   "z": 5,
+   "w": 2,
+   "d": 3,
+   "storeys": 1,
+   "material": "stone",
+   "roof": "teal",
+   "ridge": "z",
+   "door": "+z",
+   "door_at": 0,
+   "brace": false,
+   "seed": 5,
+   "weather": 0.3
+  },
+  {
+   "kind": "house",
+   "x": 11,
+   "z": 2,
+   "w": 2,
+   "d": 2,
+   "storeys": 2,
+   "material": "stone",
+   "roof": "teal",
+   "ridge": "x",
+   "door": "+z",
+   "door_at": 0,
+   "brace": false,
+   "seed": 6,
+   "weather": 0.3
+  },
+  {
+   "kind": "house",
+   "x": 13,
+   "z": 1,
+   "w": 2,
+   "d": 2,
+   "storeys": 2,
+   "material": "stone",
+   "roof": "slate",
+   "ridge": "x",
+   "door": "+z",
+   "door_at": 0,
+   "brace": false,
+   "seed": 7,
+   "weather": 0.3
+  },
+  {
+   "kind": "house",
+   "x": 13,
+   "z": 6,
+   "w": 2,
+   "d": 2,
+   "storeys": 1,
+   "material": "timber",
+   "roof": "slate",
+   "ridge": "x",
+   "door": "+z",
+   "door_at": 0,
+   "brace": false,
+   "seed": 8
+  },
+  {
+   "kind": "house",
+   "x": 15,
+   "z": 4,
+   "w": 2,
+   "d": 2,
+   "storeys": 1,
+   "material": "timber",
+   "roof": "tile",
+   "ridge": "x",
+   "door": "+z",
+   "door_at": 0,
+   "brace": false,
+   "seed": 9
+  }
+ ],
+ "kit_pieces": [
+  [
+   11,
+   2,
+   4,
+   "roof-teal-back-se"
+  ],
+  [
+   11,
+   3,
+   0,
+   "stone-door-low-se"
+  ],
+  [
+   12,
+   2,
+   0,
+   "stone-plain-ne"
+  ],
+  [
+   11,
+   3,
+   1,
+   "stone-door-up-se"
+  ],
+  [
+   12,
+   2,
+   1,
+   "stone-plain-ne"
+  ],
+  [
+   9,
+   5,
+   2,
+   "roof-teal-back-ne"
+  ],
+  [
+   11,
+   3,
+   2,
+   "stone-plain-se"
+  ],
+  [
+   12,
+   2,
+   2,
+   "stone-plain-ne"
+  ],
+  [
+   11,
+   3,
+   3,
+   "stone-window-se"
+  ],
+  [
+   12,
+   2,
+   3,
+   "stone-plain-ne"
+  ],
+  [
+   6,
+   8,
+   4,
+   "roof-slate-back-se"
+  ],
+  [
+   2,
+   12,
+   4,
+   "roof-tile-back-se"
+  ],
+  [
+   11,
+   3,
+   4,
+   "roof-teal-slope-mossy-se"
+  ],
+  [
+   12,
+   2,
+   4,
+   "roof-teal-back-se"
+  ],
+  [
+   12,
+   2,
+   4,
+   "chimney-ne"
+  ],
+  [
+   13,
+   1,
+   4,
+   "roof-slate-back-se"
+  ],
+  [
+   6,
+   9,
+   0,
+   "stone-plain-se"
+  ],
+  [
+   2,
+   13,
+   0,
+   "timber-door-low-se"
+  ],
+  [
+   3,
+   12,
+   0,
+   "timber-brace-ne"
+  ],
+  [
+   10,
+   5,
+   0,
+   "stone-worn-ne"
+  ],
+  [
+   12,
+   3,
+   0,
+   "stone-plain-ne"
+  ],
+  [
+   13,
+   2,
+   0,
+   "stone-door-low-se"
+  ],
+  [
+   14,
+   1,
+   0,
+   "stone-plain-ne"
+  ],
+  [
+   6,
+   9,
+   1,
+   "stone-window-se"
+  ],
+  [
+   2,
+   13,
+   1,
+   "timber-door-up-se"
+  ],
+  [
+   3,
+   12,
+   1,
+   "timber-plain-ne"
+  ],
+  [
+   10,
+   5,
+   1,
+   "stone-hole-ne"
+  ],
+  [
+   12,
+   3,
+   1,
+   "stone-corner-window-ne"
+  ],
+  [
+   13,
+   2,
+   1,
+   "stone-door-up-se"
+  ],
+  [
+   14,
+   1,
+   1,
+   "stone-plain-ne"
+  ],
+  [
+   6,
+   9,
+   2,
+   "stone-plain-se"
+  ],
+  [
+   2,
+   13,
+   2,
+   "timber-vines-hang-se"
+  ],
+  [
+   3,
+   12,
+   2,
+   "timber-brace-ne"
+  ],
+  [
+   9,
+   6,
+   2,
+   "roof-teal-back-ne"
+  ],
+  [
+   10,
+   5,
+   2,
+   "roof-teal-slope-ne"
+  ],
+  [
+   12,
+   3,
+   2,
+   "stone-plain-ne"
+  ],
+  [
+   13,
+   2,
+   2,
+   "stone-plain-se"
+  ],
+  [
+   14,
+   1,
+   2,
+   "stone-plain-ne"
+  ],
+  [
+   6,
+   9,
+   3,
+   "stone-window-vines-se"
+  ],
+  [
+   2,
+   13,
+   3,
+   "timber-window-se"
+  ],
+  [
+   3,
+   12,
+   3,
+   "timber-peeled-ne"
+  ],
+  [
+   12,
+   3,
+   3,
+   "stone-corner-window-ne"
+  ],
+  [
+   13,
+   2,
+   3,
+   "stone-window-se"
+  ],
+  [
+   14,
+   1,
+   3,
+   "stone-plain-ne"
+  ],
+  [
+   6,
+   9,
+   4,
+   "roof-slate-slope-se"
+  ],
+  [
+   7,
+   8,
+   4,
+   "roof-slate-back-se"
+  ],
+  [
+   4,
+   11,
+   4,
+   "roof-slate-back-se"
+  ],
+  [
+   2,
+   13,
+   4,
+   "roof-tile-slope-se"
+  ],
+  [
+   3,
+   12,
+   4,
+   "roof-tile-back-se"
+  ],
+  [
+   3,
+   12,
+   4,
+   "chimney-ne"
+  ],
+  [
+   12,
+   3,
+   4,
+   "roof-teal-slope-se"
+  ],
+  [
+   13,
+   2,
+   4,
+   "roof-slate-slope-se"
+  ],
+  [
+   14,
+   1,
+   4,
+   "roof-slate-back-se"
+  ],
+  [
+   14,
+   1,
+   4,
+   "chimney-ne"
+  ],
+  [
+   7,
+   9,
+   0,
+   "stone-door-low-se"
+  ],
+  [
+   8,
+   8,
+   0,
+   "stone-plain-ne"
+  ],
+  [
+   4,
+   12,
+   0,
+   "timber-door-low-se"
+  ],
+  [
+   5,
+   11,
+   0,
+   "timber-brace-ne"
+  ],
+  [
+   3,
+   13,
+   0,
+   "timber-plain-ne"
+  ],
+  [
+   9,
+   7,
+   0,
+   "stone-door-low-se"
+  ],
+  [
+   10,
+   6,
+   0,
+   "stone-plain-ne"
+  ],
+  [
+   14,
+   2,
+   0,
+   "stone-plain-ne"
+  ],
+  [
+   7,
+   9,
+   1,
+   "stone-door-up-se"
+  ],
+  [
+   8,
+   8,
+   1,
+   "stone-plain-ne"
+  ],
+  [
+   4,
+   12,
+   1,
+   "timber-door-up-se"
+  ],
+  [
+   5,
+   11,
+   1,
+   "timber-plain-ne"
+  ],
+  [
+   3,
+   13,
+   1,
+   "timber-corner-window-ne"
+  ],
+  [
+   9,
+   7,
+   1,
+   "stone-door-up-se"
+  ],
+  [
+   10,
+   6,
+   1,
+   "stone-window-ne"
+  ],
+  [
+   14,
+   2,
+   1,
+   "stone-corner-window-ne"
+  ],
+  [
+   7,
+   9,
+   2,
+   "stone-vines-hang-se"
+  ],
+  [
+   8,
+   8,
+   2,
+   "stone-vines-hang-ne"
+  ],
+  [
+   4,
+   12,
+   2,
+   "timber-plain-se"
+  ],
+  [
+   5,
+   11,
+   2,
+   "timber-brace-ne"
+  ],
+  [
+   3,
+   13,
+   2,
+   "timber-plain-ne"
+  ],
+  [
+   9,
+   7,
+   2,
+   "roof-teal-back-ne"
+  ],
+  [
+   10,
+   6,
+   2,
+   "roof-teal-slope-ne"
+  ],
+  [
+   14,
+   2,
+   2,
+   "stone-plain-ne"
+  ],
+  [
+   7,
+   9,
+   3,
+   "stone-plain-se"
+  ],
+  [
+   8,
+   8,
+   3,
+   "stone-hole-ne"
+  ],
+  [
+   4,
+   12,
+   3,
+   "timber-window-se"
+  ],
+  [
+   5,
+   11,
+   3,
+   "timber-plain-ne"
+  ],
+  [
+   3,
+   13,
+   3,
+   "timber-corner-window-ne"
+  ],
+  [
+   14,
+   2,
+   3,
+   "stone-corner-window-ne"
+  ],
+  [
+   7,
+   9,
+   4,
+   "roof-slate-slope-broken-se"
+  ],
+  [
+   8,
+   8,
+   4,
+   "roof-slate-back-se"
+  ],
+  [
+   4,
+   12,
+   4,
+   "roof-slate-slope-se"
+  ],
+  [
+   5,
+   11,
+   4,
+   "roof-slate-back-se"
+  ],
+  [
+   5,
+   11,
+   4,
+   "chimney-ne"
+  ],
+  [
+   3,
+   13,
+   4,
+   "roof-tile-slope-se"
+  ],
+  [
+   14,
+   2,
+   4,
+   "roof-slate-slope-se"
+  ],
+  [
+   8,
+   9,
+   0,
+   "stone-plain-ne"
+  ],
+  [
+   9,
+   8,
+   0,
+   "stone-worn-ne"
+  ],
+  [
+   5,
+   12,
+   0,
+   "timber-plain-ne"
+  ],
+  [
+   10,
+   7,
+   0,
+   "stone-plain-ne"
+  ],
+  [
+   8,
+   9,
+   1,
+   "stone-corner-window-ne"
+  ],
+  [
+   9,
+   8,
+   1,
+   "stone-corner-slit-ne"
+  ],
+  [
+   5,
+   12,
+   1,
+   "timber-corner-window-ne"
+  ],
+  [
+   10,
+   7,
+   1,
+   "stone-corner-window-ne"
+  ],
+  [
+   8,
+   9,
+   2,
+   "stone-plain-ne"
+  ],
+  [
+   9,
+   8,
+   2,
+   "stone-corner-vines-ne"
+  ],
+  [
+   5,
+   12,
+   2,
+   "timber-corner-vines-ne"
+  ],
+  [
+   10,
+   7,
+   2,
+   "roof-teal-slope-broken-ne"
+  ],
+  [
+   8,
+   9,
+   3,
+   "stone-corner-window-ne"
+  ],
+  [
+   9,
+   8,
+   3,
+   "stone-plain-ne"
+  ],
+  [
+   5,
+   12,
+   3,
+   "timber-corner-window-ne"
+  ],
+  [
+   8,
+   9,
+   4,
+   "roof-slate-slope-se"
+  ],
+  [
+   9,
+   8,
+   4,
+   "stone-corner-open-ne"
+  ],
+  [
+   5,
+   12,
+   4,
+   "roof-slate-slope-se"
+  ],
+  [
+   9,
+   8,
+   5,
+   "stone-corner-open-ne"
+  ],
+  [
+   9,
+   8,
+   6,
+   "spire-dark-ne"
+  ],
+  [
+   13,
+   6,
+   2,
+   "roof-slate-back-se"
+  ],
+  [
+   15,
+   4,
+   2,
+   "roof-tile-back-se"
+  ],
+  [
+   13,
+   7,
+   0,
+   "timber-door-low-se"
+  ],
+  [
+   14,
+   6,
+   0,
+   "timber-plain-ne"
+  ],
+  [
+   15,
+   5,
+   0,
+   "timber-door-low-se"
+  ],
+  [
+   16,
+   4,
+   0,
+   "timber-plain-ne"
+  ],
+  [
+   13,
+   7,
+   1,
+   "timber-door-up-se"
+  ],
+  [
+   14,
+   6,
+   1,
+   "timber-plain-ne"
+  ],
+  [
+   15,
+   5,
+   1,
+   "timber-door-up-se"
+  ],
+  [
+   16,
+   4,
+   1,
+   "timber-plain-ne"
+  ],
+  [
+   13,
+   7,
+   2,
+   "roof-slate-slope-se"
+  ],
+  [
+   14,
+   6,
+   2,
+   "roof-slate-back-se"
+  ],
+  [
+   15,
+   5,
+   2,
+   "roof-tile-slope-se"
+  ],
+  [
+   16,
+   4,
+   2,
+   "roof-tile-back-se"
+  ],
+  [
+   14,
+   7,
+   0,
+   "timber-plain-ne"
+  ],
+  [
+   16,
+   5,
+   0,
+   "timber-plain-ne"
+  ],
+  [
+   14,
+   7,
+   1,
+   "timber-corner-window-ne"
+  ],
+  [
+   16,
+   5,
+   1,
+   "timber-corner-window-ne"
+  ],
+  [
+   14,
+   7,
+   2,
+   "roof-slate-slope-se"
+  ],
+  [
+   16,
+   5,
+   2,
+   "roof-tile-slope-se"
+  ]
+ ],
+ "pieces": [
+  {
+   "piece": "town-well",
+   "cell": [
+    10,
+    10
+   ],
+   "size": [
+    1,
+    1
+   ]
+  },
+  {
+   "piece": "town-lamp",
+   "cell": [
+    2,
+    14
+   ],
+   "size": [
+    1,
+    1
+   ]
+  },
+  {
+   "piece": "town-lamp",
+   "cell": [
+    7,
+    14
+   ],
+   "size": [
+    1,
+    1
+   ]
+  },
+  {
+   "piece": "town-lamp",
+   "cell": [
+    10,
+    11
+   ],
+   "size": [
+    1,
+    1
+   ]
+  },
+  {
+   "piece": "town-lamp",
+   "cell": [
+    12,
+    9
+   ],
+   "size": [
+    1,
+    1
+   ]
+  },
+  {
+   "piece": "town-lamp",
+   "cell": [
+    12,
+    4
+   ],
+   "size": [
+    1,
+    1
+   ]
+  },
+  {
+   "piece": "town-signpost",
+   "cell": [
+    4,
+    15
+   ],
+   "size": [
+    1,
+    1
+   ]
+  },
+  {
+   "piece": "low-stall-1x1",
+   "cell": [
+    9,
+    12
+   ],
+   "size": [
+    1,
+    1
+   ]
+  },
+  {
+   "piece": "low-stall-1x1-cool",
+   "cell": [
+    11,
+    10
+   ],
+   "size": [
+    1,
+    1
+   ]
+  },
+  {
+   "piece": "low-crates-1x1-h1",
+   "cell": [
+    6,
+    10
+   ],
+   "size": [
+    1,
+    1
+   ]
+  },
+  {
+   "piece": "low-hay-1x1-h1",
+   "cell": [
+    16,
+    3
+   ],
+   "size": [
+    1,
+    1
+   ]
+  },
+  {
+   "piece": "low-cart-hay",
+   "cell": [
+    5,
+    14
+   ],
+   "size": [
+    1,
+    1
+   ]
+  },
+  {
+   "piece": "low-cart-crates",
+   "cell": [
+    14,
+    5
+   ],
+   "size": [
+    1,
+    1
+   ]
+  },
+  {
+   "piece": "town-barrels",
+   "cell": [
+    12,
+    8
+   ],
+   "size": [
+    1,
+    1
+   ]
+  },
+  {
+   "piece": "low-crates-1x1-h2",
+   "cell": [
+    7,
+    10
+   ],
+   "size": [
+    1,
+    1
+   ]
+  },
+  {
+   "piece": "low-wagon-2x1-hay",
+   "cell": [
+    7,
+    13
+   ],
+   "size": [
+    2,
+    1
+   ]
+  },
+  {
+   "piece": "town-barrels",
+   "cell": [
+    13,
+    3
+   ],
+   "size": [
+    1,
+    1
+   ]
+  },
+  {
+   "piece": "town-bunting-x",
+   "cell": [
+    5,
+    15
+   ],
+   "size": [
+    2,
+    1
+   ]
+  },
+  {
+   "piece": "town-bunting-y",
+   "cell": [
+    11,
+    4
+   ],
+   "size": [
+    1,
+    2
+   ]
+  },
+  {
+   "piece": "town-bench-x",
+   "cell": [
+    15,
+    1
+   ],
+   "size": [
+    1,
+    1
+   ]
+  },
+  {
+   "piece": "town-bench-y",
+   "cell": [
+    6,
+    14
+   ],
+   "size": [
+    1,
+    1
+   ]
+  },
+  {
+   "piece": "town-bench-x",
+   "cell": [
+    7,
+    12
+   ],
+   "size": [
+    1,
+    1
+   ]
+  },
+  {
+   "piece": "town-flowers-a",
+   "cell": [
+    9,
+    4
+   ],
+   "size": [
+    1,
+    1
+   ]
+  },
+  {
+   "piece": "town-flowers-b",
+   "cell": [
+    4,
+    9
+   ],
+   "size": [
+    1,
+    1
+   ]
+  },
+  {
+   "piece": "town-flowers-a",
+   "cell": [
+    10,
+    4
+   ],
+   "size": [
+    1,
+    1
+   ]
+  },
+  {
+   "piece": "town-flowers-b",
+   "cell": [
+    5,
+    8
+   ],
+   "size": [
+    1,
+    1
+   ]
+  },
+  {
+   "piece": "town-flowers-a",
+   "cell": [
+    6,
+    7
+   ],
+   "size": [
+    1,
+    1
+   ]
+  },
+  {
+   "piece": "town-flowers-b",
+   "cell": [
+    10,
+    3
+   ],
+   "size": [
+    1,
+    1
+   ]
+  },
+  {
+   "piece": "town-flowers-a",
+   "cell": [
+    4,
+    10
+   ],
+   "size": [
+    1,
+    1
+   ]
+  },
+  {
+   "piece": "town-flowers-b",
+   "cell": [
+    8,
+    6
+   ],
+   "size": [
+    1,
+    1
+   ]
+  },
+  {
+   "piece": "town-flowers-a",
+   "cell": [
+    8,
+    7
+   ],
+   "size": [
+    1,
+    1
+   ]
+  }
+ ],
+ "trees": [
+  {
+   "tree": "tree-broad-oak",
+   "cell": [
+    12,
+    7
+   ]
+  },
+  {
+   "tree": "tree-small-pine",
+   "cell": [
+    12,
+    1
+   ]
+  },
+  {
+   "tree": "tree-small-pine",
+   "cell": [
+    8,
+    12
+   ]
+  },
+  {
+   "tree": "bush-berry-bush",
+   "cell": [
+    13,
+    8
+   ]
+  },
+  {
+   "tree": "bush-hedge",
+   "cell": [
+    10,
+    13
+   ]
+  },
+  {
+   "tree": "tree-broad-oak",
+   "cell": [
+    12,
+    10
+   ]
+  },
+  {
+   "tree": "tree-small-pine",
+   "cell": [
+    11,
+    11
+   ]
+  },
+  {
+   "tree": "bush-berry-bush",
+   "cell": [
+    13,
+    9
+   ]
+  },
+  {
+   "tree": "tree-small-pine",
+   "cell": [
+    8,
+    14
+   ]
+  }
+ ],
+ "smoke": [
+  [
+   5,
+   11,
+   5
+  ],
+  [
+   3,
+   12,
+   5
+  ],
+  [
+   12,
+   2,
+   5
+  ],
+  [
+   14,
+   1,
+   5
+  ]
+ ],
+ "people": [
+  {
+   "base": "human",
+   "facing": "SE",
+   "flip": true,
+   "path": [
+    [
+     12,
+     6
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     10,
+     8
+    ],
+    [
+     10,
+     9
+    ]
+   ]
+  },
+  {
+   "base": "slim-sleek",
+   "facing": "NE",
+   "flip": true,
+   "path": [
+    [
+     6,
+     12
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     8,
+     10
+    ],
+    [
+     9,
+     10
+    ],
+    [
+     9,
+     9
+    ],
+    [
+     10,
+     9
+    ],
+    [
+     10,
+     8
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     12,
+     6
+    ],
+    [
+     12,
+     5
+    ],
+    [
+     13,
+     5
+    ],
+    [
+     13,
+     4
+    ],
+    [
+     14,
+     4
+    ],
+    [
+     14,
+     3
+    ],
+    [
+     15,
+     3
+    ],
+    [
+     15,
+     2
+    ],
+    [
+     16,
+     2
+    ]
+   ]
+  },
+  {
+   "base": "human-sleek",
+   "facing": "SE",
+   "flip": true,
+   "path": [
+    [
+     14,
+     3
+    ],
+    [
+     14,
+     4
+    ],
+    [
+     13,
+     4
+    ],
+    [
+     13,
+     5
+    ],
+    [
+     12,
+     5
+    ],
+    [
+     12,
+     6
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     10,
+     8
+    ]
+   ]
+  },
+  {
+   "base": "slim",
+   "facing": "SE",
+   "flip": true,
+   "path": [
+    [
+     10,
+     9
+    ],
+    [
+     9,
+     9
+    ],
+    [
+     9,
+     10
+    ],
+    [
+     8,
+     10
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     7,
+     11
+    ]
+   ]
+  },
+  {
+   "base": "verdant",
+   "facing": "NE",
+   "flip": false,
+   "path": [
+    [
+     15,
+     2
+    ],
+    [
+     15,
+     3
+    ],
+    [
+     14,
+     3
+    ],
+    [
+     14,
+     4
+    ],
+    [
+     13,
+     4
+    ],
+    [
+     13,
+     5
+    ],
+    [
+     12,
+     5
+    ],
+    [
+     12,
+     6
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     10,
+     8
+    ],
+    [
+     10,
+     9
+    ],
+    [
+     9,
+     9
+    ],
+    [
+     9,
+     10
+    ],
+    [
+     8,
+     10
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     6,
+     12
+    ],
+    [
+     6,
+     13
+    ],
+    [
+     5,
+     13
+    ],
+    [
+     4,
+     13
+    ]
+   ]
+  },
+  {
+   "base": "human",
+   "facing": "NE",
+   "flip": true,
+   "path": [
+    [
+     9,
+     9
+    ],
+    [
+     10,
+     9
+    ],
+    [
+     10,
+     8
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     12,
+     6
+    ],
+    [
+     12,
+     5
+    ],
+    [
+     13,
+     5
+    ],
+    [
+     13,
+     4
+    ],
+    [
+     14,
+     4
+    ],
+    [
+     14,
+     3
+    ]
+   ]
+  },
+  {
+   "base": "paladin",
+   "facing": "SE",
+   "flip": false,
+   "path": [
+    [
+     8,
+     11
+    ],
+    [
+     8,
+     10
+    ],
+    [
+     9,
+     10
+    ],
+    [
+     9,
+     9
+    ],
+    [
+     10,
+     9
+    ],
+    [
+     10,
+     8
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     12,
+     6
+    ],
+    [
+     12,
+     5
+    ],
+    [
+     13,
+     5
+    ],
+    [
+     13,
+     4
+    ],
+    [
+     14,
+     4
+    ],
+    [
+     14,
+     3
+    ],
+    [
+     15,
+     3
+    ]
+   ]
+  },
+  {
+   "base": "ranger",
+   "facing": "SE",
+   "flip": true,
+   "path": [
+    [
+     14,
+     4
+    ],
+    [
+     13,
+     4
+    ],
+    [
+     13,
+     5
+    ],
+    [
+     12,
+     5
+    ],
+    [
+     12,
+     6
+    ],
+    [
+     11,
+     6
+    ]
+   ]
+  },
+  {
+   "base": "dog",
+   "facing": "SE",
+   "flip": true,
+   "path": [
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     6
+    ]
+   ]
+  },
+  {
+   "base": "alpaca",
+   "facing": "SE",
+   "flip": false,
+   "path": [
+    [
+     9,
+     10
+    ],
+    [
+     9,
+     9
+    ],
+    [
+     10,
+     9
+    ],
+    [
+     10,
+     8
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     12,
+     6
+    ],
+    [
+     12,
+     5
+    ],
+    [
+     13,
+     5
+    ]
+   ]
+  },
+  {
+   "base": "blossom",
+   "facing": "SE",
+   "flip": false,
+   "path": [
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     10,
+     8
+    ],
+    [
+     10,
+     9
+    ],
+    [
+     9,
+     9
+    ],
+    [
+     9,
+     10
+    ],
+    [
+     8,
+     10
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     6,
+     12
+    ],
+    [
+     6,
+     13
+    ],
+    [
+     5,
+     13
+    ],
+    [
+     4,
+     13
+    ],
+    [
+     4,
+     14
+    ],
+    [
+     3,
+     14
+    ],
+    [
+     3,
+     15
+    ],
+    [
+     2,
+     15
+    ]
+   ]
+  }
+ ],
+ "picture": {
+  "file": "town-view.png",
+  "size": [
+   512,
+   256
+  ]
+ }
+}

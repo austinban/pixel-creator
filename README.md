@@ -377,6 +377,15 @@ in the folder `sprites/assets/chests/` (its **README.md** says how to place and 
 The inside of a shop as a single 256 x 256 image (`bazaar-shop`, category **Buildings**, `sprites/assets/bazaar-shop.png`): a floating, cut-away room with the game's own weapons, amulets, crystals and rocks on its walls,
 counter and tables, anchored on the middle of its floor. `tools/make_bazaar.py` is the generator (`--preview` for an enlarged look).
 
+## The Town
+
+The Town the party visits (`tools/make_town.py`, category **Town**, `sprites/assets/town/`), in two forms built from one seeded layout so they match:
+
+- **`town-view.png`**: a 512 x 256 picture, the bazaar's companion. One irregular piece of ground on an earth base, a row of houses with the chapel and its bell tower in the middle, a cobbled street widening to a square with a well, the market (the game's own low structures), trees, lamps, bunting, benches, flowers, chimney smoke and townsfolk.
+- **`town.json`**: the same town as data, to build it live in the game: the ground cells and surfaces, the buildings as the game's own building definitions (and as kit pieces, chimneys included), every piece and tree, the chimney tops and a walking route for each townsperson.
+
+The pieces the game did not have are new sheets in the low structures' format (`town-pieces.json`): `town-well`, `town-lamp` (flickering), `town-bench-x` and `-y`, `town-signpost`, `town-barrels`, `town-flowers-a` and `-b`, `town-bunting-x` and `-y` (swaying) and `town-smoke` (8 frames, for the chimneys). The folder's README says how to make the town live in the game. They are also groups in `tools/sets.py` (`town-blockers`, `town-cover`, `town-flowers`), used by the market town set.
+
 ## Ability animations
 
 Forty-six animations for the abilities (bursts, rings, pop-up and status icons, vanish and appear, ground loops), in the **Abilities** category, ids `burst-*`, `ring-*`, `icon-*`, `vanish-*`, `appear-*`, `surface-*`,

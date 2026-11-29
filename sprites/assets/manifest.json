@@ -18607,6 +18607,222 @@
    "frames": 1
   },
   {
+   "id": "town-well",
+   "label": "Well",
+   "category": "Town",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 43,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 33
+   },
+   "file": "town/town-well.png",
+   "frames": 1
+  },
+  {
+   "id": "town-lamp",
+   "label": "Street lamp (flickering)",
+   "category": "Town",
+   "kind": "animation",
+   "place": "ground",
+   "w": 44,
+   "h": 44,
+   "cols": 4,
+   "rows": 1,
+   "fps": 6,
+   "anchor": {
+    "x": 22,
+    "y": 34
+   },
+   "file": "town/town-lamp.png",
+   "frames": 4
+  },
+  {
+   "id": "town-bench-x",
+   "label": "Bench along x",
+   "category": "Town",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 36,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 26
+   },
+   "file": "town/town-bench-x.png",
+   "frames": 1
+  },
+  {
+   "id": "town-bench-y",
+   "label": "Bench along y",
+   "category": "Town",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 36,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 26
+   },
+   "file": "town/town-bench-y.png",
+   "frames": 1
+  },
+  {
+   "id": "town-signpost",
+   "label": "Signpost",
+   "category": "Town",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 43,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 33
+   },
+   "file": "town/town-signpost.png",
+   "frames": 1
+  },
+  {
+   "id": "town-barrels",
+   "label": "Barrels",
+   "category": "Town",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 38,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 28
+   },
+   "file": "town/town-barrels.png",
+   "frames": 1
+  },
+  {
+   "id": "town-flowers-a",
+   "label": "Flower bed (pink and yellow)",
+   "category": "Town",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 27,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 17
+   },
+   "file": "town/town-flowers-a.png",
+   "frames": 1
+  },
+  {
+   "id": "town-flowers-b",
+   "label": "Flower bed (red and yellow)",
+   "category": "Town",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 27,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 17
+   },
+   "file": "town/town-flowers-b.png",
+   "frames": 1
+  },
+  {
+   "id": "town-bunting-x",
+   "label": "Bunting on poles along x (swaying)",
+   "category": "Town",
+   "kind": "animation",
+   "place": "ground",
+   "w": 60,
+   "h": 57,
+   "cols": 4,
+   "rows": 1,
+   "fps": 4,
+   "anchor": {
+    "x": 30,
+    "y": 43
+   },
+   "file": "town/town-bunting-x.png",
+   "frames": 4
+  },
+  {
+   "id": "town-bunting-y",
+   "label": "Bunting on poles along y (swaying)",
+   "category": "Town",
+   "kind": "animation",
+   "place": "ground",
+   "w": 60,
+   "h": 57,
+   "cols": 4,
+   "rows": 1,
+   "fps": 4,
+   "anchor": {
+    "x": 30,
+    "y": 43
+   },
+   "file": "town/town-bunting-y.png",
+   "frames": 4
+  },
+  {
+   "id": "town-smoke",
+   "label": "Chimney smoke",
+   "category": "Town",
+   "kind": "animation",
+   "place": "none",
+   "w": 16,
+   "h": 40,
+   "cols": 8,
+   "rows": 1,
+   "fps": 6,
+   "anchor": {
+    "x": 8,
+    "y": 39
+   },
+   "file": "town/town-smoke.png",
+   "frames": 8
+  },
+  {
+   "id": "town-view",
+   "label": "The Town (the picture shown when the party visits it)",
+   "category": "Town",
+   "kind": "still",
+   "place": "none",
+   "w": 512,
+   "h": 256,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 256,
+    "y": 128
+   },
+   "file": "town/town-view.png",
+   "frames": 1
+  },
+  {
    "id": "bazaar-shop",
    "label": "Bazaar - the inside of a shop, floating (one image)",
    "category": "Buildings",

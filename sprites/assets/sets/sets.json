@@ -587,6 +587,46 @@
    ],
    "twin": "low-stalls-corrupted"
   },
+  "town-blockers": {
+   "label": "Town street furniture",
+   "role": "blocker",
+   "fits": "plain",
+   "style": "timber",
+   "note": "The Town's well, street lamps (4-frame flicker), signpost and bunting on poles (4-frame sway; the poles block, the cells between them do not).",
+   "ids": [
+    "town-bunting-x",
+    "town-bunting-y",
+    "town-lamp",
+    "town-signpost",
+    "town-well"
+   ],
+   "twin": null
+  },
+  "town-cover": {
+   "label": "Benches and barrels",
+   "role": "cover",
+   "fits": "plain",
+   "style": "timber",
+   "note": "Benches give half cover, barrels full.",
+   "ids": [
+    "town-barrels",
+    "town-bench-x",
+    "town-bench-y"
+   ],
+   "twin": null
+  },
+  "town-flowers": {
+   "label": "Flower beds",
+   "role": "decor",
+   "fits": "plain",
+   "style": "natural",
+   "note": "Flat beds of flowers on the grass; walk over them.",
+   "ids": [
+    "town-flowers-a",
+    "town-flowers-b"
+   ],
+   "twin": null
+  },
   "low-carts": {
    "label": "Carts and wagons",
    "role": "platform",
@@ -2008,7 +2048,7 @@
    "label": "Market town",
    "ground": "plain",
    "time": "day",
-   "blurb": "A town square: stalls and carts, haybales and crate piles to climb, fences and crates, barrels and barricades you can break, a few trees, and the buildings kit.",
+   "blurb": "A town square: stalls and carts, haybales and crate piles to climb, fences and crates, barrels and barricades you can break, a well, street lamps, benches and flower beds, a few trees, and the buildings kit.",
    "lake": 0,
    "level": "flush",
    "bridge": null,
@@ -2052,6 +2092,14 @@
      {
       "group": "destructibles-small",
       "weight": 3
+     },
+     {
+      "group": "town-cover",
+      "weight": 2
+     },
+     {
+      "group": "town-flowers",
+      "weight": 2
      }
     ]
    },
@@ -2077,6 +2125,10 @@
      {
       "group": "destructibles-long",
       "weight": 1
+     },
+     {
+      "group": "town-blockers",
+      "weight": 2
      }
     ]
    },

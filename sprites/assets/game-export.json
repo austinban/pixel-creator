@@ -183,6 +183,11 @@
    "to": "assets/sprites/water"
   },
   {
+   "from": "sprites/assets/town",
+   "pattern": "town-*.png",
+   "to": "assets/sprites/town"
+  },
+  {
    "from": "sprites/assets/buttons",
    "pattern": "ui-button-*.png",
    "to": "assets/sprites/ui/buttons"
@@ -223,6 +228,14 @@
   {
    "from": "sprites/assets/trees/trees.json",
    "to": "assets/sprites/trees/trees.json"
+  },
+  {
+   "from": "sprites/assets/town/town.json",
+   "to": "assets/sprites/town/town.json"
+  },
+  {
+   "from": "sprites/assets/town/town-pieces.json",
+   "to": "assets/sprites/town/town-pieces.json"
   },
   {
    "from": "sprites/assets/rocks/rocks.json",

@@ -1,0 +1,217 @@
+{
+ "about": "The new town pieces in this folder: cell, frames (side by side), fps, anchor (the middle of the footprint on the ground; town-smoke: the chimney top) and what each is to a unit. See README.md.",
+ "pieces": {
+  "town-well": {
+   "label": "Well",
+   "file": "town-well.png",
+   "cell": [
+    44,
+    43
+   ],
+   "frames": 1,
+   "fps": 0,
+   "anchor": [
+    22,
+    33
+   ],
+   "footprint": [
+    1,
+    1
+   ],
+   "blocks": true
+  },
+  "town-lamp": {
+   "label": "Street lamp (flickering)",
+   "file": "town-lamp.png",
+   "cell": [
+    44,
+    44
+   ],
+   "frames": 4,
+   "fps": 6,
+   "anchor": [
+    22,
+    34
+   ],
+   "footprint": [
+    1,
+    1
+   ],
+   "blocks": true,
+   "light": true
+  },
+  "town-bench-x": {
+   "label": "Bench along x",
+   "file": "town-bench-x.png",
+   "cell": [
+    44,
+    36
+   ],
+   "frames": 1,
+   "fps": 0,
+   "anchor": [
+    22,
+    26
+   ],
+   "footprint": [
+    1,
+    1
+   ],
+   "blocks": false,
+   "cover_levels": 0.5
+  },
+  "town-bench-y": {
+   "label": "Bench along y",
+   "file": "town-bench-y.png",
+   "cell": [
+    44,
+    36
+   ],
+   "frames": 1,
+   "fps": 0,
+   "anchor": [
+    22,
+    26
+   ],
+   "footprint": [
+    1,
+    1
+   ],
+   "blocks": false,
+   "cover_levels": 0.5
+  },
+  "town-signpost": {
+   "label": "Signpost",
+   "file": "town-signpost.png",
+   "cell": [
+    44,
+    43
+   ],
+   "frames": 1,
+   "fps": 0,
+   "anchor": [
+    22,
+    33
+   ],
+   "footprint": [
+    1,
+    1
+   ],
+   "blocks": true
+  },
+  "town-barrels": {
+   "label": "Barrels",
+   "file": "town-barrels.png",
+   "cell": [
+    44,
+    38
+   ],
+   "frames": 1,
+   "fps": 0,
+   "anchor": [
+    22,
+    28
+   ],
+   "footprint": [
+    1,
+    1
+   ],
+   "blocks": true,
+   "cover_levels": 1.0
+  },
+  "town-flowers-a": {
+   "label": "Flower bed (pink and yellow)",
+   "file": "town-flowers-a.png",
+   "cell": [
+    44,
+    27
+   ],
+   "frames": 1,
+   "fps": 0,
+   "anchor": [
+    22,
+    17
+   ],
+   "footprint": [
+    1,
+    1
+   ],
+   "walkable": true,
+   "flat": true
+  },
+  "town-flowers-b": {
+   "label": "Flower bed (red and yellow)",
+   "file": "town-flowers-b.png",
+   "cell": [
+    44,
+    27
+   ],
+   "frames": 1,
+   "fps": 0,
+   "anchor": [
+    22,
+    17
+   ],
+   "footprint": [
+    1,
+    1
+   ],
+   "walkable": true,
+   "flat": true
+  },
+  "town-bunting-x": {
+   "label": "Bunting on poles along x (swaying)",
+   "file": "town-bunting-x.png",
+   "cell": [
+    60,
+    57
+   ],
+   "frames": 4,
+   "fps": 4,
+   "anchor": [
+    30,
+    43
+   ],
+   "footprint": [
+    2,
+    1
+   ],
+   "blocks": false
+  },
+  "town-bunting-y": {
+   "label": "Bunting on poles along y (swaying)",
+   "file": "town-bunting-y.png",
+   "cell": [
+    60,
+    57
+   ],
+   "frames": 4,
+   "fps": 4,
+   "anchor": [
+    30,
+    43
+   ],
+   "footprint": [
+    1,
+    2
+   ],
+   "blocks": false
+  },
+  "town-smoke": {
+   "label": "Chimney smoke",
+   "file": "town-smoke.png",
+   "cell": [
+    16,
+    40
+   ],
+   "frames": 8,
+   "fps": 6,
+   "anchor": [
+    8,
+    39
+   ],
+   "footprint": null,
+   "decoration": true
+  }
+ }
+}
