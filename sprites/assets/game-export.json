@@ -206,6 +206,11 @@
    "from": "sprites/assets/ui-controls",
    "pattern": "ui-*.png",
    "to": "assets/sprites/ui/controls"
+  },
+  {
+   "from": "sprites/assets/ui-kit",
+   "pattern": "*.png",
+   "to": "assets/sprites/ui/kit"
   }
  ],
  "raw_files": [
@@ -252,6 +257,10 @@
   {
    "from": "sprites/assets/panel/panel.json",
    "to": "assets/sprites/ui/panel/panel.json"
+  },
+  {
+   "from": "sprites/assets/ui-kit/ui-kit.json",
+   "to": "assets/sprites/ui/kit/ui-kit.json"
   },
   {
    "from": "sprites/assets/buildings/buildings.json",

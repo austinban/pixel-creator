@@ -73,6 +73,7 @@ UNITS = [
     Unit('item-icons', 'make_item_icons3d', depends=('make_item_icons',)),
     Unit('hud-icons', 'make_hud_icons'),
     Unit('ui-controls', 'make_ui_controls'),
+    Unit('ui-kit', 'make_ui_kit'),
     Unit('blood-pool', 'make_blood_pool'),
     Unit('body-explosion', 'make_body_explosion'),
     Unit('all-tree', 'make_all_tree'),

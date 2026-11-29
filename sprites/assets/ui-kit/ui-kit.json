@@ -1,0 +1,355 @@
+{
+ "about": "The character screen UI kit (tools/make_ui_kit.py). A nine_slice entry is one texture per state with fixed margins (left, top, right, bottom): corners fixed, edges and middle tiled, so set the NinePatchRect axis stretch to Tile. `slab` is the depth under a button (part of the bottom margin); `above` is the rows over the Hire button for its mushrooms (part of the top margin), so lay the button out from its body, not its texture top. See README.md.",
+ "pictures": {
+  "ui9-button-default": {
+   "label": "Nine-slice button, default",
+   "file": "ui9-button-default.png",
+   "size": [
+    144,
+    48
+   ],
+   "nine_slice": {
+    "margins": {
+     "left": 40,
+     "top": 22,
+     "right": 40,
+     "bottom": 22
+    },
+    "slab": 4,
+    "axis_stretch": "tile",
+    "repeat": 64
+   }
+  },
+  "ui9-button-hover": {
+   "label": "Nine-slice button, hover",
+   "file": "ui9-button-hover.png",
+   "size": [
+    144,
+    48
+   ],
+   "nine_slice": {
+    "margins": {
+     "left": 40,
+     "top": 22,
+     "right": 40,
+     "bottom": 22
+    },
+    "slab": 4,
+    "axis_stretch": "tile",
+    "repeat": 64
+   }
+  },
+  "ui9-button-pressed": {
+   "label": "Nine-slice button, pressed",
+   "file": "ui9-button-pressed.png",
+   "size": [
+    144,
+    48
+   ],
+   "nine_slice": {
+    "margins": {
+     "left": 40,
+     "top": 22,
+     "right": 40,
+     "bottom": 22
+    },
+    "slab": 4,
+    "axis_stretch": "tile",
+    "repeat": 64
+   }
+  },
+  "ui9-button-disabled": {
+   "label": "Nine-slice button, disabled",
+   "file": "ui9-button-disabled.png",
+   "size": [
+    144,
+    48
+   ],
+   "nine_slice": {
+    "margins": {
+     "left": 40,
+     "top": 22,
+     "right": 40,
+     "bottom": 22
+    },
+    "slab": 4,
+    "axis_stretch": "tile",
+    "repeat": 64
+   }
+  },
+  "ui9-hire-default": {
+   "label": "Nine-slice Hire button (gold), default",
+   "file": "ui9-hire-default.png",
+   "size": [
+    144,
+    62
+   ],
+   "nine_slice": {
+    "margins": {
+     "left": 40,
+     "top": 36,
+     "right": 40,
+     "bottom": 22
+    },
+    "slab": 4,
+    "above": 14,
+    "axis_stretch": "tile",
+    "repeat": 64
+   }
+  },
+  "ui9-hire-hover": {
+   "label": "Nine-slice Hire button (gold), hover",
+   "file": "ui9-hire-hover.png",
+   "size": [
+    144,
+    62
+   ],
+   "nine_slice": {
+    "margins": {
+     "left": 40,
+     "top": 36,
+     "right": 40,
+     "bottom": 22
+    },
+    "slab": 4,
+    "above": 14,
+    "axis_stretch": "tile",
+    "repeat": 64
+   }
+  },
+  "ui9-hire-pressed": {
+   "label": "Nine-slice Hire button (gold), pressed",
+   "file": "ui9-hire-pressed.png",
+   "size": [
+    144,
+    62
+   ],
+   "nine_slice": {
+    "margins": {
+     "left": 40,
+     "top": 36,
+     "right": 40,
+     "bottom": 22
+    },
+    "slab": 4,
+    "above": 14,
+    "axis_stretch": "tile",
+    "repeat": 64
+   }
+  },
+  "ui9-hire-disabled": {
+   "label": "Nine-slice Hire button (gold), disabled",
+   "file": "ui9-hire-disabled.png",
+   "size": [
+    144,
+    62
+   ],
+   "nine_slice": {
+    "margins": {
+     "left": 40,
+     "top": 36,
+     "right": 40,
+     "bottom": 22
+    },
+    "slab": 4,
+    "above": 14,
+    "axis_stretch": "tile",
+    "repeat": 64
+   }
+  },
+  "ui9-portrait": {
+   "label": "Nine-slice portrait frame",
+   "file": "ui9-portrait.png",
+   "size": [
+    144,
+    144
+   ],
+   "nine_slice": {
+    "margins": {
+     "left": 40,
+     "top": 40,
+     "right": 40,
+     "bottom": 40
+    },
+    "axis_stretch": "tile",
+    "repeat": 64
+   }
+  },
+  "icon-stat-str": {
+   "label": "Stat: Strength (a war hammer on red), on its square",
+   "file": "icon-stat-str.png",
+   "size": [
+    24,
+    24
+   ]
+  },
+  "icon-stat-dex": {
+   "label": "Stat: Dexterity (a feather on teal), on its square",
+   "file": "icon-stat-dex.png",
+   "size": [
+    24,
+    24
+   ]
+  },
+  "icon-stat-def": {
+   "label": "Stat: Defence (a shield on indigo), on its square",
+   "file": "icon-stat-def.png",
+   "size": [
+    24,
+    24
+   ]
+  },
+  "icon-stat-spi": {
+   "label": "Stat: Spirit (a star on grape), on its square",
+   "file": "icon-stat-spi.png",
+   "size": [
+    24,
+    24
+   ]
+  },
+  "icon-stat-dev": {
+   "label": "Stat: Devotion (a candle on abyss teal), on its square",
+   "file": "icon-stat-dev.png",
+   "size": [
+    24,
+    24
+   ]
+  },
+  "icon-stat-spd": {
+   "label": "Stat: Speed (a lightning bolt on magenta), on its square",
+   "file": "icon-stat-spd.png",
+   "size": [
+    24,
+    24
+   ]
+  },
+  "ui-carousel-left-default": {
+   "label": "Carousel arrow left, default",
+   "file": "ui-carousel-left-default.png",
+   "size": [
+    36,
+    36
+   ]
+  },
+  "ui-carousel-left-hover": {
+   "label": "Carousel arrow left, hover",
+   "file": "ui-carousel-left-hover.png",
+   "size": [
+    36,
+    36
+   ]
+  },
+  "ui-carousel-left-pressed": {
+   "label": "Carousel arrow left, pressed",
+   "file": "ui-carousel-left-pressed.png",
+   "size": [
+    36,
+    36
+   ]
+  },
+  "ui-carousel-left-disabled": {
+   "label": "Carousel arrow left, disabled",
+   "file": "ui-carousel-left-disabled.png",
+   "size": [
+    36,
+    36
+   ]
+  },
+  "ui-carousel-right-default": {
+   "label": "Carousel arrow right, default",
+   "file": "ui-carousel-right-default.png",
+   "size": [
+    36,
+    36
+   ]
+  },
+  "ui-carousel-right-hover": {
+   "label": "Carousel arrow right, hover",
+   "file": "ui-carousel-right-hover.png",
+   "size": [
+    36,
+    36
+   ]
+  },
+  "ui-carousel-right-pressed": {
+   "label": "Carousel arrow right, pressed",
+   "file": "ui-carousel-right-pressed.png",
+   "size": [
+    36,
+    36
+   ]
+  },
+  "ui-carousel-right-disabled": {
+   "label": "Carousel arrow right, disabled",
+   "file": "ui-carousel-right-disabled.png",
+   "size": [
+    36,
+    36
+   ]
+  },
+  "ui-dot-page-on": {
+   "label": "Page dot, this page",
+   "file": "ui-dot-page-on.png",
+   "size": [
+    12,
+    12
+   ]
+  },
+  "ui-dot-page-off": {
+   "label": "Page dot, another page",
+   "file": "ui-dot-page-off.png",
+   "size": [
+    12,
+    12
+   ]
+  },
+  "ui-chevron-left-default": {
+   "label": "Chevron left, default",
+   "file": "ui-chevron-left-default.png",
+   "size": [
+    10,
+    16
+   ]
+  },
+  "ui-chevron-left-hover": {
+   "label": "Chevron left, hover",
+   "file": "ui-chevron-left-hover.png",
+   "size": [
+    10,
+    16
+   ]
+  },
+  "ui-chevron-left-disabled": {
+   "label": "Chevron left, disabled",
+   "file": "ui-chevron-left-disabled.png",
+   "size": [
+    10,
+    16
+   ]
+  },
+  "ui-chevron-right-default": {
+   "label": "Chevron right, default",
+   "file": "ui-chevron-right-default.png",
+   "size": [
+    10,
+    16
+   ]
+  },
+  "ui-chevron-right-hover": {
+   "label": "Chevron right, hover",
+   "file": "ui-chevron-right-hover.png",
+   "size": [
+    10,
+    16
+   ]
+  },
+  "ui-chevron-right-disabled": {
+   "label": "Chevron right, disabled",
+   "file": "ui-chevron-right-disabled.png",
+   "size": [
+    10,
+    16
+   ]
+  }
+ }
+}
