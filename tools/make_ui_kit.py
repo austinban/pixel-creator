@@ -551,6 +551,151 @@ def chevron(direction, state):
     return rows_of(outline(g))
 
 
+# --- the shop's pieces (see tools/mock_shop.py for the screen) ------------------------------------------------
+CARD_M = 16
+CARD = {
+    'normal': dict(frame='lkw', fill='x', top='w'),
+    'hover': dict(frame='rqp', fill='w', top='l'),
+    'selected': dict(frame='tdb', fill='w', top='k'),
+    'dimmed': dict(frame='kww', fill='O', top='x'),
+}
+
+
+def card_texture(state):
+    """An item card: a dark ink fill in a thin bevel (steel, brighter on hover, gold when chosen, dull when dimmed), lit along its top, margins 16, edges repeating every 64."""
+    s = CARD[state]
+    W, H = 2 * CARD_M + TILE, 2 * CARD_M + 16
+    g = [['.'] * W for _ in range(H)]
+    for y in range(H):
+        for x in range(W):
+            d, n = round_rect(x, y, 0, 0, W, H, 4)
+            if d < 0:
+                continue
+            k = int(d)
+            f = facing(n)
+            if k == 0 or k == 3:
+                g[y][x] = 'O'
+            elif k in (1, 2):
+                g[y][x] = s['frame'][0 if f > 0.3 else 1 if f > -0.3 else 2] if k == 1 else s['frame'][1 if f > 0.3 else 2]
+            else:
+                g[y][x] = s['top'] if (n[1] < -0.5 and k == 4) else s['fill']
+    if state == 'selected':                                                  # a gold tab on the left edge, so the chosen card reads at a glance
+        for y in range(5, H - 5):
+            for x in (1, 2):
+                g[y][x] = 'd' if x == 1 else 'b'
+    return rows_of(g)
+
+
+def icon_frame():
+    g = [['.'] * 40 for _ in range(40)]
+    for y in range(40):
+        for x in range(40):
+            d, n = round_rect(x, y, 0, 0, 40, 40, 4)
+            if d < 0:
+                continue
+            k, f = int(d), facing(n)
+            g[y][x] = 'O' if k in (0, 3) else ('q' if f > 0.3 else 'p' if f > -0.3 else 'l') if k == 1 else ('p' if f > 0.3 else 'l' if f > -0.3 else 'k') if k == 2 \
+                else ('k' if (n[1] < -0.5 and k == 4) else 'w')
+    return rows_of(g)
+
+
+def sale_ribbon():
+    """A red pennant, 34 x 13, notched on its left: the game writes SALE on it."""
+    W, H = 34, 13
+    g = [['.'] * W for _ in range(H)]
+    for y in range(1, H - 1):
+        for x in range(1, W - 1):
+            notch = abs(y - H // 2) < (5 - x) if x < 5 else False
+            if not notch:
+                g[y][x] = 'E' if y < 4 else 'F' if y < H - 3 else 'G'
+    return rows_of(outline(g))
+
+
+def chip_texture():
+    """A small pill, 14 high, margins 6, for a stat or an ability: a dark fill in a thin steel line."""
+    W, H = 12 + 16, 14
+    g = [['.'] * W for _ in range(H)]
+    for y in range(H):
+        for x in range(W):
+            d, n = round_rect(x, y, 0, 0, W, H, 6)
+            if d < 0:
+                continue
+            k = int(d)
+            g[y][x] = 'O' if k == 0 else ('p' if n[1] < 0 else 'l') if k == 1 else ('w' if n[1] < -0.5 and k == 2 else 'k')
+    return rows_of(g)
+
+
+def arrow(up):
+    """A small arrow for a comparison: up in green (better), down in red (worse), 7 x 6."""
+    g = [['.'] * 7 for _ in range(6)]
+    for y in range(6):
+        half = y if up else 5 - y
+        for x in range(3 - min(3, half), 4 + min(3, half)):
+            g[y][x] = ('z' if up else 'E') if x < 3 else ('A' if up else 'F')
+    return rows_of(g)
+
+
+def lock():
+    g = [list(r) for r in (
+        '..OOOOO..',
+        '.OpOOOpO.',
+        '.Op...pO.',
+        '.Op...pO.',
+        'OOOOOOOOO',
+        'OddddddbO',
+        'OdbbObbbO',
+        'OdbbObbaO',
+        'ObbbbbbaO',
+        'OOOOOOOOO',
+    )]
+    return rows_of(g)
+
+
+def price_texture(affordable=True):
+    """A small gold pill, 18 high, margins 8, for a card's price (red-rimmed when the party cannot afford it)."""
+    W, H = 16 + 16, 18
+    g = [['.'] * W for _ in range(H)]
+    rim = 'tdba' if affordable else 'cEFG'
+    for y in range(H):
+        for x in range(W):
+            d, n = round_rect(x, y, 0, 0, W, H, 7)
+            if d < 0:
+                continue
+            k, f = int(d), facing(n)
+            g[y][x] = 'O' if k in (0, 3) else rim[0 if f > 0.3 else 1 if f > -0.3 else 2] if k in (1, 2) else ('x' if affordable else 'O')
+    return rows_of(g)
+
+
+def scrollbar(h, thumb_y, thumb_h):
+    """A track `h` tall with a thumb on it (for a preview); the kit ships the two as nine-slices, scroll_track() and scroll_thumb()."""
+    g = [list(r) for r in scroll_track(h)]
+    for y, r in enumerate(scroll_thumb(thumb_h)):
+        for x, c in enumerate(r):
+            if c != '.':
+                g[thumb_y + y][x + 1] = c
+    return rows_of(g)
+
+
+def scroll_track(h=24):
+    g = [['.'] * 8 for _ in range(h)]
+    for y in range(h):
+        for x in range(8):
+            d, n = round_rect(x, y, 0, 0, 8, h, 3)
+            if d >= 0:
+                g[y][x] = 'O' if int(d) == 0 else 'x'
+    return rows_of(g)
+
+
+def scroll_thumb(h=16):
+    g = [['.'] * 6 for _ in range(h)]
+    for y in range(h):
+        for x in range(6):
+            d, n = round_rect(x, y, 0, 0, 6, h, 2)
+            if d >= 0:
+                g[y][x] = 'O' if int(d) == 0 else ('q' if n[0] < 0 else 'p') if int(d) == 1 else 'p'
+    return rows_of(g)
+
+
 # --- the assets ---------------------------------------------------------------------------------------
 STATES = ['default', 'hover', 'pressed', 'disabled']
 NINE = {
@@ -579,6 +724,19 @@ def pictures():
     for d in ('left', 'right'):
         for st in ('default', 'hover', 'disabled'):
             out.append((f'ui-chevron-{d}-{st}', f'Chevron {d}, {st}', chevron(d, st), {}))
+    # the shop's pieces
+    for st in CARD:
+        out.append((f'ui9-card-{st}', f'Nine-slice item card, {st}', card_texture(st), {'nine': dict(margins=dict(left=CARD_M, top=CARD_M, right=CARD_M, bottom=CARD_M))}))
+    out.append(('ui-icon-frame', 'Item icon frame, 40 x 40 for a 32 x 32 icon', icon_frame(), {}))
+    out.append(('ui-sale-ribbon', 'Sale ribbon (the game writes SALE on it)', sale_ribbon(), {}))
+    out.append(('ui9-chip', 'Nine-slice chip, for a stat or an ability taught', chip_texture(), {'nine': dict(margins=dict(left=6, top=6, right=6, bottom=6), repeat=16)}))
+    out.append(('ui-arrow-up', 'Comparison arrow, better (green)', arrow(True), {}))
+    out.append(('ui-arrow-down', 'Comparison arrow, worse (red)', arrow(False), {}))
+    out.append(('ui-lock', 'Lock, for an item the hero cannot use', lock(), {}))
+    out.append(('ui9-price', 'Nine-slice price tag (gold)', price_texture(True), {'nine': dict(margins=dict(left=8, top=8, right=8, bottom=8), repeat=16)}))
+    out.append(('ui9-price-dear', 'Nine-slice price tag, too dear (red rim)', price_texture(False), {'nine': dict(margins=dict(left=8, top=8, right=8, bottom=8), repeat=16)}))
+    out.append(('ui9-scroll-track', 'Nine-slice scrollbar track (stretches down)', scroll_track(), {'nine': dict(margins=dict(left=0, top=4, right=0, bottom=4), repeat=16)}))
+    out.append(('ui9-scroll-thumb', 'Nine-slice scrollbar thumb (stretches down)', scroll_thumb(), {'nine': dict(margins=dict(left=0, top=4, right=0, bottom=4), repeat=8)}))
     return out
 
 
@@ -815,7 +973,7 @@ def build_assets():
     for pid, label, rows, extra in pictures():
         w, h = len(rows[0]), len(rows)
         make = family(CATEGORY, w, h, (w // 2, h // 2), place='none', folder=FOLDER)
-        attrs = {'nine_slice': dict(extra['nine'], axis_stretch='tile', repeat=TILE)} if 'nine' in extra else {}
+        attrs = {'nine_slice': dict({'repeat': TILE, **extra['nine']}, axis_stretch='tile')} if 'nine' in extra else {}
         out.append(make(pid, label, 'still', [rows], **attrs))
     return out
 
@@ -825,7 +983,7 @@ def package_json():
     for pid, label, rows, extra in pictures():
         entry = {'label': label, 'file': f'{pid}.png', 'size': [len(rows[0]), len(rows)]}
         if 'nine' in extra:
-            entry['nine_slice'] = dict(extra['nine'], axis_stretch='tile', repeat=TILE)
+            entry['nine_slice'] = dict({'repeat': TILE, **extra['nine']}, axis_stretch='tile')
         info[pid] = entry
     return {'about': 'The character screen UI kit (tools/make_ui_kit.py). A nine_slice entry is one texture per state with fixed margins (left, top, right, bottom): corners fixed, '
                      'edges and middle tiled, so set the NinePatchRect axis stretch to Tile. `slab` is the depth under a button (part of the bottom margin); `above` is the rows over the '
@@ -880,6 +1038,21 @@ a shield on indigo, a star on grape, a candle on abyss teal, a lightning bolt on
 - `ui-carousel-left-STATE`, `ui-carousel-right-STATE` (default, hover, pressed, disabled): 36 x 36, the square icon button with a chevron, to step through the recruits.
 - `ui-chevron-left-STATE`, `ui-chevron-right-STATE` (default, hover, disabled): 10 x 16, to page the abilities.
 - `ui-dot-page-on`, `ui-dot-page-off`: 12 x 12 page dots, gold for this page, hollow for the others. No "page 1 of 3" text: the dots say it.
+
+## The shop
+
+The Bazaar's shop screen (`python3 tools/mock_shop.py previews/shop-mock.png` draws it):
+
+| Files | Size | Use |
+|---|---|---|
+| `ui9-card-normal`, `-hover`, `-selected`, `-dimmed` | 96 x 48, margins 16 | an item in the stock list: `selected` has a gold rim and a tab on its left, `dimmed` is an item the chosen hero cannot use |
+| `ui-icon-frame` | 40 x 40 | the square an item's 32 x 32 icon sits in (on a card, at 2x in the detail panel) |
+| `ui-sale-ribbon` | 34 x 13 | over a price tag when the item is on sale; the game writes SALE on it, and the old price struck through beside the tag |
+| `ui9-chip` | 28 x 14, margins 6, repeat 16 | a stat on a card (with the stat icon's middle at its left), an ability an item teaches |
+| `ui-arrow-up`, `ui-arrow-down` | 7 x 6 | beside a stat in the detail panel: better (green) or worse (red) than what the chosen hero has |
+| `ui-lock` | 9 x 10 | on the icon of an item the chosen hero cannot use |
+| `ui9-price`, `ui9-price-dear` | 32 x 18, margins 8, repeat 16 | a card's price; `-dear` (a red rim, the number in red) when the party cannot afford it |
+| `ui9-scroll-track`, `ui9-scroll-thumb` | 8 x 24 and 6 x 16, margins 4 top and bottom | the list's scrollbar; both stretch down |
 
 Spirit, movement and action on this screen are the game's own point dots (`ui-dot-yellow`, `ui-movement-dot`, `ui-dot-red`), a row each, labelled SPI, MOV and ACT.
 """

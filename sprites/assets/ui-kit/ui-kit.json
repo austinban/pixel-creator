@@ -9,6 +9,7 @@
     48
    ],
    "nine_slice": {
+    "repeat": 64,
     "margins": {
      "left": 40,
      "top": 22,
@@ -16,8 +17,7 @@
      "bottom": 22
     },
     "slab": 4,
-    "axis_stretch": "tile",
-    "repeat": 64
+    "axis_stretch": "tile"
    }
   },
   "ui9-button-hover": {
@@ -28,6 +28,7 @@
     48
    ],
    "nine_slice": {
+    "repeat": 64,
     "margins": {
      "left": 40,
      "top": 22,
@@ -35,8 +36,7 @@
      "bottom": 22
     },
     "slab": 4,
-    "axis_stretch": "tile",
-    "repeat": 64
+    "axis_stretch": "tile"
    }
   },
   "ui9-button-pressed": {
@@ -47,6 +47,7 @@
     48
    ],
    "nine_slice": {
+    "repeat": 64,
     "margins": {
      "left": 40,
      "top": 22,
@@ -54,8 +55,7 @@
      "bottom": 22
     },
     "slab": 4,
-    "axis_stretch": "tile",
-    "repeat": 64
+    "axis_stretch": "tile"
    }
   },
   "ui9-button-disabled": {
@@ -66,6 +66,7 @@
     48
    ],
    "nine_slice": {
+    "repeat": 64,
     "margins": {
      "left": 40,
      "top": 22,
@@ -73,8 +74,7 @@
      "bottom": 22
     },
     "slab": 4,
-    "axis_stretch": "tile",
-    "repeat": 64
+    "axis_stretch": "tile"
    }
   },
   "ui9-hire-default": {
@@ -85,6 +85,7 @@
     62
    ],
    "nine_slice": {
+    "repeat": 64,
     "margins": {
      "left": 40,
      "top": 36,
@@ -93,8 +94,7 @@
     },
     "slab": 4,
     "above": 14,
-    "axis_stretch": "tile",
-    "repeat": 64
+    "axis_stretch": "tile"
    }
   },
   "ui9-hire-hover": {
@@ -105,6 +105,7 @@
     62
    ],
    "nine_slice": {
+    "repeat": 64,
     "margins": {
      "left": 40,
      "top": 36,
@@ -113,8 +114,7 @@
     },
     "slab": 4,
     "above": 14,
-    "axis_stretch": "tile",
-    "repeat": 64
+    "axis_stretch": "tile"
    }
   },
   "ui9-hire-pressed": {
@@ -125,6 +125,7 @@
     62
    ],
    "nine_slice": {
+    "repeat": 64,
     "margins": {
      "left": 40,
      "top": 36,
@@ -133,8 +134,7 @@
     },
     "slab": 4,
     "above": 14,
-    "axis_stretch": "tile",
-    "repeat": 64
+    "axis_stretch": "tile"
    }
   },
   "ui9-hire-disabled": {
@@ -145,6 +145,7 @@
     62
    ],
    "nine_slice": {
+    "repeat": 64,
     "margins": {
      "left": 40,
      "top": 36,
@@ -153,8 +154,7 @@
     },
     "slab": 4,
     "above": 14,
-    "axis_stretch": "tile",
-    "repeat": 64
+    "axis_stretch": "tile"
    }
   },
   "ui9-portrait": {
@@ -165,14 +165,14 @@
     144
    ],
    "nine_slice": {
+    "repeat": 64,
     "margins": {
      "left": 40,
      "top": 40,
      "right": 40,
      "bottom": 40
     },
-    "axis_stretch": "tile",
-    "repeat": 64
+    "axis_stretch": "tile"
    }
   },
   "icon-stat-str": {
@@ -350,6 +350,208 @@
     10,
     16
    ]
+  },
+  "ui9-card-normal": {
+   "label": "Nine-slice item card, normal",
+   "file": "ui9-card-normal.png",
+   "size": [
+    96,
+    48
+   ],
+   "nine_slice": {
+    "repeat": 64,
+    "margins": {
+     "left": 16,
+     "top": 16,
+     "right": 16,
+     "bottom": 16
+    },
+    "axis_stretch": "tile"
+   }
+  },
+  "ui9-card-hover": {
+   "label": "Nine-slice item card, hover",
+   "file": "ui9-card-hover.png",
+   "size": [
+    96,
+    48
+   ],
+   "nine_slice": {
+    "repeat": 64,
+    "margins": {
+     "left": 16,
+     "top": 16,
+     "right": 16,
+     "bottom": 16
+    },
+    "axis_stretch": "tile"
+   }
+  },
+  "ui9-card-selected": {
+   "label": "Nine-slice item card, selected",
+   "file": "ui9-card-selected.png",
+   "size": [
+    96,
+    48
+   ],
+   "nine_slice": {
+    "repeat": 64,
+    "margins": {
+     "left": 16,
+     "top": 16,
+     "right": 16,
+     "bottom": 16
+    },
+    "axis_stretch": "tile"
+   }
+  },
+  "ui9-card-dimmed": {
+   "label": "Nine-slice item card, dimmed",
+   "file": "ui9-card-dimmed.png",
+   "size": [
+    96,
+    48
+   ],
+   "nine_slice": {
+    "repeat": 64,
+    "margins": {
+     "left": 16,
+     "top": 16,
+     "right": 16,
+     "bottom": 16
+    },
+    "axis_stretch": "tile"
+   }
+  },
+  "ui-icon-frame": {
+   "label": "Item icon frame, 40 x 40 for a 32 x 32 icon",
+   "file": "ui-icon-frame.png",
+   "size": [
+    40,
+    40
+   ]
+  },
+  "ui-sale-ribbon": {
+   "label": "Sale ribbon (the game writes SALE on it)",
+   "file": "ui-sale-ribbon.png",
+   "size": [
+    34,
+    13
+   ]
+  },
+  "ui9-chip": {
+   "label": "Nine-slice chip, for a stat or an ability taught",
+   "file": "ui9-chip.png",
+   "size": [
+    28,
+    14
+   ],
+   "nine_slice": {
+    "repeat": 16,
+    "margins": {
+     "left": 6,
+     "top": 6,
+     "right": 6,
+     "bottom": 6
+    },
+    "axis_stretch": "tile"
+   }
+  },
+  "ui-arrow-up": {
+   "label": "Comparison arrow, better (green)",
+   "file": "ui-arrow-up.png",
+   "size": [
+    7,
+    6
+   ]
+  },
+  "ui-arrow-down": {
+   "label": "Comparison arrow, worse (red)",
+   "file": "ui-arrow-down.png",
+   "size": [
+    7,
+    6
+   ]
+  },
+  "ui-lock": {
+   "label": "Lock, for an item the hero cannot use",
+   "file": "ui-lock.png",
+   "size": [
+    9,
+    10
+   ]
+  },
+  "ui9-price": {
+   "label": "Nine-slice price tag (gold)",
+   "file": "ui9-price.png",
+   "size": [
+    32,
+    18
+   ],
+   "nine_slice": {
+    "repeat": 16,
+    "margins": {
+     "left": 8,
+     "top": 8,
+     "right": 8,
+     "bottom": 8
+    },
+    "axis_stretch": "tile"
+   }
+  },
+  "ui9-price-dear": {
+   "label": "Nine-slice price tag, too dear (red rim)",
+   "file": "ui9-price-dear.png",
+   "size": [
+    32,
+    18
+   ],
+   "nine_slice": {
+    "repeat": 16,
+    "margins": {
+     "left": 8,
+     "top": 8,
+     "right": 8,
+     "bottom": 8
+    },
+    "axis_stretch": "tile"
+   }
+  },
+  "ui9-scroll-track": {
+   "label": "Nine-slice scrollbar track (stretches down)",
+   "file": "ui9-scroll-track.png",
+   "size": [
+    8,
+    24
+   ],
+   "nine_slice": {
+    "repeat": 16,
+    "margins": {
+     "left": 0,
+     "top": 4,
+     "right": 0,
+     "bottom": 4
+    },
+    "axis_stretch": "tile"
+   }
+  },
+  "ui9-scroll-thumb": {
+   "label": "Nine-slice scrollbar thumb (stretches down)",
+   "file": "ui9-scroll-thumb.png",
+   "size": [
+    6,
+    16
+   ],
+   "nine_slice": {
+    "repeat": 8,
+    "margins": {
+     "left": 0,
+     "top": 4,
+     "right": 0,
+     "bottom": 4
+    },
+    "axis_stretch": "tile"
+   }
   }
  }
 }

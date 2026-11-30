@@ -18977,6 +18977,258 @@
    "frames": 1
   },
   {
+   "id": "ui9-card-normal",
+   "label": "Nine-slice item card, normal",
+   "category": "UI",
+   "kind": "still",
+   "place": "none",
+   "w": 96,
+   "h": 48,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 48,
+    "y": 24
+   },
+   "file": "ui-kit/ui9-card-normal.png",
+   "frames": 1
+  },
+  {
+   "id": "ui9-card-hover",
+   "label": "Nine-slice item card, hover",
+   "category": "UI",
+   "kind": "still",
+   "place": "none",
+   "w": 96,
+   "h": 48,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 48,
+    "y": 24
+   },
+   "file": "ui-kit/ui9-card-hover.png",
+   "frames": 1
+  },
+  {
+   "id": "ui9-card-selected",
+   "label": "Nine-slice item card, selected",
+   "category": "UI",
+   "kind": "still",
+   "place": "none",
+   "w": 96,
+   "h": 48,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 48,
+    "y": 24
+   },
+   "file": "ui-kit/ui9-card-selected.png",
+   "frames": 1
+  },
+  {
+   "id": "ui9-card-dimmed",
+   "label": "Nine-slice item card, dimmed",
+   "category": "UI",
+   "kind": "still",
+   "place": "none",
+   "w": 96,
+   "h": 48,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 48,
+    "y": 24
+   },
+   "file": "ui-kit/ui9-card-dimmed.png",
+   "frames": 1
+  },
+  {
+   "id": "ui-icon-frame",
+   "label": "Item icon frame, 40 x 40 for a 32 x 32 icon",
+   "category": "UI",
+   "kind": "still",
+   "place": "none",
+   "w": 40,
+   "h": 40,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 20,
+    "y": 20
+   },
+   "file": "ui-kit/ui-icon-frame.png",
+   "frames": 1
+  },
+  {
+   "id": "ui-sale-ribbon",
+   "label": "Sale ribbon (the game writes SALE on it)",
+   "category": "UI",
+   "kind": "still",
+   "place": "none",
+   "w": 34,
+   "h": 13,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 17,
+    "y": 6
+   },
+   "file": "ui-kit/ui-sale-ribbon.png",
+   "frames": 1
+  },
+  {
+   "id": "ui9-chip",
+   "label": "Nine-slice chip, for a stat or an ability taught",
+   "category": "UI",
+   "kind": "still",
+   "place": "none",
+   "w": 28,
+   "h": 14,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 14,
+    "y": 7
+   },
+   "file": "ui-kit/ui9-chip.png",
+   "frames": 1
+  },
+  {
+   "id": "ui-arrow-up",
+   "label": "Comparison arrow, better (green)",
+   "category": "UI",
+   "kind": "still",
+   "place": "none",
+   "w": 7,
+   "h": 6,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 3,
+    "y": 3
+   },
+   "file": "ui-kit/ui-arrow-up.png",
+   "frames": 1
+  },
+  {
+   "id": "ui-arrow-down",
+   "label": "Comparison arrow, worse (red)",
+   "category": "UI",
+   "kind": "still",
+   "place": "none",
+   "w": 7,
+   "h": 6,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 3,
+    "y": 3
+   },
+   "file": "ui-kit/ui-arrow-down.png",
+   "frames": 1
+  },
+  {
+   "id": "ui-lock",
+   "label": "Lock, for an item the hero cannot use",
+   "category": "UI",
+   "kind": "still",
+   "place": "none",
+   "w": 9,
+   "h": 10,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 4,
+    "y": 5
+   },
+   "file": "ui-kit/ui-lock.png",
+   "frames": 1
+  },
+  {
+   "id": "ui9-price",
+   "label": "Nine-slice price tag (gold)",
+   "category": "UI",
+   "kind": "still",
+   "place": "none",
+   "w": 32,
+   "h": 18,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 16,
+    "y": 9
+   },
+   "file": "ui-kit/ui9-price.png",
+   "frames": 1
+  },
+  {
+   "id": "ui9-price-dear",
+   "label": "Nine-slice price tag, too dear (red rim)",
+   "category": "UI",
+   "kind": "still",
+   "place": "none",
+   "w": 32,
+   "h": 18,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 16,
+    "y": 9
+   },
+   "file": "ui-kit/ui9-price-dear.png",
+   "frames": 1
+  },
+  {
+   "id": "ui9-scroll-track",
+   "label": "Nine-slice scrollbar track (stretches down)",
+   "category": "UI",
+   "kind": "still",
+   "place": "none",
+   "w": 8,
+   "h": 24,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 4,
+    "y": 12
+   },
+   "file": "ui-kit/ui9-scroll-track.png",
+   "frames": 1
+  },
+  {
+   "id": "ui9-scroll-thumb",
+   "label": "Nine-slice scrollbar thumb (stretches down)",
+   "category": "UI",
+   "kind": "still",
+   "place": "none",
+   "w": 6,
+   "h": 16,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 3,
+    "y": 8
+   },
+   "file": "ui-kit/ui9-scroll-thumb.png",
+   "frames": 1
+  },
+  {
    "id": "ui-menu-party",
    "label": "Menu button: Party",
    "category": "UI",

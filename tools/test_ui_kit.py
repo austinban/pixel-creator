@@ -19,7 +19,9 @@ class UiKit(unittest.TestCase):
         want = {f'ui9-button-{s}' for s in STATES} | {f'ui9-hire-{s}' for s in STATES} | {'ui9-portrait'} \
             | {f'icon-stat-{s}' for s in ('str', 'dex', 'def', 'spi', 'dev', 'spd')} \
             | {f'ui-carousel-{d}-{s}' for d in ('left', 'right') for s in STATES} | {f'ui-chevron-{d}-{s}' for d in ('left', 'right') for s in ('default', 'hover', 'disabled')} \
-            | {'ui-dot-page-on', 'ui-dot-page-off'}
+            | {'ui-dot-page-on', 'ui-dot-page-off'} \
+            | {f'ui9-card-{s}' for s in ('normal', 'hover', 'selected', 'dimmed')} | {'ui-icon-frame', 'ui-sale-ribbon', 'ui9-chip', 'ui-arrow-up', 'ui-arrow-down', 'ui-lock',
+                                                                                       'ui9-price', 'ui9-price-dear', 'ui9-scroll-track', 'ui9-scroll-thumb'}
         self.assertEqual(set(self.a), want)
         for a in self.a.values():
             self.assertEqual((a['category'], a['place'], a['folder'], len(a['frames'])), ('UI', 'none', 'ui-kit', 1), a['id'])
@@ -59,6 +61,17 @@ class UiKit(unittest.TestCase):
             self.assertEqual((a['w'], a['h']), (24, 24), s)
             rows = a['frames'][0]
             self.assertTrue(all(c != '.' for r in rows[1:-1] for c in r[2:-2]), s)       # a filled square, not a loose glyph
+
+    def test_the_shop_pieces(self):
+        """The cards are nine-slices that differ by state; every nine-slice's texture is its margins plus at least one repeat."""
+        self.assertEqual(len({tuple(self.a[f'ui9-card-{s}']['frames'][0]) for s in ('normal', 'hover', 'selected', 'dimmed')}), 4)
+        for a in self.a.values():
+            n = a.get('nine_slice')
+            if n:
+                m = n['margins']
+                self.assertGreaterEqual(a['w'] - m['left'] - m['right'], 1, a['id'])
+                self.assertGreaterEqual(a['h'] - m['top'] - m['bottom'], 1, a['id'])
+        self.assertEqual((self.a['ui-icon-frame']['w'], self.a['ui-icon-frame']['h']), (40, 40))
 
     def test_only_palette_roles(self):
         import extract_poses as ep
