@@ -19445,6 +19445,168 @@
    "frames": 1
   },
   {
+   "id": "bazaar-counter-3x1",
+   "label": "Bazaar counter, 3 x 1, with wares",
+   "category": "Bazaar",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 56,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 38
+   },
+   "file": "bazaar-hall/bazaar-counter-3x1.png",
+   "frames": 1
+  },
+  {
+   "id": "bazaar-shelf-x",
+   "label": "Bazaar shelf of potions and books, back to -y",
+   "category": "Bazaar",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 52,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 42
+   },
+   "file": "bazaar-hall/bazaar-shelf-x.png",
+   "frames": 1
+  },
+  {
+   "id": "bazaar-shelf-y",
+   "label": "Bazaar shelf of potions and books, back to -x",
+   "category": "Bazaar",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 52,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 42
+   },
+   "file": "bazaar-hall/bazaar-shelf-y.png",
+   "frames": 1
+  },
+  {
+   "id": "bazaar-rack",
+   "label": "Weapon rack",
+   "category": "Bazaar",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 46,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 36
+   },
+   "file": "bazaar-hall/bazaar-rack.png",
+   "frames": 1
+  },
+  {
+   "id": "bazaar-table",
+   "label": "Small table under a cloth, goods on it",
+   "category": "Bazaar",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 36,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 26
+   },
+   "file": "bazaar-hall/bazaar-table.png",
+   "frames": 1
+  },
+  {
+   "id": "bazaar-jars",
+   "label": "Clay jars",
+   "category": "Bazaar",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 35,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 25
+   },
+   "file": "bazaar-hall/bazaar-jars.png",
+   "frames": 1
+  },
+  {
+   "id": "bazaar-sacks",
+   "label": "Sacks and a basket",
+   "category": "Bazaar",
+   "kind": "still",
+   "place": "ground",
+   "w": 44,
+   "h": 33,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 22,
+    "y": 23
+   },
+   "file": "bazaar-hall/bazaar-sacks.png",
+   "frames": 1
+  },
+  {
+   "id": "bazaar-rug-2x2",
+   "label": "Rug, 2 x 2 (flat)",
+   "category": "Bazaar",
+   "kind": "still",
+   "place": "ground",
+   "w": 76,
+   "h": 41,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 38,
+    "y": 23
+   },
+   "file": "bazaar-hall/bazaar-rug-2x2.png",
+   "frames": 1
+  },
+  {
+   "id": "bazaar-view",
+   "label": "The Bazaar (the picture shown when the party visits it)",
+   "category": "Bazaar",
+   "kind": "still",
+   "place": "none",
+   "w": 512,
+   "h": 256,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 256,
+    "y": 128
+   },
+   "file": "bazaar-hall/bazaar-view.png",
+   "frames": 1
+  },
+  {
    "id": "bazaar-shop",
    "label": "Bazaar - the inside of a shop, floating (one image)",
    "category": "Buildings",

@@ -188,6 +188,11 @@
    "to": "assets/sprites/town"
   },
   {
+   "from": "sprites/assets/bazaar-hall",
+   "pattern": "bazaar-*.png",
+   "to": "assets/sprites/bazaar"
+  },
+  {
    "from": "sprites/assets/buttons",
    "pattern": "ui-button-*.png",
    "to": "assets/sprites/ui/buttons"
@@ -246,6 +251,14 @@
   {
    "from": "sprites/assets/town/town-pieces.json",
    "to": "assets/sprites/town/town-pieces.json"
+  },
+  {
+   "from": "sprites/assets/bazaar-hall/bazaar.json",
+   "to": "assets/sprites/bazaar/bazaar.json"
+  },
+  {
+   "from": "sprites/assets/bazaar-hall/bazaar-pieces.json",
+   "to": "assets/sprites/bazaar/bazaar-pieces.json"
   },
   {
    "from": "sprites/assets/rocks/rocks.json",

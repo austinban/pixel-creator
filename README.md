@@ -390,6 +390,10 @@ The Town the party visits (`tools/make_town.py`, category **Town**, `sprites/ass
 
 The pieces the game did not have are new sheets in the low structures' format (`town-pieces.json`): `town-well`, `town-lamp` (flickering), `town-bench-x` and `-y`, `town-signpost`, `town-barrels`, `town-flowers-a` and `-b`, `town-bunting-x` and `-y` (swaying) and `town-smoke` (8 frames, for the chimneys). The folder's README says how to make the town live in the game. They are also groups in `tools/sets.py` (`town-blockers`, `town-cover`, `town-flowers`), used by the market town set.
 
+## The Bazaar, as a real place
+
+The Bazaar rebuilt from blocks the game can lay out and walk on, as the Town is (`tools/make_bazaar_hall.py`, category **Bazaar**, `sprites/assets/bazaar-hall/`): three rooms side by side (an armoury in stone, the shop with its counter and shopkeeper, a goods room), each a floor of the kit's plank decks with two straight back walls of the kit's wall cubes, its front open, on ground built as the battle maps have it. `bazaar-view.png` is the 512 x 256 picture; `bazaar.json` is the layout (cells, floors, walls, pieces, the shopkeeper and the customers' routes). New pieces: `bazaar-counter-3x1`, `bazaar-shelf-x` and `-y`, `bazaar-rack`, `bazaar-table`, `bazaar-jars`, `bazaar-sacks` and `bazaar-rug-2x2`. The game pulls them to `assets/sprites/bazaar`. The folder's README says how to build it live.
+
 ## Ability animations
 
 Forty-six animations for the abilities (bursts, rings, pop-up and status icons, vanish and appear, ground loops), in the **Abilities** category, ids `burst-*`, `ring-*`, `icon-*`, `vanish-*`, `appear-*`, `surface-*`,

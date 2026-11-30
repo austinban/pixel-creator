@@ -1,0 +1,144 @@
+{
+ "about": "The new Bazaar pieces: cell, anchor (the middle of the footprint on the floor it stands on), footprint and what each is to a unit. On a deck, lift a piece by the deck's top (half a level, 8 pixels). See README.md.",
+ "pieces": {
+  "bazaar-counter-3x1": {
+   "file": "bazaar-counter-3x1.png",
+   "cell": [
+    76,
+    56
+   ],
+   "anchor": [
+    38,
+    38
+   ],
+   "footprint": [
+    3,
+    1
+   ],
+   "frames": 1,
+   "blocks": true
+  },
+  "bazaar-shelf-x": {
+   "file": "bazaar-shelf-x.png",
+   "cell": [
+    44,
+    52
+   ],
+   "anchor": [
+    22,
+    42
+   ],
+   "footprint": [
+    1,
+    1
+   ],
+   "frames": 1,
+   "blocks": true
+  },
+  "bazaar-shelf-y": {
+   "file": "bazaar-shelf-y.png",
+   "cell": [
+    44,
+    52
+   ],
+   "anchor": [
+    22,
+    42
+   ],
+   "footprint": [
+    1,
+    1
+   ],
+   "frames": 1,
+   "blocks": true
+  },
+  "bazaar-rack": {
+   "file": "bazaar-rack.png",
+   "cell": [
+    44,
+    46
+   ],
+   "anchor": [
+    22,
+    36
+   ],
+   "footprint": [
+    1,
+    1
+   ],
+   "frames": 1,
+   "blocks": true
+  },
+  "bazaar-table": {
+   "file": "bazaar-table.png",
+   "cell": [
+    44,
+    36
+   ],
+   "anchor": [
+    22,
+    26
+   ],
+   "footprint": [
+    1,
+    1
+   ],
+   "frames": 1,
+   "blocks": true
+  },
+  "bazaar-jars": {
+   "file": "bazaar-jars.png",
+   "cell": [
+    44,
+    35
+   ],
+   "anchor": [
+    22,
+    25
+   ],
+   "footprint": [
+    1,
+    1
+   ],
+   "frames": 1,
+   "blocks": false,
+   "cover_levels": 0.5
+  },
+  "bazaar-sacks": {
+   "file": "bazaar-sacks.png",
+   "cell": [
+    44,
+    33
+   ],
+   "anchor": [
+    22,
+    23
+   ],
+   "footprint": [
+    1,
+    1
+   ],
+   "frames": 1,
+   "blocks": false,
+   "cover_levels": 0.5
+  },
+  "bazaar-rug-2x2": {
+   "file": "bazaar-rug-2x2.png",
+   "cell": [
+    76,
+    41
+   ],
+   "anchor": [
+    38,
+    23
+   ],
+   "footprint": [
+    2,
+    2
+   ],
+   "frames": 1,
+   "walkable": true,
+   "flat": true
+  }
+ }
+}
