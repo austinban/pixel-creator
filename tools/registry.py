@@ -84,6 +84,7 @@ UNITS = [
     # the shop is drawn from the game's own sheets, so it follows them
     Unit('town', 'make_town', inputs=(ASSETS / 'ground.png', *(SPRITES / b for b in ('human', 'slim-sleek', 'human-sleek', 'slim', 'verdant', 'paladin', 'ranger', 'dog', 'alpaca', 'blossom'))),
          depends=('make_lowstructures', 'make_ground', 'make_corrupted_ground', 'make_trees')),
+    Unit('tavern', 'make_tavern_platform'),
     Unit('bazaar-hall', 'make_bazaar_hall', inputs=(ASSETS / 'ground.png', *(SPRITES / b for b in ('paladin', 'ranger', 'human', 'fey', 'slim-sleek', 'blossom', 'golden-mushroom'))),
          depends=('make_lowstructures', 'make_ground', 'make_corrupted_ground', 'make_trees', 'make_building_decks', 'make_buildings')),
     Unit('bazaar', 'make_bazaar', inputs=(ASSETS / 'amulets.png', ASSETS / 'crystal.png', ASSETS / 'rock.png', *sorted(ASSETS.glob('icon-weapon-*.png')))),

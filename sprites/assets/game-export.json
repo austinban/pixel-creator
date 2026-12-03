@@ -193,6 +193,11 @@
    "to": "assets/sprites/bazaar"
   },
   {
+   "from": "sprites/assets/tavern",
+   "pattern": "tavern-*.png",
+   "to": "assets/sprites/tavern"
+  },
+  {
    "from": "sprites/assets/buttons",
    "pattern": "ui-button-*.png",
    "to": "assets/sprites/ui/buttons"
@@ -259,6 +264,10 @@
   {
    "from": "sprites/assets/bazaar-hall/bazaar-pieces.json",
    "to": "assets/sprites/bazaar/bazaar-pieces.json"
+  },
+  {
+   "from": "sprites/assets/tavern/tavern-platform.json",
+   "to": "assets/sprites/tavern/tavern-platform.json"
   },
   {
    "from": "sprites/assets/rocks/rocks.json",

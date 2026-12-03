@@ -394,6 +394,10 @@ The pieces the game did not have are new sheets in the low structures' format (`
 
 The Bazaar rebuilt from blocks the game can lay out and walk on, as the Town is (`tools/make_bazaar_hall.py`, category **Bazaar**, `sprites/assets/bazaar-hall/`): three rooms side by side (an armoury in stone, the shop with its counter and shopkeeper, a goods room), each a floor of the kit's plank decks with two straight back walls of the kit's wall cubes, its front open, on ground built as the battle maps have it. `bazaar-view.png` is the 512 x 256 picture; `bazaar.json` is the layout (cells, floors, walls, pieces, the shopkeeper and the customers' routes). New pieces: `bazaar-counter-3x1`, `bazaar-shelf-x` and `-y`, `bazaar-rack`, `bazaar-table`, `bazaar-jars`, `bazaar-sacks` and `bazaar-rug-2x2`. The game pulls them to `assets/sprites/bazaar`. The folder's README says how to build it live.
 
+## The tavern's platform
+
+The stone dais the recruits stand on in the tavern (`tools/make_tavern_platform.py`, category **Tavern**, `sprites/assets/tavern/`): `tavern-platform.png`, an octagon of mossy flagstones a level high on a lower lip of stone, 8 x 8 cells, in the low structures' format, with a small dais of paler dressed stone at the front of its middle for the recruit in focus. `tavern-platform.json` has the cells a character can stand on and how high, and the focus spot. The game pulls it to `assets/sprites/tavern`.
+
 ## Ability animations
 
 Forty-six animations for the abilities (bursts, rings, pop-up and status icons, vanish and appear, ground loops), in the **Abilities** category, ids `burst-*`, `ring-*`, `icon-*`, `vanish-*`, `appear-*`, `surface-*`,

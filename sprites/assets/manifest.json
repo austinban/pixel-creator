@@ -19697,6 +19697,24 @@
    "frames": 1
   },
   {
+   "id": "tavern-platform",
+   "label": "The tavern's stone platform, with a dais for the recruit in focus",
+   "category": "Tavern",
+   "kind": "still",
+   "place": "ground",
+   "w": 268,
+   "h": 157,
+   "cols": 1,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 134,
+    "y": 91
+   },
+   "file": "tavern/tavern-platform.png",
+   "frames": 1
+  },
+  {
    "id": "bazaar-counter-3x1",
    "label": "Bazaar counter, 3 x 1, with wares",
    "category": "Bazaar",
