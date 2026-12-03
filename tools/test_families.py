@@ -730,16 +730,20 @@ class HudIcons(unittest.TestCase):
 
 
 class MenuButtons(unittest.TestCase):
-    """The round Party and Map menu buttons: 48 x 48 brass medallions, three states side by side, the icon embossed on the face and pressed a pixel down when active."""
+    """The round Party, Map, Tavern and Bazaar menu buttons: 48 x 48 brass medallions, four states side by side (default, hovered, active, disabled), the icon embossed on the face and pressed a pixel
+    down when active."""
+
+    BUTTONS = ['ui-menu-bazaar', 'ui-menu-map', 'ui-menu-party', 'ui-menu-tavern']
 
     def assets(self):
         return {a['id']: a for a in assets_of('menu-buttons')}
 
-    def test_two_sheets_of_three_48_pixel_states(self):
+    def test_four_sheets_of_four_48_pixel_states(self):
         assets = self.assets()
-        self.assertEqual(sorted(assets), ['ui-menu-map', 'ui-menu-party', 'ui-menu-party-alert'])
-        for a in [assets['ui-menu-map'], assets['ui-menu-party']]:
-            self.assertEqual((a['category'], a['place'], a['w'], a['h'], len(a['frames'])), ('UI', 'none', 48, 48, 3), a['id'])
+        self.assertEqual(sorted(assets), sorted(self.BUTTONS + ['ui-menu-party-alert']))
+        for a in [assets[i] for i in self.BUTTONS]:
+            self.assertEqual((a['category'], a['place'], a['w'], a['h'], len(a['frames'])), ('UI', 'none', 48, 48, 4), a['id'])
+            self.assertEqual(a['button']['states'], ['default', 'hovered', 'active', 'disabled'])
             for rows in a['frames']:
                 self.assertEqual((len(rows), {len(r) for r in rows}), (48, {48}))
 
@@ -753,9 +757,9 @@ class MenuButtons(unittest.TestCase):
 
     def test_the_states_differ_and_the_icons_are_told_apart(self):
         assets = self.assets()
-        for a in [assets['ui-menu-map'], assets['ui-menu-party']]:
-            self.assertEqual(len({tuple(f) for f in a['frames']}), 3, a['id'])
-        self.assertNotEqual(assets['ui-menu-party']['frames'][0], assets['ui-menu-map']['frames'][0])
+        for a in [assets[i] for i in self.BUTTONS]:
+            self.assertEqual(len({tuple(f) for f in a['frames']}), 4, a['id'])
+        self.assertEqual(len({tuple(assets[i]['frames'][0]) for i in self.BUTTONS}), 4)
 
     def test_the_party_alert_is_a_pulsing_loop_of_the_same_button(self):
         a = self.assets()['ui-menu-party-alert']
@@ -767,9 +771,17 @@ class MenuButtons(unittest.TestCase):
         self.assertEqual(a['frames'][1][24][:3], a['frames'][7][24][:3])           # the loop is symmetric: it eases out the way it eased in
 
     def test_active_is_cyan_lit(self):
-        for a in [self.assets()['ui-menu-map'], self.assets()['ui-menu-party']]:
+        for a in [self.assets()[i] for i in self.BUTTONS]:
             self.assertIn('o', set(''.join(a['frames'][2])), a['id'])
             self.assertNotIn('o', set(''.join(a['frames'][0])), a['id'])
+
+    def test_disabled_is_grey_with_no_warm_colour_and_no_halo(self):
+        for a in [self.assets()[i] for i in self.BUTTONS]:
+            disabled = set(''.join(a['frames'][3]))
+            self.assertTrue(disabled <= set('.Optlkxw'), (a['id'], disabled))             # steel, lavender, indigo, eggplant; the rivets keep their cream glint
+            self.assertFalse(disabled & set('abdEFno'), a['id'])                           # no brass, no red, no blue halo
+            mask = lambda f: [[c != '.' for c in r] for r in f]
+            self.assertEqual(mask(a['frames'][3]), mask(a['frames'][0]), a['id'])           # the same disc, not pressed or moved
 
     def test_it_is_the_same_every_time(self):
         import make_menu_buttons as m

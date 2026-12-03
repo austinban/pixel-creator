@@ -7,7 +7,8 @@
  "states": [
   "default",
   "hovered",
-  "active"
+  "active",
+  "disabled"
  ],
  "icon": {
   "size": [
@@ -25,7 +26,9 @@
  },
  "buttons": {
   "party": "ui-menu-party.png",
-  "map": "ui-menu-map.png"
+  "map": "ui-menu-map.png",
+  "tavern": "ui-menu-tavern.png",
+  "bazaar": "ui-menu-bazaar.png"
  },
  "alert": {
   "file": "ui-menu-party-alert.png",
@@ -33,7 +36,7 @@
   "fps": 8,
   "loop": true,
   "for": "party",
-  "about": "level ups pending: play instead of the default cell, and fall back to the hovered or active cell of ui-menu-party while the pointer is on it"
+  "about": "level ups pending: play instead of the default cell, and fall back to the hovered, active or disabled cell of ui-menu-party while the pointer is on it"
  },
- "files": "ui-menu-NAME.png, three cells side by side: default, hovered, active"
+ "files": "ui-menu-NAME.png, four cells side by side: default, hovered, active, disabled"
 }

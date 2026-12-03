@@ -19236,7 +19236,7 @@
    "place": "none",
    "w": 48,
    "h": 48,
-   "cols": 3,
+   "cols": 4,
    "rows": 1,
    "fps": 0,
    "anchor": {
@@ -19244,11 +19244,12 @@
     "y": 0
    },
    "file": "menu-buttons/ui-menu-party.png",
-   "frames": 3,
+   "frames": 4,
    "names": [
     "Default",
     "Hovered",
-    "Active"
+    "Active",
+    "Disabled"
    ]
   },
   {
@@ -19259,7 +19260,7 @@
    "place": "none",
    "w": 48,
    "h": 48,
-   "cols": 3,
+   "cols": 4,
    "rows": 1,
    "fps": 0,
    "anchor": {
@@ -19267,11 +19268,60 @@
     "y": 0
    },
    "file": "menu-buttons/ui-menu-map.png",
-   "frames": 3,
+   "frames": 4,
    "names": [
     "Default",
     "Hovered",
-    "Active"
+    "Active",
+    "Disabled"
+   ]
+  },
+  {
+   "id": "ui-menu-tavern",
+   "label": "Menu button: Tavern",
+   "category": "UI",
+   "kind": "variants",
+   "place": "none",
+   "w": 48,
+   "h": 48,
+   "cols": 4,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 0,
+    "y": 0
+   },
+   "file": "menu-buttons/ui-menu-tavern.png",
+   "frames": 4,
+   "names": [
+    "Default",
+    "Hovered",
+    "Active",
+    "Disabled"
+   ]
+  },
+  {
+   "id": "ui-menu-bazaar",
+   "label": "Menu button: Bazaar",
+   "category": "UI",
+   "kind": "variants",
+   "place": "none",
+   "w": 48,
+   "h": 48,
+   "cols": 4,
+   "rows": 1,
+   "fps": 0,
+   "anchor": {
+    "x": 0,
+    "y": 0
+   },
+   "file": "menu-buttons/ui-menu-bazaar.png",
+   "frames": 4,
+   "names": [
+    "Default",
+    "Hovered",
+    "Active",
+    "Disabled"
    ]
   },
   {

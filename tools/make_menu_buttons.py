@@ -1,16 +1,18 @@
 #!/usr/bin/env python3
-"""Round menu buttons with an icon, for the game's UI: PARTY (three heroes, the front one in brick red) and MAP (a folded chart with a lake, a hill, a dotted route and a red X).
+"""Round menu buttons with an icon, for the game's UI: PARTY (three heroes, the front one in brick red), MAP (a folded chart with a lake, a hill, a dotted route and a red X), TAVERN (a foaming
+tankard) and BAZAAR (a market stall under a striped awning, with wares and coins on the counter).
 
-Each is a 48 x 48 brass medallion: a rim lit from the upper left with four rivets, a dark glass face and the icon embossed on it in gold, with a one-pixel drop shadow. Three states, three cells side by side
-in one sheet (`ui-menu-party.png`, `ui-menu-map.png`):
+Each is a 48 x 48 brass medallion: a rim lit from the upper left with four rivets, a dark glass face and the icon embossed on it in gold, with a one-pixel drop shadow. Four states, four cells side by side
+in one sheet (`ui-menu-party.png`, `ui-menu-map.png`, `ui-menu-tavern.png`, `ui-menu-bazaar.png`):
     default   dark indigo glass, the icon in gold with the heroes' coat red and the chart's paper cream and gold
     hovered   the glass lit blue, the icon brighter and haloed in blue
     alert     (Party only, `ui-menu-party-alert`, 8 frames at 8 fps, a loop) level ups pending: the rim, glass and halo pulse from amber to yellow and indigo to magenta, with a gold up arrow badge at the top right
     active    a cyan ring round the face, the icon cyan-white and pressed one pixel down, haloed in cyan (the chosen menu, and a press)
+    disabled  the brass gone to cold pewter, the glass dark, the icon flat steel and lavender with no halo and no press (not available yet)
 The button has no label; the game draws its own. The icons are drawn once as layered codes (heroes behind and in front; the chart's panels, fold, lake, hill, route and X) and the states recolour the codes, so a new
 icon is one more function in `ICONS` and its code letters in TREAT. Palette roles only.
 
-    python3 tools/make_menu_buttons.py --preview previews/menu-buttons.png     both buttons in their three states at 4x and 1x
+    python3 tools/make_menu_buttons.py --preview previews/menu-buttons.png     every button in its four states at 4x and 1x, and the alert loop
 """
 import argparse
 import math
@@ -24,7 +26,7 @@ FOLDER = 'menu-buttons'
 CATEGORY = 'UI'
 N = 48                    # the button's cell
 ICON = 24                 # the icon's cell, in the middle of the face
-ORDER = ['default', 'hovered', 'active']
+ORDER = ['default', 'hovered', 'active', 'disabled']
 LIGHT = (-0.45, -0.89)
 BAYER = [[0, 8, 2, 10], [12, 4, 14, 6], [3, 11, 1, 9], [15, 7, 13, 5]]
 
@@ -88,7 +90,70 @@ def map_codes():
     return g
 
 
-ICONS = {'party': party_codes, 'map': map_codes}
+# M mug wood, N hoops, U handle, W foam, V foam shade
+def tavern_codes():
+    g = [['.'] * ICON for _ in range(ICON)]
+    x0, x1, top, bot = 5, 16, 9, 22
+    for y in range(top, bot):
+        for x in range(x0, x1):
+            g[y][x] = 'N' if y in (11, 19) else 'M'
+    for y in range(11, 20):                           # the handle, a hollow loop
+        for x in range(16, 21):
+            d = math.hypot((x + 0.5 - 16) / 4.2, (y + 0.5 - 15.5) / 4.6)
+            if 0.55 <= d <= 1.0:
+                g[y][x] = 'U'
+    for y in range(3, 11):                            # the foam, heaped and spilling over the rim
+        for x in range(3, 19):
+            blobs = [(7, 6.5, 3.2), (11.5, 5.2, 3.4), (15, 7, 2.8), (5.2, 9.2, 1.9), (16.2, 9.6, 1.6)]
+            if any(_disk(cx, cy, r, x, y) for cx, cy, r in blobs) or (y >= 8 and 4 <= x < 17):
+                g[y][x] = 'W'
+    for y, x in [(9, 8), (9, 9), (9, 12), (10, 13), (9, 14), (8, 10)]:
+        g[y][x] = 'V'
+    for y in (12, 13, 14):                            # a drip down the side
+        g[y][5] = 'W' if y < 14 else 'V'
+    return g
+
+# K awning red, S awning cream, T posts, C counter top, D counter front, Y melons, Z coins, J jar
+def bazaar_codes():
+    g = [['.'] * ICON for _ in range(ICON)]
+    for y in range(3, 10):                            # the awning, a striped slope
+        t = (y - 3) / 6
+        half = 6 + t * 5.5
+        for x in range(ICON):
+            u = (x + 0.5 - 12) / half
+            if abs(u) <= 1:
+                g[y][x] = 'KS'[int((u + 1) * 3.5) % 2]
+    for i in range(7):                                # scallops along the bottom edge
+        cx = 12 - 11.5 + (i + 0.5) * 23 / 7
+        for y in (10, 11):
+            for x in range(ICON):
+                if _disk(cx, 9.6, 1.7, x, y):
+                    g[y][x] = 'KS'[i % 2]
+    for x in (3, 20):                                 # the posts
+        for y in range(12, 22):
+            g[y][x] = 'T'
+    for x in range(2, 22):                            # the counter
+        g[16][x] = 'C'
+        for y in range(17, 21):
+            g[y][x] = 'D'
+    for y in (18,):
+        for x in range(3, 21, 4):
+            g[y][x] = 'T'
+    for cx, cy, r, c in [(7, 14.2, 2.0, 'Y'), (10.5, 14.6, 1.6, 'Y')]:  # wares on the counter
+        for y in range(11, 16):
+            for x in range(ICON):
+                if _disk(cx, cy, r, x, y):
+                    g[y][x] = c
+    for y in range(12, 16):                           # a jar
+        for x in (14, 15, 16):
+            if not (y == 12 and x != 15):
+                g[y][x] = 'J'
+    for y, x in [(15, 17), (15, 18), (14, 18), (15, 19)]:   # a stack of coins
+        g[y][x] = 'Z'
+    return g
+
+
+ICONS = {'party': party_codes, 'map': map_codes, 'tavern': tavern_codes, 'bazaar': bazaar_codes}
 
 
 
@@ -119,8 +184,8 @@ def medallion(state, brass=None, face=None, ring=None):
     """The brass disc in `state`; the alert animation passes its own brass ramp, face ramp and inner ring role."""
     sd = circle_sd(23.5)
     g = blank()
-    brass = brass or {'default': 'tdba', 'hovered': 'tdbb', 'active': 'trqp'}[state]
-    face = face or {'default': 'kkw', 'hovered': 'nmk', 'active': 'mkk'}[state]
+    brass = brass or {'default': 'tdba', 'hovered': 'tdbb', 'active': 'trqp', 'disabled': 'pplk'}[state]
+    face = face or {'default': 'kkw', 'hovered': 'nmk', 'active': 'mkk', 'disabled': 'kxx'}[state]
     for y in range(N):
         for x in range(N):
             d = sd(x, y)
@@ -151,9 +216,14 @@ def medallion(state, brass=None, face=None, ring=None):
 
 # how the states turn the icon's codes into roles: a one-letter value is that role, a two-letter value is the lit left half and the shaded right half; `shadow` is the drop shadow, `glow` the halo
 TREAT = {
-    'default': dict(B='lp', b='pq', F='bd', H='td', P='d', Q='t', R='d', f='b', L='n', G='A', r='a', X='E', shadow='x', glow=None),
-    'hovered': dict(B='qr', b='rt', F='dt', H='tt', P='t', Q='t', R='d', f='C', L='o', G='z', r='a', X='E', shadow='k', glow='n'),
-    'active': dict(B='rt', b='tt', F='ot', H='tt', P='t', Q='r', R='r', f='q', L='n', G='q', r='n', X='o', shadow='m', glow='o'),
+    'default': dict(B='lp', b='pq', F='bd', H='td', P='d', Q='t', R='d', f='b', L='n', G='A', r='a', X='E',
+                    M='db', N='a', U='ba', W='t', V='C', K='EF', S='tC', T='ba', C='d', D='ba', Y='A', Z='d', J='q', shadow='x', glow=None),
+    'hovered': dict(B='qr', b='rt', F='dt', H='tt', P='t', Q='t', R='d', f='C', L='o', G='z', r='a', X='E',
+                    M='td', N='b', U='db', W='t', V='t', K='E', S='t', T='db', C='t', D='db', Y='z', Z='t', J='r', shadow='k', glow='n'),
+    'active': dict(B='rt', b='tt', F='ot', H='tt', P='t', Q='r', R='r', f='q', L='n', G='q', r='n', X='o',
+                   M='rt', N='q', U='rt', W='t', V='r', K='o', S='t', T='rt', C='t', D='rt', Y='r', Z='t', J='o', shadow='m', glow='o'),
+    'disabled': dict(B='lk', b='ll', F='pl', H='pp', P='l', Q='p', R='l', f='k', L='k', G='k', r='k', X='k',
+                     M='pl', N='k', U='pl', W='p', V='l', K='l', S='p', T='l', C='p', D='l', Y='k', Z='p', J='k', shadow='x', glow=None),
 }
 
 
@@ -193,7 +263,7 @@ def button(name, state):
     return [''.join(r) for r in draw_icon(g, name, state, 1 if state == 'active' else 0)]
 
 
-LABELS = {'party': 'Party', 'map': 'Map'}
+LABELS = {'party': 'Party', 'map': 'Map', 'tavern': 'Tavern', 'bazaar': 'Bazaar'}
 
 ALERT_FRAMES = 8
 ALERT_FPS = 8
@@ -234,21 +304,21 @@ def alert_frame(i):
 
 
 def build_assets():
-    """Two 48 x 48 sheets of three states each (`ui-menu-party`, `ui-menu-map`) and the Party button's 8-frame alert loop (`ui-menu-party-alert`), category UI, nothing placed on the map."""
+    """Four 48 x 48 sheets of four states each (`ui-menu-party`, `ui-menu-map`, `ui-menu-tavern`, `ui-menu-bazaar`) and the Party button's 8-frame alert loop (`ui-menu-party-alert`), category UI, nothing placed on the map."""
     make = family(CATEGORY, N, N, (0, 0), place='none', folder=FOLDER)
     return [make(f'ui-menu-{name}', f'Menu button: {LABELS[name]}', 'variants', [button(name, st) for st in ORDER],
-                 names=['Default', 'Hovered', 'Active'], cols=3, rows=1,
+                 names=['Default', 'Hovered', 'Active', 'Disabled'], cols=4, rows=1,
                  button={'icon': name, 'states': ORDER, 'cell': [N, N]}) for name in ICONS] + [
         make('ui-menu-party-alert', 'Menu button: Party, level ups pending', 'animation', [alert_frame(i) for i in range(ALERT_FRAMES)], fps=ALERT_FPS,
-             button={'icon': 'party', 'states': ['alert'], 'cell': [N, N], 'about': 'a looping pulse for the Party button while a hero has a level up waiting; hover and active still use the ui-menu-party cells'})]
+             button={'icon': 'party', 'states': ['alert'], 'cell': [N, N], 'about': 'a looping pulse for the Party button while a hero has a level up waiting; hover, active and disabled still use the ui-menu-party cells'})]
 
 
 def write_package(folder):
     write_json(folder, 'menu-buttons.json', 'The round icon menu buttons in this folder. See README.md beside this file.',
                {'cell': [N, N], 'states': ORDER, 'icon': {'size': [ICON, ICON], 'at': [(N - ICON) // 2, (N - ICON) // 2], 'active_offset': [0, 1]},
                 'buttons': {name: f'ui-menu-{name}.png' for name in ICONS},
-                'alert': {'file': 'ui-menu-party-alert.png', 'frames': ALERT_FRAMES, 'fps': ALERT_FPS, 'loop': True, 'for': 'party', 'about': 'level ups pending: play instead of the default cell, and fall back to the hovered or active cell of ui-menu-party while the pointer is on it'},
-                'files': 'ui-menu-NAME.png, three cells side by side: default, hovered, active'})
+                'alert': {'file': 'ui-menu-party-alert.png', 'frames': ALERT_FRAMES, 'fps': ALERT_FPS, 'loop': True, 'for': 'party', 'about': 'level ups pending: play instead of the default cell, and fall back to the hovered, active or disabled cell of ui-menu-party while the pointer is on it'},
+                'files': 'ui-menu-NAME.png, four cells side by side: default, hovered, active, disabled'})
 
 
 def _image(rows, rgb):
@@ -262,13 +332,13 @@ def _image(rows, rgb):
 
 
 def preview(path):
-    """Each button in its three states at 4x, and below at 1x as the game draws it."""
+    """Each button in its four states at 4x, and below at 1x as the game draws it."""
     from PIL import Image
     import extract_poses as ep
     rgb = {c: tuple(int(h[i:i + 2], 16) for i in (0, 2, 4)) for c, _, _, _, h in ep.ROLES}
     pad = 12
     names = list(ICONS)
-    per = 3 * (N * 4 + 6)
+    per = len(ORDER) * (N * 4 + 6)
     sheet = Image.new('RGBA', (pad + len(names) * (per + 3 * pad), pad + N * 4 + pad + N + pad + N + pad), (30, 38, 40, 255))
     for k, name in enumerate(names):
         for i, st in enumerate(ORDER):
